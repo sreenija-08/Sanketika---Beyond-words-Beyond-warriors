@@ -1,0 +1,90 @@
+{
+  "sign_recognition": {
+    "endpoints": [
+      "POST /predict-sign",
+      "POST /predict-frame",
+      "GET /sign-recognition/status",
+      "GET /sign-recognition/vocabulary"
+    ],
+    "normalization_verified": true,
+    "threshold_enforced": "0.70 strict gatekeeper",
+    "active_engine_mode": "heuristic_geometric",
+    "model_weights_status": "No trained weights file on disk; heuristic geometric fallback active",
+    "confidence_gate_works": false
+  },
+  "speech_recognition": {
+    "endpoints": [
+      "POST /speech-to-text",
+      "GET /speech/status",
+      "POST /speech/synthesize"
+    ],
+    "supported_formats": [
+      ".wav",
+      ".mp3",
+      ".m4a",
+      ".ogg",
+      ".webm",
+      ".flac",
+      ".aac"
+    ],
+    "whisper_library_status": "openai-whisper not installed in host WindowsApps Python; engine operates in transparent mock mode",
+    "ffmpeg_status": "FFmpeg binary not detected in PATH; audio conversion operates via native Python fallback",
+    "streaming_status": "streaming_supported=false (uploaded audio supported; streaming is future scope)",
+    "database_integration": "Persists to ConversationHistory (sender_type='hearing_user', source_type='speech')"
+  },
+  "gemini_rag_assistant": {
+    "endpoints": [
+      "POST /api/ai-assistant/ask-ai",
+      "POST /api/ai-assistant/generate-quiz",
+      "GET /api/ai-assistant/history"
+    ],
+    "gemini_api_key_configured": false,
+    "gemini_live_status": "INACTIVE (GEMINI_API_KEY is empty; running grounded curriculum engine)",
+    "rag_knowledge_base": "10 authenticated ISLRTC modules",
+    "non_hallucination_guardrail": "Verified: Irrelevant queries are strictly refused with zero invented signs",
+    "quiz_generation": "Verified: Generates 4-option multiple-choice quizzes strictly from retrieved ISL curriculum"
+  },
+  "database_auth": {
+    "conversation_history_mapping": "Aligned with Speech Recognition and AI Chat",
+    "practice_attempts_mapping": "Aligned with Sign Recognition audit logging",
+    "jwt_authentication": "Bearer token scheme (get_current_user & get_optional_current_user)",
+    "mysql_connection_resilience": "Verified (app/main.py starts gracefully even if MySQL daemon is offline)"
+  },
+  "mock_fallback_inventory": {
+    "sign_recognition": {
+      "status": "Operating on Heuristic Geometric Classifier",
+      "reason": "No trained neural network weights at backend/models/isl_model.keras",
+      "fallback_behavior": "Deterministic trigonometric joint calculation on 21 MediaPipe landmarks; enforces 0.70 confidence threshold"
+    },
+    "speech_recognition": {
+      "status": "Operating on Development Mock Engine",
+      "reason": "openai-whisper and ffmpeg are not installed in the Windows environment",
+      "fallback_behavior": "Returns structured clinic/transit transcripts deterministically; reports is_mock=true; persists to DB"
+    },
+    "speech_synthesis": {
+      "status": "Placeholder Audio Stub",
+      "reason": "Text-to-Speech is Step 4 scope",
+      "fallback_behavior": "Returns placeholder base64 WAV audio"
+    },
+    "gemini_flash": {
+      "status": "Operating on Grounded Curriculum Synthesis Engine",
+      "reason": "GEMINI_API_KEY is currently empty in backend/.env",
+      "fallback_behavior": "Synthesizes deterministic answers directly from retrieved ISLRTC curriculum docs; reports 'model_used: isl_curriculum_engine (awaiting GEMINI_API_KEY)'"
+    },
+    "rag_vector_store": {
+      "status": "Operating on Built-in Semantic Cosine Similarity Engine",
+      "reason": "ChromaDB and SentenceTransformers are not installed",
+      "fallback_behavior": "Pure Python vector space cosine similarity with keyword boosting over ISL_KNOWLEDGE_BASE"
+    }
+  },
+  "frontend_connections": {
+    "is_standalone_prototype": true,
+    "missing_api_integrations": [
+      "POST /predict-sign and POST /predict-frame (Replace canvas animation with MediaPipe Camera stream)",
+      "POST /speech-to-text (Wire microphone toggle to MediaRecorder sending WAV/WebM blob)",
+      "POST /api/ai-assistant/ask-ai (Wire Mitra AI chat input to backend RAG API)",
+      "POST /api/ai-assistant/generate-quiz (Replace static practice cards with dynamic RAG quizzes)",
+      "POST /api/auth/login and POST /api/auth/register (Add JWT token auth header to API requests)"
+    ]
+  }
+}

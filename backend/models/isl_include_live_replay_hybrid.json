@@ -1,0 +1,299 @@
+{
+ "clips": 48,
+ "first_emitted_correct": 18,
+ "most_frequent_correct": 30,
+ "no_token_emitted": 2,
+ "first_emitted_accuracy": 0.375,
+ "most_frequent_accuracy": 0.625,
+ "note": "Live-pipeline replay of held-out clips; official split is not signer-independent.",
+ "rows": [
+  {
+   "label": "Summer",
+   "first_emitted": null,
+   "most_frequent": "No",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Spring",
+   "first_emitted": "Spring",
+   "most_frequent": "Price",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Spring",
+   "first_emitted": "Hello",
+   "most_frequent": "Hello",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Spring",
+   "first_emitted": "Price",
+   "most_frequent": "Spring",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Winter",
+   "first_emitted": "Winter",
+   "most_frequent": "Winter",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Winter",
+   "first_emitted": "Winter",
+   "most_frequent": "Thank You",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Winter",
+   "first_emitted": "Price",
+   "most_frequent": "Price",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Fall",
+   "first_emitted": null,
+   "most_frequent": "Hello",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Season",
+   "first_emitted": "Thank You",
+   "most_frequent": "Hello",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Season",
+   "first_emitted": "Season",
+   "most_frequent": "Hello",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Season",
+   "first_emitted": "No",
+   "most_frequent": "Season",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first_emitted": "Thank You",
+   "most_frequent": "Thank You",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first_emitted": "Ex. Monsoon",
+   "most_frequent": "Ex. Monsoon",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first_emitted": "Ex. Monsoon",
+   "most_frequent": "Thank You",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Red",
+   "first_emitted": "Red",
+   "most_frequent": "Red",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Green",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Price",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Thank You",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Price",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Blue",
+   "most_frequent": "Blue",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Thank You",
+   "most_frequent": "Orange",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Thank You",
+   "most_frequent": "Blue",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "Yellow",
+   "most_frequent": "Yellow",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "Yellow",
+   "most_frequent": "Yellow",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "No",
+   "most_frequent": "Yellow",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "Yes",
+   "most_frequent": "Yes",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Price",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Price",
+   "most_frequent": "Brown",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Brown",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Brown",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "White",
+   "most_frequent": "White",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "No",
+   "most_frequent": "Price",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "Price",
+   "most_frequent": "Pink",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "No",
+   "most_frequent": "Pink",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Hello",
+   "most_frequent": "Hello",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Price",
+   "most_frequent": "Orange",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Price",
+   "most_frequent": "Blue",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "White",
+   "first_emitted": "No",
+   "most_frequent": "White",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Thank You",
+   "most_frequent": "Grey",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Black",
+   "most_frequent": "Grey",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Price",
+   "most_frequent": "Grey",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "No",
+   "most_frequent": "Grey",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Thank You",
+   "most_frequent": "Colour",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "pytorch_gru"
+  }
+ ]
+}

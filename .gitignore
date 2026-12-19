@@ -1,0 +1,63 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.env.bak*
+backend/.env*
+!backend/.env.example
+*.pem
+*.key
+kaggle.json
+.kaggle/
+*credentials*.json
+*.token
+*.secret
+
+# --- Local databases / runtime state ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/offline_demo.db
+backend/chroma_db/
+backend/**/chroma*/
+
+# --- Dependencies and build output ---
+node_modules/
+dist/
+.npm/
+.cache/
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Datasets, downloads and large model/cloud artefacts (licensed; do not redistribute) ---
+data/
+cloud_datasets/
+*.zip
+*.npz
+
+# --- Tooling / editor ---
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Claude configuration
+.claude/
+
+# Generated caches and temporary presentation files
+backend/.keras_cache/
+backend/models/whisper/small.pt
+presentation/temp_pptx/
+
+# Allow safe environment templates
+!backend/.env.example
+!.env.example
+
+# Keras runtime cache
+backend/.keras_cache/

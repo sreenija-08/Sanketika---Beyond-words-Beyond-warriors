@@ -1,0 +1,3387 @@
+{
+ "model": "models/isl_include263_gru.pt",
+ "vocabulary": 262,
+ "threshold": 0.5,
+ "both_hands_gate": 0.0,
+ "min_window": 15,
+ "min_motion": 0.012,
+ "replay_test_clips": 669,
+ "first_word_correct": 0.3677,
+ "first_word_wrong": 0.0688,
+ "no_word": 0.5635,
+ "one_handed_clips": 280,
+ "one_handed_correct": 0.125,
+ "still_hand_samples": 346,
+ "still_hand_false_word_rate": 0.0405,
+ "still_hand_false_words_top": [
+  [
+   "Fish",
+   3
+  ],
+  [
+   "Ring",
+   2
+  ],
+  [
+   "Bird",
+   2
+  ],
+  [
+   "they",
+   1
+  ],
+  [
+   "Today",
+   1
+  ]
+ ],
+ "elapsed_s": 1278,
+ "note": "Live-pipeline replay; INCLUDE split is not signer-independent; still hands = ISLAN photos with jitter.",
+ "rows": [
+  {
+   "label": "Summer",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Spring",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Spring",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Spring",
+   "first": "Spring",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Winter",
+   "first": "Winter",
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Winter",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Winter",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Fall",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Season",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Season",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Season",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Red",
+   "first": "Red",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Green",
+   "first": "Green",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Green",
+   "first": "Green",
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Green",
+   "first": "Green",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Green",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Blue",
+   "first": "Blue",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Blue",
+   "first": null,
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Blue",
+   "first": "Orange",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Blue",
+   "first": "Office",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Yellow",
+   "first": "Pen",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Yellow",
+   "first": "Pen",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Yellow",
+   "first": "Yellow",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Yellow",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Brown",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Brown",
+   "first": "Brown",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Brown",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Brown",
+   "first": "Brown",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Pink",
+   "first": "Pink",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Pink",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Pink",
+   "first": "Pink",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Pink",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Orange",
+   "first": "good",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Orange",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Orange",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Orange",
+   "first": null,
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "White",
+   "first": "White",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Grey",
+   "first": "Grey",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Grey",
+   "first": "Grey",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Grey",
+   "first": "Grey",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Grey",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Colour",
+   "first": "Colour",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Colour",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Colour",
+   "first": "dead",
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Colour",
+   "first": "Colour",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Sunday",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Tuesday",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Wednesday",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Thursday",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Friday",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Saturday",
+   "first": "Saturday",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Today",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Key",
+   "first": "Key",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Key",
+   "first": "Paint",
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Key",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Letter",
+   "first": "Letter",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Letter",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Letter",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Paper",
+   "first": "Paper",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Paper",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Paper",
+   "first": "Paper",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Lock",
+   "first": "Lock",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Lock",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Lock",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Telephone",
+   "first": "Telephone",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Telephone",
+   "first": "Telephone",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Telephone",
+   "first": "Telephone",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Bag",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Bag",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Bag",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Box",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Box",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Box",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Gift",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Gift",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Gift",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Card",
+   "first": "Card",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Card",
+   "first": "Card",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Card",
+   "first": "Card",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Ring",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Ring",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Ring",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Tool",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Tool",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Tool",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Plane",
+   "first": "Plane",
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Plane",
+   "first": "Colour",
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Plane",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Plane",
+   "first": "Plane",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Car",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Truck",
+   "first": "Truck",
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Truck",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Truck",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Truck",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Bicycle",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Bicycle",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Bicycle",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Bicycle",
+   "first": "Bicycle",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Train",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Train",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Train",
+   "first": "Green",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Train",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Son",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Son",
+   "first": "Son",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Son",
+   "first": "Husband",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Son",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Daughter",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Daughter",
+   "first": "Daughter",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Daughter",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Daughter",
+   "first": "Daughter",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Mother",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Mother",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Mother",
+   "first": "Mother",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Mother",
+   "first": "Mother",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Parent",
+   "first": "Parent",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Parent",
+   "first": "Grandfather",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Parent",
+   "first": "Grandfather",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Parent",
+   "first": "Grandfather",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Child",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Child",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Child",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Child",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Adult",
+   "first": "Attack",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Adult",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Adult",
+   "first": "Girl",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Adult",
+   "first": "Adult",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Friend",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Friend",
+   "first": "Child",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Friend",
+   "first": "Friend",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Friend",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Player",
+   "first": "Player",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Player",
+   "first": "Player",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Player",
+   "first": "Player",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Player",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Crowd",
+   "first": "Crowd",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Crowd",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Crowd",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Crowd",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Store or Shop",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Library",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Library",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Library",
+   "first": "Library",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Library",
+   "first": "Library",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Hospital",
+   "first": "Hospital",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Hospital",
+   "first": "Hospital",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Hospital",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Hospital",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Temple",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Temple",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Temple",
+   "first": "Temple",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Temple",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Market",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Market",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Market",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "India",
+   "first": "India",
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "India",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "India",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "India",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Ground",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Ground",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Ground",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Ground",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Location",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Location",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Location",
+   "first": "Location",
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Location",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "you",
+   "first": "you",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "you",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "you",
+   "first": "you",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "you",
+   "first": "you",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "he",
+   "first": "he",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "he",
+   "first": "he",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "he",
+   "first": "he",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "he",
+   "first": "he",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "she",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "she",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "she",
+   "first": "she",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "she",
+   "first": "she",
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "it",
+   "first": "it",
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "it",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Energy",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Energy",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Energy",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "War",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "War",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "War",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Peace",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Peace",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Peace",
+   "first": "Peace",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Attack",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Attack",
+   "first": "Attack",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Attack",
+   "first": null,
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Election",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Newspaper",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Newspaper",
+   "first": "Newspaper",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Newspaper",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Gun",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Gun",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Gun",
+   "first": "Gun",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Technology",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Technology",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Technology",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Mean",
+   "first": "Mean",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Mean",
+   "first": "Mean",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "rich",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "rich",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "poor",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "thick",
+   "first": "thick",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "thick",
+   "first": "thick",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "thin",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "expensive",
+   "first": "expensive",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "expensive",
+   "first": "expensive",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "cheap",
+   "first": "cheap",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "cheap",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "flat",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "curved",
+   "first": "curved",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "male",
+   "first": "male",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "male",
+   "first": "male",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "female",
+   "first": "White",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "female",
+   "first": "female",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "tight",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "loose",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Nice",
+   "first": "Nice",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "light",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "light",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "famous",
+   "first": "famous",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "short",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "tall",
+   "first": "tall",
+   "both_hand_ratio": 0.906
+  },
+  {
+   "label": "tall",
+   "first": "tall",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "tall",
+   "first": "tall",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "tall",
+   "first": "tall",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "wide",
+   "first": "wide",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "wide",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "wide",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "wide",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "narrow",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "narrow",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "narrow",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "narrow",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "slow",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "slow",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "slow",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "slow",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "fast",
+   "first": null,
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "fast",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "fast",
+   "first": "fast",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "fast",
+   "first": "it",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "old",
+   "first": "old",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "old",
+   "first": "old",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "old",
+   "first": "old",
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "old",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "young",
+   "first": "young",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "young",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "young",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "young",
+   "first": "young",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "good",
+   "first": null,
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "bad",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "bad",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "bad",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "bad",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "wet",
+   "first": "wet",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "wet",
+   "first": "wet",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "wet",
+   "first": "Newspaper",
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "wet",
+   "first": "wet",
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Dog",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Dog",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Cat",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Cat",
+   "first": null,
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Cat",
+   "first": "T-Shirt",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Cat",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Fish",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Fish",
+   "first": "Mouse",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Fish",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Fish",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Cow",
+   "first": null,
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Hat",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Dress",
+   "first": "Colour",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Dress",
+   "first": null,
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Dress",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Dress",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Suit",
+   "first": "Suit",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Suit",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Suit",
+   "first": "Suit",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Suit",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Skirt",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Skirt",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Skirt",
+   "first": "Skirt",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Skirt",
+   "first": "Pant",
+   "both_hand_ratio": 0.906
+  },
+  {
+   "label": "Shirt",
+   "first": "Shirt",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Shirt",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Shirt",
+   "first": "Shirt",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Shirt",
+   "first": "Shirt",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Clock",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Clock",
+   "first": "Clock",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Clock",
+   "first": "City",
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Lamp",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Lamp",
+   "first": "Key",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Lamp",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Computer",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Computer",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Computer",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Teacher",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Student",
+   "first": "Student",
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Student",
+   "first": "Student",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Student",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Lawyer",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Lawyer",
+   "first": "Lawyer",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Lawyer",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Doctor",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Doctor",
+   "first": "Doctor",
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Doctor",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Patient",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Patient",
+   "first": "Patient",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Patient",
+   "first": "Patient",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Waiter",
+   "first": "Waiter",
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Waiter",
+   "first": "Waiter",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Waiter",
+   "first": "Waiter",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Secretary",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Secretary",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Secretary",
+   "first": "Secretary",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Baby",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Baby",
+   "first": "Baby",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Baby",
+   "first": "Baby",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Baby",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Man",
+   "first": "Man",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Man",
+   "first": "male",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Man",
+   "first": "male",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Man",
+   "first": "male",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Woman",
+   "first": "Woman",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Woman",
+   "first": "Woman",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Woman",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Woman",
+   "first": "White",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Brother",
+   "first": "Sister",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Sister",
+   "first": "Sister",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Sister",
+   "first": "Sister",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Sister",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Sister",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "we",
+   "first": "we",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "we",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "we",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "we",
+   "first": "we",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "you (plural)",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "they",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "they",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "they",
+   "first": "they",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "they",
+   "first": "they",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "loud",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "loud",
+   "first": "loud",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "quiet",
+   "first": "quiet",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "sad",
+   "first": "sad",
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Beautiful",
+   "first": "Beautiful",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Ugly",
+   "first": "Ugly",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Ugly",
+   "first": "Ugly",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Deaf",
+   "first": "Deaf",
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Blind",
+   "first": "Blind",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "high",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "high",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "low",
+   "first": "low",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "soft",
+   "first": "soft",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "hard",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "hard",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "deep",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "deep",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "shallow",
+   "first": "shallow",
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "clean",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "dirty",
+   "first": "dirty",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "strong",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "strong",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "weak",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "weak",
+   "first": "weak",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "dead",
+   "first": "dead",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "alive",
+   "first": "alive",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "heavy",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Mouse",
+   "first": "Mouse",
+   "both_hand_ratio": 0.906
+  },
+  {
+   "label": "Mouse",
+   "first": "Mouse",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Mouse",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Mouse",
+   "first": "Priest",
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Horse",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Horse",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Horse",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Horse",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Animal",
+   "first": "Animal",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Animal",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Animal",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Animal",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Second",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Second",
+   "first": "Second",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Morning",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Afternoon",
+   "first": "Boy",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Evening",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Night",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Laptop",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Laptop",
+   "first": "Laptop",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Laptop",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Screen",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Screen",
+   "first": "Screen",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Screen",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Camera",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Camera",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Camera",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Television",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Television",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Television",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Radio",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Radio",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Radio",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Hello",
+   "first": null,
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "How are you",
+   "first": "loud",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "How are you",
+   "first": "How are you",
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "How are you",
+   "first": "How are you",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "How are you",
+   "first": "loud",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Alright",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Alright",
+   "first": "Alright",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Alright",
+   "first": "Alright",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Alright",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Good Morning",
+   "first": "Good Morning",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Good afternoon",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Good afternoon",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Good afternoon",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Good afternoon",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Good afternoon",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Good afternoon",
+   "first": "Good afternoon",
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Table",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Table",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Table",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Chair",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Chair",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Chair",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Bed",
+   "first": "Waiter",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Bed",
+   "first": "Hat",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Bed",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Dream",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Dream",
+   "first": "Year",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Dream",
+   "first": "Dream",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Door",
+   "first": "Door",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Door",
+   "first": "Door",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Door",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Bedroom",
+   "first": "Bed",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Bedroom",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Bedroom",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Kitchen",
+   "first": "Kitchen",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Kitchen",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Kitchen",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Bathroom",
+   "first": "Bathroom",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Bathroom",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Bathroom",
+   "first": "Bathroom",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Pencil",
+   "first": "Pencil",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Pencil",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Pencil",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Pen",
+   "first": "Pen",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Photograph",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Photograph",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Photograph",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Soap",
+   "first": "Soap",
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Soap",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Soap",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Book",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Book",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Book",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Page",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Page",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Page",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Police",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Police",
+   "first": "Police",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Police",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Soldier",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Soldier",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Soldier",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Artist",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Artist",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Artist",
+   "first": "Artist",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Author",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Author",
+   "first": "Author",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Author",
+   "first": "Author",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Manager",
+   "first": "Manager",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Manager",
+   "first": "Manager",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Manager",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Reporter",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Reporter",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Reporter",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Actor",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Actor",
+   "first": "Actor",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Actor",
+   "first": "Actor",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Job",
+   "first": "Job",
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Job",
+   "first": "Job",
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Job",
+   "first": "Job",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "City",
+   "first": "City",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "City",
+   "first": "City",
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "City",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "City",
+   "first": "How are you",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Street or Road",
+   "first": "Street or Road",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Street or Road",
+   "first": "Street or Road",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Street or Road",
+   "first": null,
+   "both_hand_ratio": 0.344
+  },
+  {
+   "label": "Street or Road",
+   "first": "Street or Road",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Train Station",
+   "first": "Train Station",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Train Station",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Train Station",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Train Station",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Restaurant",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Restaurant",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Restaurant",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Restaurant",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Sport",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Sport",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Sport",
+   "first": "Animal",
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Exercise",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Exercise",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Exercise",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Ball",
+   "first": "Ball",
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Ball",
+   "first": "Ball",
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Ball",
+   "first": "Ball",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Price",
+   "first": "Price",
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Price",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Price",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Sign",
+   "first": "Sign",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Sign",
+   "first": "Sign",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Sign",
+   "first": "Key",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Science",
+   "first": "Science",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Science",
+   "first": "Science",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Science",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "God",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "God",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "God",
+   "first": null,
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "hot",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "hot",
+   "first": "hot",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "cold",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "cold",
+   "first": "cold",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "cold",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "cold",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "warm",
+   "first": "warm",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "warm",
+   "first": "warm",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "warm",
+   "first": "warm",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "warm",
+   "first": "warm",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "cool",
+   "first": "cool",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "cool",
+   "first": "cool",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "cool",
+   "first": "cool",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "cool",
+   "first": "thick",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "sick",
+   "first": "sick",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "sick",
+   "first": null,
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "sick",
+   "first": "sick",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "sick",
+   "first": "sick",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "healthy",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "healthy",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "healthy",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "healthy",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Pant",
+   "first": "Pant",
+   "both_hand_ratio": 0.906
+  },
+  {
+   "label": "Pant",
+   "first": "Pant",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Pant",
+   "first": "Pant",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Pant",
+   "first": null,
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Pocket",
+   "first": "Pocket",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Pocket",
+   "first": "Pocket",
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Pocket",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Pocket",
+   "first": "Pocket",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Clothing",
+   "first": "Clothing",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Clothing",
+   "first": "Clothing",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Clothing",
+   "first": "Dress",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Clothing",
+   "first": "Clothing",
+   "both_hand_ratio": 0.875
+  },
+  {
+   "label": "Tomorrow",
+   "first": "Tomorrow",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Yesterday",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Week",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Month",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Year",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Hour",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Minute",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Good evening",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Good evening",
+   "first": "Good night",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Good evening",
+   "first": null,
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Good evening",
+   "first": "Good evening",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Good evening",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Good evening",
+   "first": "Good evening",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Good evening",
+   "first": "Good evening",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Good night",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Good night",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Good night",
+   "first": "Good night",
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Good night",
+   "first": "Good night",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Thank you",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Pleased",
+   "first": "Pleased",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Pleased",
+   "first": "Pleased",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Pleased",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "Pleased",
+   "first": "Pleased",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Bus",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Bus",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Bus",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Bus",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Boat",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Boat",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "Boat",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Boat",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "train ticket",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "train ticket",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Transportation",
+   "first": "Transportation",
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Transportation",
+   "first": "Transportation",
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Transportation",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Transportation",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Family",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Family",
+   "first": "Family",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Family",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Grandfather",
+   "first": "Grandfather",
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "Grandfather",
+   "first": "Grandfather",
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "Grandfather",
+   "first": "Grandfather",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "Grandmother",
+   "first": "Grandmother",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "Grandmother",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Grandmother",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Husband",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Husband",
+   "first": "Husband",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Husband",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Husband",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Wife",
+   "first": null,
+   "both_hand_ratio": 0.25
+  },
+  {
+   "label": "Wife",
+   "first": null,
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Wife",
+   "first": null,
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Wife",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "King",
+   "first": "King",
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "King",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "King",
+   "first": "King",
+   "both_hand_ratio": 0.812
+  },
+  {
+   "label": "King",
+   "first": "King",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Queen",
+   "first": "Queen",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "Queen",
+   "first": "Queen",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "Queen",
+   "first": "Queen",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "Queen",
+   "first": "Queen",
+   "both_hand_ratio": 0.656
+  },
+  {
+   "label": "President",
+   "first": null,
+   "both_hand_ratio": 0.594
+  },
+  {
+   "label": "President",
+   "first": null,
+   "both_hand_ratio": 0.531
+  },
+  {
+   "label": "President",
+   "first": null,
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "President",
+   "first": "President",
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Neighbour",
+   "first": "Neighbour",
+   "both_hand_ratio": 0.438
+  },
+  {
+   "label": "Neighbour",
+   "first": "Neighbour",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Neighbour",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Neighbour",
+   "first": null,
+   "both_hand_ratio": 0.469
+  },
+  {
+   "label": "Court",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "School",
+   "first": null,
+   "both_hand_ratio": 0.375
+  },
+  {
+   "label": "School",
+   "first": null,
+   "both_hand_ratio": 0.219
+  },
+  {
+   "label": "School",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "School",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Office",
+   "first": "Office",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Office",
+   "first": null,
+   "both_hand_ratio": 0.031
+  },
+  {
+   "label": "Office",
+   "first": "Green",
+   "both_hand_ratio": 0.781
+  },
+  {
+   "label": "Office",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "University",
+   "first": "University",
+   "both_hand_ratio": 0.75
+  },
+  {
+   "label": "University",
+   "first": null,
+   "both_hand_ratio": 0.719
+  },
+  {
+   "label": "University",
+   "first": "University",
+   "both_hand_ratio": 0.844
+  },
+  {
+   "label": "University",
+   "first": "University",
+   "both_hand_ratio": 0.312
+  },
+  {
+   "label": "Park",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Park",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Park",
+   "first": "Park",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Park",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Religion",
+   "first": "Religion",
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Religion",
+   "first": "Religion",
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Religion",
+   "first": null,
+   "both_hand_ratio": 0.688
+  },
+  {
+   "label": "Death",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Medicine",
+   "first": "Medicine",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Medicine",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Medicine",
+   "first": null,
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Money",
+   "first": "Money",
+   "both_hand_ratio": 0.625
+  },
+  {
+   "label": "Money",
+   "first": null,
+   "both_hand_ratio": 0.062
+  },
+  {
+   "label": "Money",
+   "first": null,
+   "both_hand_ratio": 0.094
+  },
+  {
+   "label": "Bill",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Bill",
+   "first": null,
+   "both_hand_ratio": 0.125
+  },
+  {
+   "label": "Bill",
+   "first": null,
+   "both_hand_ratio": 0.188
+  },
+  {
+   "label": "Marriage",
+   "first": "Marriage",
+   "both_hand_ratio": 0.562
+  },
+  {
+   "label": "Marriage",
+   "first": null,
+   "both_hand_ratio": 0.156
+  },
+  {
+   "label": "Marriage",
+   "first": null,
+   "both_hand_ratio": 0.406
+  },
+  {
+   "label": "Team",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Team",
+   "first": null,
+   "both_hand_ratio": 0.281
+  },
+  {
+   "label": "Team",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Race (ethnicity)",
+   "first": null,
+   "both_hand_ratio": 0.5
+  },
+  {
+   "label": "Race (ethnicity)",
+   "first": null,
+   "both_hand_ratio": 0.0
+  },
+  {
+   "label": "Race (ethnicity)",
+   "first": null,
+   "both_hand_ratio": 0.0
+  }
+ ]
+}

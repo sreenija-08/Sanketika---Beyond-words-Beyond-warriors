@@ -1,0 +1,127 @@
+{
+ "steps": {
+  "2": {
+   "val": {
+    "0.0": {
+     "n": 259,
+     "correct_%": 66.4,
+     "wrong_%": 25.9,
+     "no_word_%": 7.7,
+     "precision_%": 72.0
+    },
+    "0.3": {
+     "n": 259,
+     "correct_%": 64.5,
+     "wrong_%": 20.1,
+     "no_word_%": 15.4,
+     "precision_%": 76.3
+    },
+    "0.4": {
+     "n": 259,
+     "correct_%": 61.8,
+     "wrong_%": 14.7,
+     "no_word_%": 23.6,
+     "precision_%": 80.8
+    },
+    "0.5": {
+     "n": 259,
+     "correct_%": 56.0,
+     "wrong_%": 10.8,
+     "no_word_%": 33.2,
+     "precision_%": 83.8
+    },
+    "0.6": {
+     "n": 259,
+     "correct_%": 52.1,
+     "wrong_%": 7.3,
+     "no_word_%": 40.5,
+     "precision_%": 87.7
+    },
+    "0.7": {
+     "n": 259,
+     "correct_%": 45.9,
+     "wrong_%": 6.9,
+     "no_word_%": 47.1,
+     "precision_%": 86.9
+    },
+    "0.8": {
+     "n": 259,
+     "correct_%": 39.4,
+     "wrong_%": 3.9,
+     "no_word_%": 56.8,
+     "precision_%": 91.1
+    }
+   },
+   "test": {
+    "0.0": {
+     "n": 669,
+     "correct_%": 64.1,
+     "wrong_%": 29.9,
+     "no_word_%": 6.0,
+     "precision_%": 68.2
+    },
+    "0.3": {
+     "n": 669,
+     "correct_%": 62.6,
+     "wrong_%": 23.8,
+     "no_word_%": 13.6,
+     "precision_%": 72.5
+    },
+    "0.4": {
+     "n": 669,
+     "correct_%": 59.2,
+     "wrong_%": 18.8,
+     "no_word_%": 22.0,
+     "precision_%": 75.9
+    },
+    "0.5": {
+     "n": 669,
+     "correct_%": 55.2,
+     "wrong_%": 15.8,
+     "no_word_%": 29.0,
+     "precision_%": 77.7
+    },
+    "0.6": {
+     "n": 669,
+     "correct_%": 50.8,
+     "wrong_%": 11.5,
+     "no_word_%": 37.7,
+     "precision_%": 81.5
+    },
+    "0.7": {
+     "n": 669,
+     "correct_%": 46.0,
+     "wrong_%": 8.5,
+     "no_word_%": 45.4,
+     "precision_%": 84.4
+    },
+    "0.8": {
+     "n": 669,
+     "correct_%": 39.5,
+     "wrong_%": 4.3,
+     "no_word_%": 56.2,
+     "precision_%": 90.1
+    }
+   },
+   "test_mean_decisions_per_clip": 0.94
+  }
+ },
+ "still_hand_false_word_%": {
+  "0.0": 4.9,
+  "0.3": 4.6,
+  "0.4": 4.0,
+  "0.5": 3.8,
+  "0.6": 2.9,
+  "0.7": 1.4,
+  "0.8": 1.4
+ },
+ "still_hand_samples": 346,
+ "settings": {
+  "end_no_hand_frames": 4,
+  "min_frames": 5,
+  "max_frames": 45,
+  "min_motion": 0.012
+ },
+ "elapsed_s": 314,
+ "note": "step 1 ~13 frames/s, 2 ~6.5/s (browser), 3 ~4.3/s. Threshold chosen on val. INCLUDE split not signer-independent."
+}

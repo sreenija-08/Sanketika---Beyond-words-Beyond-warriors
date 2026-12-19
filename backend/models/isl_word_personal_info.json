@@ -1,0 +1,32 @@
+{
+ "trained_at": "2026-12-19 10:11:56",
+ "words": [
+  "healthy"
+ ],
+ "samples_used": 6,
+ "held_out": 1,
+ "held_out_before": [
+  {
+   "word": "healthy",
+   "predicted": "loud",
+   "confidence": 0.37,
+   "correct": false
+  }
+ ],
+ "held_out_after": [
+  {
+   "word": "healthy",
+   "predicted": "healthy",
+   "confidence": 0.68,
+   "correct": true
+  }
+ ],
+ "held_out_correct_before": 0,
+ "held_out_correct_after": 1,
+ "include_val_accuracy_before": 0.8764,
+ "include_val_accuracy_after": 0.8726,
+ "base_model": "E:\\sanketika\\backend\\models\\isl_pytorch_gru.pt",
+ "base_sha256": "2bacbece201208effe72fadb540554dcbe89b66b694f9991c43e1d91a0af7450",
+ "features": "v2_shape_motion",
+ "note": "Held-out = the newest sample of each word, never trained on. One person, few samples: a small check, not a benchmark."
+}

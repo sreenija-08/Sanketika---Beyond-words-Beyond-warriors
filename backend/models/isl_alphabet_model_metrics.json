@@ -1,0 +1,192 @@
+{
+  "dataset": "ISLAN Multi-Signers (CC BY 4.0), static images, MediaPipe two-hand landmarks",
+  "protocol": "leave-one-signer-out over 6 signers (signer-independent)",
+  "images_used": 346,
+  "classes": [
+    "1",
+    "10",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "n_classes": 36,
+  "images_per_class_min_max": [
+    5,
+    12
+  ],
+  "majority_baseline_accuracy": 0.0348,
+  "preprocessing": "in-plane orientation normalisation (wrist->middle knuckle up) + app normalize_two_hands; mirror + rotation/jitter augmentation on training folds only",
+  "candidates": {
+    "random_forest": {
+      "mean_accuracy": 0.718,
+      "std_accuracy": 0.0541,
+      "mean_macro_f1": 0.6789,
+      "per_held_out_signer": {
+        "Signer_1": {
+          "n": 59,
+          "accuracy": 0.7797
+        },
+        "Signer_2": {
+          "n": 60,
+          "accuracy": 0.7333
+        },
+        "Signer_3": {
+          "n": 60,
+          "accuracy": 0.7833
+        },
+        "Signer_4": {
+          "n": 60,
+          "accuracy": 0.7
+        },
+        "Signer_5": {
+          "n": 57,
+          "accuracy": 0.6316
+        },
+        "Signer_6": {
+          "n": 50,
+          "accuracy": 0.68
+        }
+      }
+    },
+    "rbf_svm": {
+      "mean_accuracy": 0.7417,
+      "std_accuracy": 0.0755,
+      "mean_macro_f1": 0.7034,
+      "per_held_out_signer": {
+        "Signer_1": {
+          "n": 59,
+          "accuracy": 0.7627
+        },
+        "Signer_2": {
+          "n": 60,
+          "accuracy": 0.6833
+        },
+        "Signer_3": {
+          "n": 60,
+          "accuracy": 0.8167
+        },
+        "Signer_4": {
+          "n": 60,
+          "accuracy": 0.8333
+        },
+        "Signer_5": {
+          "n": 57,
+          "accuracy": 0.614
+        },
+        "Signer_6": {
+          "n": 50,
+          "accuracy": 0.74
+        }
+      }
+    },
+    "mlp": {
+      "mean_accuracy": 0.6968,
+      "std_accuracy": 0.062,
+      "mean_macro_f1": 0.6584,
+      "per_held_out_signer": {
+        "Signer_1": {
+          "n": 59,
+          "accuracy": 0.6441
+        },
+        "Signer_2": {
+          "n": 60,
+          "accuracy": 0.7
+        },
+        "Signer_3": {
+          "n": 60,
+          "accuracy": 0.75
+        },
+        "Signer_4": {
+          "n": 60,
+          "accuracy": 0.8
+        },
+        "Signer_5": {
+          "n": 57,
+          "accuracy": 0.6667
+        },
+        "Signer_6": {
+          "n": 50,
+          "accuracy": 0.62
+        }
+      }
+    }
+  },
+  "chosen": "rbf_svm",
+  "confidence_vs_accuracy_leave_one_signer_out": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy_of_accepted": 0.743
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.902,
+      "accuracy_of_accepted": 0.795
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.812,
+      "accuracy_of_accepted": 0.843
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.731,
+      "accuracy_of_accepted": 0.866
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.601,
+      "accuracy_of_accepted": 0.889
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.477,
+      "accuracy_of_accepted": 0.927
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.306,
+      "accuracy_of_accepted": 0.953
+    }
+  ],
+  "recommended_confidence_threshold": 0.5,
+  "caveats": [
+    "Only 6 signers and about 10 images per class: expect lower accuracy on new people, lighting and backgrounds than these studio-style photos.",
+    "The photos are static; J and Z are motion signs and only their snapshot images are used.",
+    "Choosing among 3 candidates on the same 6 folds makes the winner's score slightly optimistic.",
+    "Single-handed and double-handed variants of a letter share one label.",
+    "Not yet validated on live webcam frames; the live hand-slot (left/right) convention is assumed to match the photos."
+  ],
+  "preprocessing_version": "2.0_two_hand_128+upright"
+}

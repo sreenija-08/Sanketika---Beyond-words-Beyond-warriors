@@ -1,0 +1,241 @@
+{
+  "protocol": "leave-one-ISLAN-signer-out (6 folds); ISL Hand Gesture used only as training data",
+  "islan_test_images": 346,
+  "islan_two_handed_share": 0.315,
+  "arms": {
+    "A_islan_only": {
+      "mean": {
+        "all": 0.7306,
+        "one_handed": 0.7381,
+        "two_handed": 0.727,
+        "letters_only": 0.7485,
+        "std_all": 0.0656
+      },
+      "per_held_out_signer": {
+        "Signer_1": {
+          "all": 0.7119,
+          "one_handed": 0.6744,
+          "two_handed": 0.8125,
+          "letters_only": 0.7143,
+          "n": 59
+        },
+        "Signer_2": {
+          "all": 0.6833,
+          "one_handed": 0.6944,
+          "two_handed": 0.6667,
+          "letters_only": 0.76,
+          "n": 60
+        },
+        "Signer_3": {
+          "all": 0.7833,
+          "one_handed": 0.8293,
+          "two_handed": 0.6842,
+          "letters_only": 0.8,
+          "n": 60
+        },
+        "Signer_4": {
+          "all": 0.8333,
+          "one_handed": 0.8718,
+          "two_handed": 0.7619,
+          "letters_only": 0.86,
+          "n": 60
+        },
+        "Signer_5": {
+          "all": 0.6316,
+          "one_handed": 0.617,
+          "two_handed": 0.7,
+          "letters_only": 0.617,
+          "n": 57
+        },
+        "Signer_6": {
+          "all": 0.74,
+          "one_handed": 0.7419,
+          "two_handed": 0.7368,
+          "letters_only": 0.74,
+          "n": 50
+        }
+      }
+    },
+    "B_islan_plus_ihg_cap40": {
+      "mean": {
+        "all": 0.7285,
+        "one_handed": 0.7332,
+        "two_handed": 0.7471,
+        "letters_only": 0.7354,
+        "std_all": 0.0439
+      },
+      "per_held_out_signer": {
+        "Signer_1": {
+          "all": 0.7288,
+          "one_handed": 0.6744,
+          "two_handed": 0.875,
+          "letters_only": 0.6939,
+          "n": 59
+        },
+        "Signer_2": {
+          "all": 0.7,
+          "one_handed": 0.75,
+          "two_handed": 0.625,
+          "letters_only": 0.76,
+          "n": 60
+        },
+        "Signer_3": {
+          "all": 0.75,
+          "one_handed": 0.7561,
+          "two_handed": 0.7368,
+          "letters_only": 0.76,
+          "n": 60
+        },
+        "Signer_4": {
+          "all": 0.7833,
+          "one_handed": 0.7949,
+          "two_handed": 0.7619,
+          "letters_only": 0.8,
+          "n": 60
+        },
+        "Signer_5": {
+          "all": 0.6491,
+          "one_handed": 0.617,
+          "two_handed": 0.8,
+          "letters_only": 0.6383,
+          "n": 57
+        },
+        "Signer_6": {
+          "all": 0.76,
+          "one_handed": 0.8065,
+          "two_handed": 0.6842,
+          "letters_only": 0.76,
+          "n": 50
+        }
+      },
+      "ihg": {
+        "available_with_hand": 4105,
+        "used": 539,
+        "from_fallback": 494
+      }
+    },
+    "B_islan_plus_ihg_cap120": {
+      "mean": {
+        "all": 0.7302,
+        "one_handed": 0.727,
+        "two_handed": 0.7726,
+        "letters_only": 0.7287,
+        "std_all": 0.0505
+      },
+      "per_held_out_signer": {
+        "Signer_1": {
+          "all": 0.7288,
+          "one_handed": 0.6744,
+          "two_handed": 0.875,
+          "letters_only": 0.6939,
+          "n": 59
+        },
+        "Signer_2": {
+          "all": 0.7,
+          "one_handed": 0.75,
+          "two_handed": 0.625,
+          "letters_only": 0.74,
+          "n": 60
+        },
+        "Signer_3": {
+          "all": 0.8,
+          "one_handed": 0.8049,
+          "two_handed": 0.7895,
+          "letters_only": 0.8,
+          "n": 60
+        },
+        "Signer_4": {
+          "all": 0.7833,
+          "one_handed": 0.7949,
+          "two_handed": 0.7619,
+          "letters_only": 0.78,
+          "n": 60
+        },
+        "Signer_5": {
+          "all": 0.6491,
+          "one_handed": 0.5957,
+          "two_handed": 0.9,
+          "letters_only": 0.6383,
+          "n": 57
+        },
+        "Signer_6": {
+          "all": 0.72,
+          "one_handed": 0.7419,
+          "two_handed": 0.6842,
+          "letters_only": 0.72,
+          "n": 50
+        }
+      },
+      "ihg": {
+        "available_with_hand": 4105,
+        "used": 1479,
+        "from_fallback": 1332
+      }
+    },
+    "C_ihg_only_on_islan_letters": {
+      "mean": {
+        "all": 0.1591,
+        "one_handed": 0.213,
+        "two_handed": 0.0636,
+        "letters_only": 0.1591,
+        "std_all": 0.0203
+      },
+      "per_held_out_signer": {
+        "Signer_1": {
+          "all": 0.1429,
+          "one_handed": 0.1765,
+          "two_handed": 0.0667,
+          "letters_only": 0.1429,
+          "n": 49
+        },
+        "Signer_2": {
+          "all": 0.14,
+          "one_handed": 0.2143,
+          "two_handed": 0.0455,
+          "letters_only": 0.14,
+          "n": 50
+        },
+        "Signer_3": {
+          "all": 0.18,
+          "one_handed": 0.25,
+          "two_handed": 0.0556,
+          "letters_only": 0.18,
+          "n": 50
+        },
+        "Signer_4": {
+          "all": 0.16,
+          "one_handed": 0.2333,
+          "two_handed": 0.05,
+          "letters_only": 0.16,
+          "n": 50
+        },
+        "Signer_5": {
+          "all": 0.1915,
+          "one_handed": 0.2105,
+          "two_handed": 0.1111,
+          "letters_only": 0.1915,
+          "n": 47
+        },
+        "Signer_6": {
+          "all": 0.14,
+          "one_handed": 0.1935,
+          "two_handed": 0.0526,
+          "letters_only": 0.14,
+          "n": 50
+        }
+      },
+      "ihg": {
+        "available_with_hand": 4105,
+        "used": 1479,
+        "from_fallback": 1332
+      }
+    }
+  },
+  "best_cap_beating_A": null,
+  "caveats": [
+    "ISL Hand Gesture has one signer and one background; its 550 images per letter are near-duplicate video frames.",
+    "About two thirds of its images gave no MediaPipe hand even with the lower-threshold fallback; only images with a hand are used.",
+    "Choosing the cap on the same 6 folds makes the B score slightly optimistic.",
+    "Still not a live-webcam result."
+  ]
+}

@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanketika — Pitch Deck & Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-card: #131b2e;
+      --bg-card-hover: #1c2742;
+      --border-color: #233152;
+      --teal-primary: #06b6d4;
+      --teal-glow: rgba(6, 182, 212, 0.25);
+      --blue-accent: #3b82f6;
+      --emerald-accent: #10b981;
+      --amber-accent: #f59e0b;
+      --rose-accent: #f43f5e;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --slide-width: 1200px;
+      --slide-height: 675px; /* 16:9 ratio */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #060911;
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow-x: hidden;
+      user-select: none;
+    }
+
+    /* Top Action Bar */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 54px;
+      background: rgba(11, 15, 25, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      z-index: 100;
+    }
+
+    .brand-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--teal-primary), var(--blue-accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      box-shadow: 0 0 12px var(--teal-glow);
+    }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-ctrl {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-ctrl:hover {
+      background: var(--bg-card-hover);
+      color: var(--text-primary);
+      border-color: var(--teal-primary);
+    }
+
+    .btn-ctrl.active {
+      background: rgba(6, 182, 212, 0.15);
+      border-color: var(--teal-primary);
+      color: var(--teal-primary);
+    }
+
+    .slide-counter {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Presentation Stage */
+    .deck-viewport {
+      width: 100vw;
+      height: calc(100vh - 54px - 48px);
+      margin-top: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .slide-container {
+      width: min(var(--slide-width), 95vw);
+      height: min(var(--slide-height), calc(95vw * 9 / 16));
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Slide Elements */
+    .slide {
+      position: absolute;
+      inset: 0;
+      padding: 44px 52px;
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.98) translateY(12px);
+      transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .slide.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1) translateY(0);
+      z-index: 2;
+    }
+
+    /* Slide Header */
+    .slide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 24px;
+    }
+
+    .slide-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--teal-primary);
+      background: rgba(6, 182, 212, 0.1);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .slide-title {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #fff;
+      line-height: 1.15;
+    }
+
+    .slide-subtitle {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+      max-width: 800px;
+    }
+
+    /* Slide Content Grids */
+    .content-grid {
+      display: grid;
+      gap: 20px;
+      flex: 1;
+      align-items: stretch;
+    }
+
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+    .grid-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+    .grid-2-1 { grid-template-columns: 2fr 1fr; }
+    .grid-1-2 { grid-template-columns: 1fr 2fr; }
+
+    /* Modern Cards */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.25s ease;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      transition: background 0.25s ease;
+    }
+
+    .card.teal-top::before { background: var(--teal-primary); }
+    .card.blue-top::before { background: var(--blue-accent); }
+    .card.emerald-top::before { background: var(--emerald-accent); }
+    .card.amber-top::before { background: var(--amber-accent); }
+    .card.rose-top::before { background: var(--rose-accent); }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card-title .icon-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .bullet-list li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--teal-primary);
+      font-size: 13px;
+    }
+
+    .bullet-list strong {
+      color: var(--text-primary);
+    }
+
+    /* Stat Highlight Box */
+    .stat-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed var(--border-color);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 38px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--teal-primary), var(--blue-accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Diagram / Pipeline Flow */
+    .pipeline-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(19, 27, 46, 0.6);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 18px 24px;
+      margin-top: 8px;
+    }
+
+    .pipeline-node {
+      background: #1c2742;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 14px 18px;
+      flex: 1;
+      text-align: center;
+      position: relative;
+    }
+
+    .pipeline-node.active-node {
+      border-color: var(--teal-primary);
+      box-shadow: 0 0 15px var(--teal-glow);
+    }
+
+    .pipeline-node h4 {
+      font-size: 14px;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .pipeline-node p {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .pipeline-arrow {
+      color: var(--teal-primary);
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Title Slide Specifics */
+    .slide-hero {
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+      background: radial-gradient(circle at 50% 40%, rgba(6, 182, 212, 0.15) 0%, transparent 70%);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(6, 182, 212, 0.12);
+      border: 1px solid var(--teal-primary);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--teal-primary);
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px var(--teal-glow);
+    }
+
+    .hero-title {
+      font-size: 58px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #ffffff 40%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-tagline {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--teal-primary);
+      margin-bottom: 20px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 780px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    .hero-meta {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-color);
+      padding-top: 20px;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Comparison Table */
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .comparison-table th {
+      text-align: left;
+      padding: 12px 16px;
+      background: #18233c;
+      color: var(--text-primary);
+      font-weight: 700;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .comparison-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-secondary);
+    }
+
+    .comparison-table tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .tag-green {
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 11px;
+    }
+
+    .tag-red {
+      background: rgba(244, 63, 94, 0.15);
+      color: #fb7185;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 11px;
+    }
+
+    /* Speaker Notes Drawer */
+    .notes-drawer {
+      position: fixed;
+      bottom: 48px;
+      left: 0;
+      right: 0;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-color);
+      padding: 16px 28px;
+      transform: translateY(100%);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 90;
+      max-height: 180px;
+      overflow-y: auto;
+    }
+
+    .notes-drawer.open {
+      transform: translateY(0);
+    }
+
+    .notes-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--teal-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .notes-content {
+      font-size: 14px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    /* Bottom Navigation Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 48px;
+      background: rgba(11, 15, 25, 0.85);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      z-index: 100;
+    }
+
+    .progress-track {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--teal-primary), var(--blue-accent));
+      width: 7%;
+      transition: width 0.3s ease;
+      box-shadow: 0 0 10px var(--teal-glow);
+    }
+
+    .nav-btn-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      background: var(--teal-primary);
+      border-color: var(--teal-primary);
+      color: #0b0f19;
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .keyboard-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .kbd {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+
+    /* Overview Modal Drawer */
+    .overview-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 9, 17, 0.94);
+      backdrop-filter: blur(20px);
+      z-index: 200;
+      padding: 60px 40px;
+      display: none;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .overview-modal.open {
+      display: flex;
+    }
+
+    .overview-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .thumb-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+      position: relative;
+    }
+
+    .thumb-card:hover {
+      border-color: var(--teal-primary);
+      transform: translateY(-2px);
+    }
+
+    .thumb-card.active-thumb {
+      border-color: var(--teal-primary);
+      background: rgba(6, 182, 212, 0.1);
+    }
+
+    .thumb-number {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--teal-primary);
+      margin-bottom: 6px;
+    }
+
+    .thumb-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    /* Print Styles (Ctrl+P -> Clean PDF Handout) */
+    @media print {
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .top-bar, .bottom-bar, .notes-drawer, .overview-modal {
+        display: none !important;
+      }
+      .deck-viewport {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+      }
+      .slide-container {
+        border: none !important;
+        box-shadow: none !important;
+        width: 100% !important;
+        height: auto !important;
+      }
+      .slide {
+        position: relative !important;
+        opacity: 1 !important;
+        transform: none !important;
+        page-break-after: always !important;
+        height: 100vh !important;
+        background: #0f172a !important;
+        color: #f8fafc !important;
+        display: flex !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="brand-pill">
+      <div class="brand-icon">सं</div>
+      <span>SANKETIKA</span>
+      <span style="font-size: 12px; color: var(--text-muted); font-weight: normal; margin-left: 6px;">| AI Accessibility Platform</span>
+    </div>
+
+    <div class="top-controls">
+      <span class="slide-counter" id="slideIndicator">Slide 1 of 14</span>
+      <button class="btn-ctrl" id="btnNotes" title="Toggle Speaker Notes (S)">
+        <span>🎙️ Notes</span>
+      </button>
+      <button class="btn-ctrl" id="btnOverview" title="Slide Overview (O)">
+        <span>🗂️ Grid</span>
+      </button>
+      <button class="btn-ctrl" id="btnFullscreen" title="Fullscreen (F)">
+        <span>⛶ Fullscreen</span>
+      </button>
+      <button class="btn-ctrl" onclick="window.print()" title="Export as PDF / Print">
+        <span>🖨️ PDF</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Deck Viewport -->
+  <main class="deck-viewport">
+    <div class="slide-container" id="slideFrame">
+
+      <!-- SLIDE 1: Title & Hero -->
+      <section class="slide active slide-hero" data-slide="1" data-notes="Welcome everyone. Today we are presenting Sanketika — an AI-powered accessibility platform designed for Deaf and Hard-of-Hearing individuals. Our core vision is 'One shared device. Two-way communication.' We bridge the communication gap in public spaces without requiring expensive interpreters or bulky gloves.">
+        <div class="hero-badge">🚀 AI For Accessibility & Social Good</div>
+        <h1 class="hero-title">संकेतिका  |  SANKETIKA</h1>
+        <p class="hero-tagline">"One Shared Device. Two-Way Communication."</p>
+        <p class="hero-desc">
+          An AI-powered real-time assistive communication and ISL learning platform enabling fluid, dignified two-way dialogue between Deaf and Hearing individuals across critical public touchpoints.
+        </p>
+        <div class="hero-meta">
+          <span>⚡ FastAPI</span>
+          <span>•</span>
+          <span>🖐️ MediaPipe 3D Landmarks</span>
+          <span>•</span>
+          <span>🎙️ Whisper STT</span>
+          <span>•</span>
+          <span>🧠 TensorFlow / Keras</span>
+          <span>•</span>
+          <span>✨ Gemini Flash RAG</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: The Problem -->
+      <section class="slide" data-slide="2" data-notes="Over 70 million individuals worldwide, and 18 million in India alone, are deaf. In critical everyday settings like hospital ERs, metro ticket counters, or police stations, communication fails completely. A deaf patient in an emergency cannot quickly communicate their symptoms, which leads to misdiagnoses and extreme vulnerability.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Problem Statement</span>
+            <h2 class="slide-title">The Silent Barrier in Public Life</h2>
+            <p class="slide-subtitle">Millions of Deaf and Speech-Impaired citizens are excluded from everyday spontaneous interactions.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-3">
+          <div class="card rose-top">
+            <div class="card-title"><span class="icon-badge">🌍</span> 70M+ Global Population</div>
+            <ul class="bullet-list">
+              <li><strong>Over 70 million</strong> Deaf individuals globally; 18M+ in India alone.</li>
+              <li>Sign language (ISL/ASL) is their first language, not spoken or written text.</li>
+              <li>Severe lack of trained sign language interpreters in society.</li>
+            </ul>
+          </div>
+
+          <div class="card rose-top">
+            <div class="card-title"><span class="icon-badge">🏥</span> High-Stakes Public Spaces</div>
+            <ul class="bullet-list">
+              <li><strong>Hospitals & ER:</strong> Life-threatening delays in triage and diagnosis.</li>
+              <li><strong>Transit Hubs:</strong> Confusion over platform changes and ticketing.</li>
+              <li><strong>Govt & Banking:</strong> Inability to navigate civic documentation independently.</li>
+            </ul>
+          </div>
+
+          <div class="card rose-top">
+            <div class="card-title"><span class="icon-badge">💔</span> The Human Cost</div>
+            <ul class="bullet-list">
+              <li>Loss of personal autonomy and constant dependence on family escorts.</li>
+              <li>Pen-and-paper writing is tedious, slow, and fails in emergencies.</li>
+              <li>Social anxiety, exclusion, and systemic employment ceilings.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stat-box" style="margin-top: 18px; display: flex; justify-content: space-around;">
+          <div><div class="stat-number">1 : 10,000</div><div class="stat-label">Ratio of Qualified Interpreters to Deaf Persons</div></div>
+          <div><div class="stat-number">15+ Min</div><div class="stat-label">Average Time Lost in Writing Notes During ER Triage</div></div>
+          <div><div class="stat-number">&lt; 2%</div><div class="stat-label">Hearing Population Fluent in Sign Language</div></div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: The Gap in Existing Solutions -->
+      <section class="slide" data-slide="3" data-notes="Current alternatives all suffer from fatal flaws. Professional interpreters cost $50 to $100 an hour and need days of booking. Speech-to-text apps like Google Live Transcribe only work one-way: the deaf person can read what you say, but still cannot sign back. Sensor gloves are fragile, expensive, and nobody carries them around.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Market Gap</span>
+            <h2 class="slide-title">Why Existing Solutions Fall Short</h2>
+            <p class="slide-subtitle">Current technology offers fragmented, one-way, or cost-prohibitive workarounds.</p>
+          </div>
+        </div>
+
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Solution</th>
+              <th>Two-Way Dialogue?</th>
+              <th>Sign-to-Speech?</th>
+              <th>Hardware Cost</th>
+              <th>Spontaneous Public Use?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Human ISL Interpreters</strong></td>
+              <td><span class="tag-green">Yes</span></td>
+              <td><span class="tag-green">Yes</span></td>
+              <td><span class="tag-red">Exorbitant ($50-100/hr)</span></td>
+              <td><span class="tag-red">No (Requires pre-booking)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Speech-to-Text Apps (e.g. Live Transcribe)</strong></td>
+              <td><span class="tag-red">One-Way Only (Hearing → Deaf)</span></td>
+              <td><span class="tag-red">No (Sign ignored)</span></td>
+              <td><span class="tag-green">Free / Low</span></td>
+              <td><span class="tag-red">Incomplete (Deaf must type)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Smart Sensory Gloves</strong></td>
+              <td><span class="tag-green">Partial</span></td>
+              <td><span class="tag-green">Yes</span></td>
+              <td><span class="tag-red">High ($400 - $1,000+)</span></td>
+              <td><span class="tag-red">Impractical & Fragile</span></td>
+            </tr>
+            <tr style="background: rgba(6, 182, 212, 0.12);">
+              <td><strong>✨ SANKETIKA (Our Solution)</strong></td>
+              <td><span class="tag-green">Yes (Real-time 2-Way)</span></td>
+              <td><span class="tag-green">Yes (MediaPipe + Keras)</span></td>
+              <td><span class="tag-green">Zero Extra Hardware (Standard Web/Tablet)</span></td>
+              <td><span class="tag-green">Instant Everywhere</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="card blue-top" style="margin-top: 20px;">
+          <div class="card-title">💡 The Breakthrough Opportunity</div>
+          <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.5;">
+            By placing a single commodity device (tablet, laptop, or kiosk) between two people, Sanketika turns any desk or counter into an instant, autonomous translation hub.
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: The Solution - Sanketika -->
+      <section class="slide" data-slide="4" data-notes="Here is the Sanketika paradigm: 'One shared device. Two-way communication.' The Deaf user signs directly into the device's camera. MediaPipe extracts 21 hand landmarks, classifies the sign, and speaks aloud through Text-to-Speech. The hearing user speaks naturally, and Whisper AI transcribes their voice into high-contrast accessible text.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Our Solution</span>
+            <h2 class="slide-title">The Sanketika Paradigm: Two-Way Equal Dialogue</h2>
+            <p class="slide-subtitle">Neither party needs to download special apps or own proprietary hardware.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-2">
+          <div class="card teal-top">
+            <div class="card-title"><span class="icon-badge">🖐️</span> For the Deaf / Non-Verbal User</div>
+            <ul class="bullet-list">
+              <li><strong>Natural Sign Language Input:</strong> Sign freely in front of the device webcam without gloves.</li>
+              <li><strong>Real-time Computer Vision:</strong> MediaPipe tracks 21 3D hand landmarks at 30+ FPS.</li>
+              <li><strong>Vocal Speech Output:</strong> Instantly speaks recognized signs aloud to the hearing person via natural TTS.</li>
+              <li><strong>Context Quick Decks:</strong> 1-Tap accessible cards for rapid medical, retail, and transit phrases.</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title"><span class="icon-badge">🗣️</span> For the Hearing Counterparty (Doctor, Clerk, Cashier)</div>
+            <ul class="bullet-list">
+              <li><strong>Zero Sign Language Training Required:</strong> Simply talk normally to the customer or patient.</li>
+              <li><strong>Noise-Robust Speech Recognition:</strong> Whisper AI accurately captures speech even in noisy environments.</li>
+              <li><strong>High-Contrast Typography Display:</strong> Transcribed text appears in bold, legible typography on screen.</li>
+              <li><strong>Conversation History:</strong> Full timestamped transcript prevents misunderstandings.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline-row">
+          <div class="pipeline-node active-node">
+            <h4>Deaf User Signs</h4>
+            <p>MediaPipe 3D Tracking</p>
+          </div>
+          <span class="pipeline-arrow">➔</span>
+          <div class="pipeline-node">
+            <h4>Keras Classifier</h4>
+            <p>Confidence &gt; 0.70</p>
+          </div>
+          <span class="pipeline-arrow">➔</span>
+          <div class="pipeline-node active-node">
+            <h4>Voice Output (TTS)</h4>
+            <p>Hearing person listens</p>
+          </div>
+          <span class="pipeline-arrow">↔</span>
+          <div class="pipeline-node active-node">
+            <h4>Hearing Speaks</h4>
+            <p>Whisper AI Transcribes</p>
+          </div>
+          <span class="pipeline-arrow">➔</span>
+          <div class="pipeline-node">
+            <h4>Accessible Text</h4>
+            <p>Deaf person reads</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: System Architecture -->
+      <section class="slide" data-slide="5" data-notes="Let's look under the hood at our 4-tier architecture. Tier 1 is device input via standard webcams and microphones. Tier 2 handles computer vision landmark extraction and Whisper audio chunking. Tier 3 is our intelligence core: TensorFlow sign classification and Gemini Flash RAG. Tier 4 serves the results through high-speed FastAPI and MySQL storage.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Technical Architecture</span>
+            <h2 class="slide-title">Production-Ready 4-Tier Pipeline</h2>
+            <p class="slide-subtitle">Engineered for sub-150ms roundtrip latency and rock-solid reliability.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-4">
+          <div class="card teal-top">
+            <div class="card-title"><span class="icon-badge">1</span> Input Tier</div>
+            <ul class="bullet-list">
+              <li><strong>RGB Camera Stream:</strong> 720p/1080p video feed capture.</li>
+              <li><strong>Audio Microphone:</strong> Real-time 16kHz audio buffer.</li>
+              <li><strong>Device Agnostic:</strong> Runs on tablets, laptops, kiosks, or smartphones.</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title"><span class="icon-badge">2</span> Perception Tier</div>
+            <ul class="bullet-list">
+              <li><strong>MediaPipe Hands:</strong> 21 3D landmarks per hand coordinates.</li>
+              <li><strong>Wrist Normalization:</strong> Spatial scale and rotation invariance.</li>
+              <li><strong>Whisper STT:</strong> Robust multilingual speech-to-text.</li>
+            </ul>
+          </div>
+
+          <div class="card emerald-top">
+            <div class="card-title"><span class="icon-badge">3</span> Intelligence Tier</div>
+            <ul class="bullet-list">
+              <li><strong>Keras Sign Classifier:</strong> Neural gesture prediction.</li>
+              <li><strong>Confidence Guardrail:</strong> Threshold 0.70 with smart retries.</li>
+              <li><strong>Gemini Flash RAG:</strong> Grounded ISL tutoring and context help.</li>
+            </ul>
+          </div>
+
+          <div class="card amber-top">
+            <div class="card-title"><span class="icon-badge">4</span> Service & DB Tier</div>
+            <ul class="bullet-list">
+              <li><strong>FastAPI Core:</strong> High-concurrency async endpoints.</li>
+              <li><strong>MySQL 8.0:</strong> 6 relational schemas with SQLAlchemy ORM.</li>
+              <li><strong>JWT Security:</strong> Bcrypt password hashing and auth.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 14px; background: rgba(6, 182, 212, 0.05); border-color: rgba(6, 182, 212, 0.3);">
+          <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px;">
+            <span>⚡ <strong>End-to-End Latency Target:</strong> &lt; 150ms for Sign Recognition | &lt; 400ms for Speech-to-Text</span>
+            <span>🔒 <strong>Privacy:</strong> Video frames processed in memory; zero biometric video persisted</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: Feature 1 - Sign Recognition -->
+      <section class="slide" data-slide="6" data-notes="Our sign recognition engine doesn't just pass raw video to a heavyweight server. We extract 21 3D hand landmarks right at the edge using MediaPipe, normalize coordinates relative to the wrist, and feed them to our lightweight neural classifier. If the confidence is below 70 percent, we gracefully prompt the user to re-sign rather than giving false information.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Core Feature #1</span>
+            <h2 class="slide-title">Real-Time Sign Recognition Engine</h2>
+            <p class="slide-subtitle">High-precision hand landmark extraction paired with neural gesture classification.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-2">
+          <div class="card teal-top">
+            <div class="card-title">🖐️ MediaPipe Landmark Processing</div>
+            <ul class="bullet-list">
+              <li><strong>21 Keypoints per Hand:</strong> Tracks fingertips, knuckles, palm center, and wrist coordinates in 3D (X, Y, Z).</li>
+              <li><strong>Invariant Geometry:</strong> Coordinates are normalized relative to wrist origin and bounding box scale, handling different hand sizes and camera distances.</li>
+              <li><strong>Low Bandwidth:</strong> Only coordinate arrays are transmitted to the backend service (JSON landmark payloads), not heavy raw video streams.</li>
+              <li><strong>Sub-50ms Processing:</strong> Smooth 30+ FPS tracking on consumer hardware.</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title">🛡️ Confidence Engine & Safety Guardrails</div>
+            <ul class="bullet-list">
+              <li><strong>Threshold Gate (0.70):</strong> In critical medical or civic settings, an incorrect word is worse than an unclassified one.</li>
+              <li><strong>Graceful Retry Flow:</strong> When confidence &lt; 0.70, Sanketika returns: <code>{"message": "Low confidence. Please retry."}</code> with real-time UI guidance.</li>
+              <li><strong>Extensible Classifier:</strong> Reusable service architecture ready for dynamic temporal LSTM/Transformer sign sequences.</li>
+              <li><strong>Visual Landmark HUD:</strong> Gives instant visual confidence feedback to the user on screen.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stat-box" style="margin-top: 18px; display: flex; justify-content: space-around;">
+          <div><div class="stat-number">21</div><div class="stat-label">3D Keypoints Tracked Per Hand</div></div>
+          <div><div class="stat-number">70%</div><div class="stat-label">Mandatory Confidence Safety Threshold</div></div>
+          <div><div class="stat-number">&lt; 50ms</div><div class="stat-label">Landmark Extraction Time</div></div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: Feature 2 - Two-Way Voice & Audio -->
+      <section class="slide" data-slide="7" data-notes="Two-way communication requires equal listening and equal speaking. For hearing users, we integrate OpenAI's Whisper model to transcribe voice even in noisy environments like hospital lobbies. For deaf users, our Text-to-Speech engine immediately vocalizes recognized signs, so the hearing user doesn't have to strain or read the screen.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Core Feature #2</span>
+            <h2 class="slide-title">Two-Way Voice Recognition & Audio Synthesis</h2>
+            <p class="slide-subtitle">Equal voice, equal hearing: closing the conversational loop seamlessly.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-2">
+          <div class="card blue-top">
+            <div class="card-title">🎙️ Whisper Speech-to-Text Pipeline</div>
+            <ul class="bullet-list">
+              <li><strong>Noise-Resilient Acoustic Model:</strong> Accurately isolates speech against ambient background noise in hospital ERs and transit stations.</li>
+              <li><strong>Multilingual Support:</strong> Transcribes Indian English, Hindi, and regional languages effortlessly.</li>
+              <li><strong>Contextual Punctuation:</strong> Adds punctuation and capitalization for immediate visual clarity on screen.</li>
+              <li><strong>Auto-logged Transcript:</strong> Every spoken utterance is stored in the <code>conversation_history</code> database table.</li>
+            </ul>
+          </div>
+
+          <div class="card teal-top">
+            <div class="card-title">🔊 Natural Text-to-Speech (TTS) Engine</div>
+            <ul class="bullet-list">
+              <li><strong>Instant Vocalization:</strong> Signs recognized by the camera are synthesized into clear spoken audio for the hearing person.</li>
+              <li><strong>Hands-Free Counter Experience:</strong> The hearing clerk or doctor can listen naturally while performing their normal duties.</li>
+              <li><strong>Customizable Voice Profiles:</strong> Adjustable speech rate, pitch, and volume controls for different environments.</li>
+              <li><strong>Replay & Mute Options:</strong> 1-click audio replay ensures complete comprehension.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card emerald-top" style="margin-top: 18px;">
+          <div class="card-title">♿ Accessible Large-Text Display Mode</div>
+          <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.5;">
+            Conversations are rendered with AAA-compliant contrast, customizable font scaling (up to 32px), color-coded speaker bubbles (Deaf vs Hearing), and clear timestamp markers.
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: Feature 3 - Context-Aware Communication -->
+      <section class="slide" data-slide="8" data-notes="In an emergency, you don't have time to spell out words letter by letter. Sanketika includes context-aware communication decks tailored for hospitals, shopping, travel, education, and emergencies. With a single tap, a user can communicate complex clinical symptoms, allergies, or travel queries in under a second.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Core Feature #3</span>
+            <h2 class="slide-title">Context-Aware Communication Decks</h2>
+            <p class="slide-subtitle">Instant-action phrase cards optimized for high-urgency public environments.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-3">
+          <div class="card rose-top">
+            <div class="card-title">🏥 Hospital & Medical</div>
+            <ul class="bullet-list">
+              <li>"Where does it hurt?"</li>
+              <li>"I have severe chest pain"</li>
+              <li>"Allergic to Penicillin"</li>
+              <li>Visual 1–10 Pain Scale</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title">🛍️ Retail & Shopping</div>
+            <ul class="bullet-list">
+              <li>"Payment via UPI / Card"</li>
+              <li>"Do you have Size M / L?"</li>
+              <li>"Can I get a printed bill?"</li>
+              <li>"Where is the fitting room?"</li>
+            </ul>
+          </div>
+
+          <div class="card teal-top">
+            <div class="card-title">🚆 Travel & Transit</div>
+            <ul class="bullet-list">
+              <li>"Which platform for train 12450?"</li>
+              <li>"Where is the ticket counter?"</li>
+              <li>"Is this bus going to Metro?"</li>
+              <li>"Next stop announcement"</li>
+            </ul>
+          </div>
+
+          <div class="card emerald-top">
+            <div class="card-title">🎓 Education & Class</div>
+            <ul class="bullet-list">
+              <li>"Please repeat the last point"</li>
+              <li>"Can I ask a question?"</li>
+              <li>"Where is the science lab?"</li>
+              <li>"Submit project assignment"</li>
+            </ul>
+          </div>
+
+          <div class="card amber-top">
+            <div class="card-title">🚨 Emergency & SOS</div>
+            <ul class="bullet-list">
+              <li>"I need police assistance"</li>
+              <li>"Call an ambulance immediately"</li>
+              <li>"I am lost / need directions"</li>
+              <li>1-Tap GPS Location Broadcast</li>
+            </ul>
+          </div>
+
+          <div class="card teal-top">
+            <div class="card-title">🏛️ Civic & Banking</div>
+            <ul class="bullet-list">
+              <li>"Submit KYC documents"</li>
+              <li>"Open savings account"</li>
+              <li>"Need pension verification"</li>
+              <li>"Queue token assistance"</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: Feature 4 - ISL Learning & Gemini RAG -->
+      <section class="slide" data-slide="9" data-notes="Sanketika is not just a translator; it is a learning bridge. We built a gamified Indian Sign Language learning dashboard where users practice gestures in front of the camera and get instant posture feedback. We also integrated Google Gemini Flash with Retrieval-Augmented Generation to act as a 24/7 sign language tutor that never hallucinates.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Core Feature #4</span>
+            <h2 class="slide-title">ISL Learning Dashboard & Gemini RAG Tutor</h2>
+            <p class="slide-subtitle">Empowering hearing family members and Deaf youth to master Indian Sign Language.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-2">
+          <div class="card emerald-top">
+            <div class="card-title">🎓 Gamified ISL Curriculum</div>
+            <ul class="bullet-list">
+              <li><strong>Interactive Modules:</strong> Alphabets, Numbers, Greetings, Emergency ISL, and Professional Vocabulary.</li>
+              <li><strong>Camera-Powered Practice:</strong> MediaPipe validates student hand positions in real time and highlights finger alignment errors.</li>
+              <li><strong>Progress Tracking:</strong> Daily streaks, lesson completion percentages, quiz scores, and practice attempt history.</li>
+              <li><strong>Encouraging Inclusion:</strong> Enables hearing family members, healthcare workers, and teachers to learn ISL effortlessly.</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title">🧠 Gemini Flash + RAG Architecture</div>
+            <ul class="bullet-list">
+              <li><strong>Retrieval-First Design:</strong> Queries are matched against verified ISL corpus data before prompting Gemini Flash.</li>
+              <li><strong>Zero Hallucinations:</strong> The model answers strictly using retrieved sign concepts, preventing incorrect gesture advice.</li>
+              <li><strong>Dynamic Quiz Generator:</strong> Automatically generates scenario-based practice questions.</li>
+              <li><strong>Grammar & Facial Expressions:</strong> Explains Non-Manual Markers (NMMs) and spatial syntax unique to sign languages.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pipeline-row" style="margin-top: 18px;">
+          <div class="pipeline-node">
+            <h4>User Query</h4>
+            <p>"How do I sign 'Doctor' in ISL?"</p>
+          </div>
+          <span class="pipeline-arrow">➔</span>
+          <div class="pipeline-node active-node">
+            <h4>Vector / RAG Retrieval</h4>
+            <p>Fetches verified ISL lesson data</p>
+          </div>
+          <span class="pipeline-arrow">➔</span>
+          <div class="pipeline-node active-node">
+            <h4>Gemini Flash</h4>
+            <p>Low-latency contextual synthesis</p>
+          </div>
+          <span class="pipeline-arrow">➔</span>
+          <div class="pipeline-node">
+            <h4>Verified Answer</h4>
+            <p>Gesture description + Video demo</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 10: Tech Stack -->
+      <section class="slide" data-slide="10" data-notes="Here is our complete production-ready technology stack. We chose Python 3.11 with FastAPI for asynchronous concurrency. We implemented SQLAlchemy ORM with MySQL and Alembic migrations. On the AI side, we combine MediaPipe, Whisper, and Gemini Flash. The UI is built with accessibility-first WCAG AAA design principles.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Tech Stack</span>
+            <h2 class="slide-title">Engineering Stack & Database Foundation</h2>
+            <p class="slide-subtitle">Built with scalability, security, and sub-second performance at its core.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-3">
+          <div class="card blue-top">
+            <div class="card-title">⚙️ Backend Framework</div>
+            <ul class="bullet-list">
+              <li><strong>Python 3.11:</strong> Modern high-performance runtime.</li>
+              <li><strong>FastAPI:</strong> Async endpoints for high-throughput concurrency.</li>
+              <li><strong>Pydantic v2:</strong> Strict request/response schema validation.</li>
+              <li><strong>Alembic:</strong> Database schema versioning & migrations.</li>
+            </ul>
+          </div>
+
+          <div class="card teal-top">
+            <div class="card-title">🤖 AI & Computer Vision</div>
+            <ul class="bullet-list">
+              <li><strong>OpenCV & MediaPipe:</strong> Landmark tracking at 30+ FPS.</li>
+              <li><strong>TensorFlow / Keras:</strong> Neural sign classifier.</li>
+              <li><strong>Whisper:</strong> Noise-robust speech-to-text.</li>
+              <li><strong>Google Gemini Flash:</strong> Low-latency RAG assistant.</li>
+            </ul>
+          </div>
+
+          <div class="card emerald-top">
+            <div class="card-title">🗄️ Relational Database (MySQL)</div>
+            <ul class="bullet-list">
+              <li><code>users</code> (Auth, JWT, Bcrypt)</li>
+              <li><code>lessons</code> (ISL curriculum catalog)</li>
+              <li><code>learning_progress</code> (Completion %)</li>
+              <li><code>quiz_results</code> (Scores & analytics)</li>
+              <li><code>conversation_history</code> (Chat logs)</li>
+              <li><code>practice_attempts</code> (Sign scores)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 18px; background: rgba(255, 255, 255, 0.03);">
+          <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px;">
+            <span>🔐 <strong>Security:</strong> Bcrypt password hashing, JWT Bearer tokens, CORS whitelisting, centralized exception handling.</span>
+            <span>📱 <strong>Frontend:</strong> Responsive React / PWA, WCAG 2.1 AAA High Contrast, screen-reader optimized.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 11: Real-World Use Cases (Before vs After) -->
+      <section class="slide" data-slide="11" data-notes="Let's look at real human impact through three tangible scenarios. In an ER triage, a 15-minute struggle writing on paper becomes a 45-second fluid consultation. At a metro ticket counter, a deaf traveler buys tickets independently in seconds. In a university classroom, a deaf student can finally participate actively.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Impact & Scenarios</span>
+            <h2 class="slide-title">Real-World Transformation: Before vs. After</h2>
+            <p class="slide-subtitle">Turning moments of acute vulnerability into moments of dignity and confidence.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-3">
+          <div class="card rose-top">
+            <div class="card-title">🏥 Hospital Emergency Triage</div>
+            <p style="font-size: 12px; color: var(--rose-accent); font-weight: 700; margin-bottom: 6px;">BEFORE SANKETIKA:</p>
+            <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">Doctor writes on notepad; deaf patient struggles to explain pain radiating to left arm. 15 minutes lost.</p>
+            <p style="font-size: 12px; color: var(--emerald-accent); font-weight: 700; margin-bottom: 6px;">WITH SANKETIKA:</p>
+            <p style="font-size: 13px; color: var(--text-primary);">Deaf patient taps 'Chest Pain' card and signs severity; speech plays aloud; doctor's verbal triage appears in 32px high-contrast text. Total time: 45 seconds.</p>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title">🚆 Metro Station Ticket Counter</div>
+            <p style="font-size: 12px; color: var(--rose-accent); font-weight: 700; margin-bottom: 6px;">BEFORE SANKETIKA:</p>
+            <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">Clerk is impatient; line builds behind; deaf traveler feels humiliated trying to gesture station name.</p>
+            <p style="font-size: 12px; color: var(--emerald-accent); font-weight: 700; margin-bottom: 6px;">WITH SANKETIKA:</p>
+            <p style="font-size: 13px; color: var(--text-primary);">Single shared counter tablet translates sign or quick transit card instantly; ticket issued smoothly with zero friction.</p>
+          </div>
+
+          <div class="card emerald-top">
+            <div class="card-title">🎓 University Lecture Hall</div>
+            <p style="font-size: 12px; color: var(--rose-accent); font-weight: 700; margin-bottom: 6px;">BEFORE SANKETIKA:</p>
+            <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">Deaf student sits silently in back, unable to ask doubts or understand peer discussions.</p>
+            <p style="font-size: 12px; color: var(--emerald-accent); font-weight: 700; margin-bottom: 6px;">WITH SANKETIKA:</p>
+            <p style="font-size: 13px; color: var(--text-primary);">Student signs questions into their laptop; synthesized voice speaks to the professor; lecture audio streams as live text.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 12: Business & Social Impact -->
+      <section class="slide" data-slide="12" data-notes="Sanketika addresses a massive global market. The assistive tech sector is projected to cross $12B. Our business model combines B2G public kiosks in government offices, railway stations, and hospitals with B2B enterprise DEI licensing and B2C freemium ISL education. We directly align with UN Sustainable Development Goals 3, 4, and 10.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Market & Impact</span>
+            <h2 class="slide-title">Market Opportunity & UN SDG Alignment</h2>
+            <p class="slide-subtitle">A sustainable, high-impact business model delivering measurable social returns.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-3">
+          <div class="card teal-top">
+            <div class="card-title"><span class="icon-badge">🏛️</span> B2G & Civic Kiosks</div>
+            <ul class="bullet-list">
+              <li><strong>Government Desks:</strong> Citizen service centers, post offices, and police stations.</li>
+              <li><strong>Public Transit:</strong> Railway inquiry counters and airport help desks.</li>
+              <li><strong>Annual SaaS Licensing:</strong> Pre-installed hardware/software kiosk packages.</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title"><span class="icon-badge">🏢</span> B2B Enterprise & DEI</div>
+            <ul class="bullet-list">
+              <li><strong>Healthcare Chains:</strong> Hospital emergency networks meeting accessibility mandates.</li>
+              <li><strong>Retail & Banking:</strong> In-store accessible checkout and teller desks.</li>
+              <li><strong>Workplace Inclusion:</strong> Corporate diversity hiring accessibility tools.</li>
+            </ul>
+          </div>
+
+          <div class="card emerald-top">
+            <div class="card-title"><span class="icon-badge">🌐</span> UN SDG Alignment</div>
+            <ul class="bullet-list">
+              <li><strong>SDG 3 (Good Health):</strong> Eliminating clinical errors in emergency care.</li>
+              <li><strong>SDG 4 (Quality Education):</strong> Gamified ISL learning for hearing & deaf peers.</li>
+              <li><strong>SDG 10 (Reduced Inequalities):</strong> Universal access to civic participation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stat-box" style="margin-top: 18px; display: flex; justify-content: space-around;">
+          <div><div class="stat-number">$12.5B+</div><div class="stat-label">Global Assistive Technology Market by 2028</div></div>
+          <div><div class="stat-number">430M+</div><div class="stat-label">People Globally Requiring Hearing Rehabilitation (WHO)</div></div>
+          <div><div class="stat-number">100%</div><div class="stat-label">Software Compatible with Standard Webcams</div></div>
+        </div>
+      </section>
+
+      <!-- SLIDE 13: Roadmap -->
+      <section class="slide" data-slide="13" data-notes="Looking ahead, we have an ambitious 4-phase roadmap. Phase 1 is complete today with our backend foundation, authentication, database schemas, and AI pipeline design. Phase 2 introduces continuous dynamic sentence translation and mobile PWAs. Phase 3 brings offline on-device edge AI for rural clinics, and Phase 4 expands into international sign languages and haptics.">
+        <div class="slide-header">
+          <div>
+            <span class="slide-tag">Strategic Roadmap</span>
+            <h2 class="slide-title">Development Roadmap: From Prototype to Pan-India Impact</h2>
+            <p class="slide-subtitle">Clear milestones for technological evolution, edge deployment, and linguistic expansion.</p>
+          </div>
+        </div>
+
+        <div class="content-grid grid-4">
+          <div class="card teal-top">
+            <div class="card-title"><span class="icon-badge">Q1</span> Phase 1 (Now)</div>
+            <ul class="bullet-list">
+              <li>✅ FastAPI production backend</li>
+              <li>✅ JWT & Bcrypt authentication</li>
+              <li>✅ 6 MySQL database models</li>
+              <li>✅ MediaPipe & Whisper pipeline</li>
+              <li>✅ Live interactive UI preview</li>
+            </ul>
+          </div>
+
+          <div class="card blue-top">
+            <div class="card-title"><span class="icon-badge">Q2</span> Phase 2 (Q2 2026)</div>
+            <ul class="bullet-list">
+              <li>🔄 Continuous sentence sign AI</li>
+              <li>🔄 Progressive Web App (PWA)</li>
+              <li>🔄 30+ context scenario decks</li>
+              <li>🔄 Pilot test in metro hospital ER</li>
+            </ul>
+          </div>
+
+          <div class="card emerald-top">
+            <div class="card-title"><span class="icon-badge">Q3</span> Phase 3 (Q3 2026)</div>
+            <ul class="bullet-list">
+              <li>⏳ Offline edge models (TFLite/ONNX)</li>
+              <li>⏳ Zero-internet rural health mode</li>
+              <li>⏳ Schools for Deaf ISL curriculum</li>
+              <li>⏳ Automated gesture grading</li>
+            </ul>
+          </div>
+
+          <div class="card amber-top">
+            <div class="card-title"><span class="icon-badge">Q4</span> Phase 4 (Q4 2026)</div>
+            <ul class="bullet-list">
+              <li>⏳ Regional sign languages (ASL, BSL)</li>
+              <li>⏳ Wearable haptic alerts</li>
+              <li>⏳ Open-source ISL dataset launch</li>
+              <li>⏳ Public kiosk network rollout</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 14px; background: rgba(16, 185, 129, 0.06); border-color: rgba(16, 185, 129, 0.3);">
+          <div style="font-size: 13px; color: #a7f3d0; text-align: center;">
+            🎯 <strong>Target Milestone:</strong> Deploy 500 Sanketika desk units across public hospitals and transit counters by end of 2026.
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 14: Conclusion & Q&A -->
+      <section class="slide slide-hero" data-slide="14" data-notes="In conclusion, communication should never be a privilege based on whether your vocal cords vibrate or whether you have an expensive human interpreter by your side. It is a fundamental human right. Sanketika empowers silence and connects worlds — one shared device at a time. Thank you, and we welcome your questions!">
+        <div class="hero-badge">🤝 Closing & Vision</div>
+        <h2 style="font-size: 40px; font-weight: 800; color: #fff; line-height: 1.15; margin-bottom: 12px;">
+          "Communication is a Fundamental Human Right."
+        </h2>
+        <p style="font-size: 20px; color: var(--teal-primary); font-weight: 600; margin-bottom: 24px;">
+          Sanketika empowers silence and connects worlds — one shared device at a time.
+        </p>
+        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 36px; max-width: 700px; margin-bottom: 28px;">
+          <h3 style="font-size: 22px; color: #fff; margin-bottom: 12px;">Thank You! Questions & Discussion</h3>
+          <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.6;">
+            We are eager to discuss our machine learning models, accessibility compliance, pilot hospital deployments, and open partnership opportunities.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <span>🌐 <strong>Web:</strong> sanketika.ai</span>
+          <span>•</span>
+          <span>💻 <strong>GitHub:</strong> github.com/sanketika-ai</span>
+          <span>•</span>
+          <span>✉️ <strong>Contact:</strong> team@sanketika.ai</span>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Speaker Notes Drawer -->
+  <aside class="notes-drawer" id="notesDrawer">
+    <div class="notes-header">
+      <span>🎙️ Presenter Notes & Script (Press 'S' to close)</span>
+      <span id="notesSlideNumber">Slide 1 / 14</span>
+    </div>
+    <div class="notes-content" id="notesText">
+      Welcome everyone. Today we are presenting Sanketika...
+    </div>
+  </aside>
+
+  <!-- Bottom Bar -->
+  <footer class="bottom-bar">
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="keyboard-hint">
+      <span>Use <kbd class="kbd">←</kbd> <kbd class="kbd">→</kbd> or <kbd class="kbd">Space</kbd> to navigate</span>
+      <span>•</span>
+      <span><kbd class="kbd">S</kbd> Notes</span>
+      <span>•</span>
+      <span><kbd class="kbd">O</kbd> Grid</span>
+      <span>•</span>
+      <span><kbd class="kbd">F</kbd> Fullscreen</span>
+    </div>
+
+    <div class="nav-btn-group">
+      <button class="nav-btn" id="btnPrev" title="Previous Slide (Left Arrow)">◀</button>
+      <button class="nav-btn" id="btnNext" title="Next Slide (Right Arrow / Space)">▶</button>
+    </div>
+  </footer>
+
+  <!-- Overview Grid Modal -->
+  <div class="overview-modal" id="overviewModal">
+    <div class="overview-header">
+      <h2 style="font-size: 24px; color: #fff; font-weight: 800;">Slide Overview (14 Slides)</h2>
+      <button class="btn-ctrl" id="btnCloseOverview">✕ Close (Esc)</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </div>
+
+  <!-- Interactive Slide Navigation Script -->
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    let currentSlide = 0;
+
+    const slideIndicator = document.getElementById('slideIndicator');
+    const progressFill = document.getElementById('progressFill');
+    const btnPrev = document.getElementById('btnPrev');
+    const btnNext = document.getElementById('btnNext');
+    const btnNotes = document.getElementById('btnNotes');
+    const notesDrawer = document.getElementById('notesDrawer');
+    const notesText = document.getElementById('notesText');
+    const notesSlideNumber = document.getElementById('notesSlideNumber');
+    const btnOverview = document.getElementById('btnOverview');
+    const overviewModal = document.getElementById('overviewModal');
+    const btnCloseOverview = document.getElementById('btnCloseOverview');
+    const overviewGrid = document.getElementById('overviewGrid');
+    const btnFullscreen = document.getElementById('btnFullscreen');
+
+    function updateSlide(index) {
+      if (index < 0) index = 0;
+      if (index >= totalSlides) index = totalSlides - 1;
+      currentSlide = index;
+
+      slides.forEach((slide, idx) => {
+        slide.classList.toggle('active', idx === currentSlide);
+      });
+
+      // Update counters & progress
+      const slideNum = currentSlide + 1;
+      slideIndicator.textContent = `Slide ${slideNum} of ${totalSlides}`;
+      progressFill.style.width = `${(slideNum / totalSlides) * 100}%`;
+
+      // Update button states
+      btnPrev.disabled = currentSlide === 0;
+      btnNext.disabled = currentSlide === totalSlides - 1;
+
+      // Update speaker notes
+      const activeSlide = slides[currentSlide];
+      const notes = activeSlide.getAttribute('data-notes') || 'No speaker notes for this slide.';
+      notesText.textContent = notes;
+      notesSlideNumber.textContent = `Slide ${slideNum} / ${totalSlides}`;
+
+      // Update overview active border
+      document.querySelectorAll('.thumb-card').forEach((thumb, idx) => {
+        thumb.classList.toggle('active-thumb', idx === currentSlide);
+      });
+    }
+
+    function nextSlide() {
+      if (currentSlide < totalSlides - 1) {
+        updateSlide(currentSlide + 1);
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 0) {
+        updateSlide(currentSlide - 1);
+      }
+    }
+
+    // Populate Overview Grid
+    slides.forEach((slide, idx) => {
+      const titleElem = slide.querySelector('.slide-title') || slide.querySelector('.hero-title') || slide.querySelector('h2');
+      const titleText = titleElem ? titleElem.innerText.replace(/\s+/g, ' ').trim() : `Slide ${idx + 1}`;
+      
+      const thumb = document.createElement('div');
+      thumb.className = `thumb-card ${idx === 0 ? 'active-thumb' : ''}`;
+      thumb.innerHTML = `
+        <div class="thumb-number">SLIDE ${idx + 1}</div>
+        <div class="thumb-title">${titleText}</div>
+      `;
+      thumb.addEventListener('click', () => {
+        updateSlide(idx);
+        overviewModal.classList.remove('open');
+      });
+      overviewGrid.appendChild(thumb);
+    });
+
+    // Keyboard Event Listener
+    document.addEventListener('keydown', (e) => {
+      if (overviewModal.classList.contains('open')) {
+        if (e.key === 'Escape' || e.key === 'o' || e.key === 'O') {
+          overviewModal.classList.remove('open');
+        }
+        return;
+      }
+
+      switch (e.key) {
+        case 'ArrowRight':
+        case 'ArrowDown':
+        case ' ':
+        case 'PageDown':
+          e.preventDefault();
+          nextSlide();
+          break;
+        case 'ArrowLeft':
+        case 'ArrowUp':
+        case 'PageUp':
+          e.preventDefault();
+          prevSlide();
+          break;
+        case 'Home':
+          e.preventDefault();
+          updateSlide(0);
+          break;
+        case 'End':
+          e.preventDefault();
+          updateSlide(totalSlides - 1);
+          break;
+        case 's':
+        case 'S':
+          e.preventDefault();
+          toggleNotes();
+          break;
+        case 'o':
+        case 'O':
+          e.preventDefault();
+          toggleOverview();
+          break;
+        case 'f':
+        case 'F':
+          e.preventDefault();
+          toggleFullscreen();
+          break;
+        case 'Escape':
+          if (notesDrawer.classList.contains('open')) {
+            notesDrawer.classList.remove('open');
+            btnNotes.classList.remove('active');
+          }
+          break;
+      }
+    });
+
+    function toggleNotes() {
+      notesDrawer.classList.toggle('open');
+      btnNotes.classList.toggle('active', notesDrawer.classList.contains('open'));
+    }
+
+    function toggleOverview() {
+      overviewModal.classList.toggle('open');
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(err => alert(`Fullscreen error: ${err.message}`));
+      } else {
+        document.exitFullscreen();
+      }
+    }
+
+    // Button Click Listeners
+    btnNext.addEventListener('click', nextSlide);
+    btnPrev.addEventListener('click', prevSlide);
+    btnNotes.addEventListener('click', toggleNotes);
+    btnOverview.addEventListener('click', toggleOverview);
+    btnCloseOverview.addEventListener('click', () => overviewModal.classList.remove('open'));
+    btnFullscreen.addEventListener('click', toggleFullscreen);
+
+    // Initial state
+    updateSlide(0);
+  </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SANKETIKA – word practice guide</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --teal:#0d9488; --a:#0891b2; --b:#d97706; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:18px 24px 6px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  header p { margin:0; color:var(--muted); font-size:14px; max-width:900px; line-height:1.45; }
+  main { display:grid; grid-template-columns:220px 1fr; gap:18px; padding:14px 24px 28px; }
+  @media (max-width:760px) { main { grid-template-columns:1fr; } }
+  .list { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:8px; height:fit-content; }
+  .list button { display:flex; justify-content:space-between; width:100%; text-align:left; border:0; background:none; padding:9px 10px; border-radius:9px;
+                 font-size:15px; cursor:pointer; color:var(--ink); }
+  .list button span { color:var(--muted); font-size:12px; }
+  .list button:hover { background:#f1f5f9; }
+  .list button.on { background:var(--teal); color:#fff; }
+  .list button.on span { color:#ccfbf1; }
+  .stage { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .top { display:flex; flex-wrap:wrap; align-items:baseline; gap:10px 18px; margin-bottom:10px; }
+  .word { font-size:28px; font-weight:700; }
+  .meta { color:var(--muted); font-size:13px; }
+  canvas { width:auto; height:auto; max-width:100%; max-height:70vh; display:block; margin:0 auto; border-radius:10px; background:#0f172a; }
+  .bar { height:5px; background:var(--line); border-radius:4px; max-width:760px; margin-top:8px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--teal); }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .controls button { border:1px solid var(--line); background:#fff; padding:7px 12px; border-radius:9px; cursor:pointer; font-size:13px; }
+  .controls button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .legend { display:flex; gap:16px; font-size:13px; color:var(--muted); margin-top:10px; flex-wrap:wrap; }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; vertical-align:-1px; }
+  .tips { margin-top:14px; font-size:14px; line-height:1.5; border-top:1px solid var(--line); padding-top:12px; }
+  .tips li { margin-bottom:3px; }
+  .warn { color:#92400e; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:8px 12px; font-size:13px; margin-top:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Word practice guide — how the INCLUDE signers made each sign</h1>
+  <p>Each animation is the real hand movement (MediaPipe hand landmarks) of a signer from the INCLUDE dataset, the exact version the word model learned.
+     It is shown <b>mirrored</b>, like looking in a mirror: copy it with the same hands on the same side. The box is the whole camera picture,
+     so where a hand is inside the box is where it was in front of the signer's body.</p>
+</header>
+<main>
+  <nav class="list" id="list" aria-label="Words"></nav>
+  <section class="stage">
+    <div class="top"><div class="word" id="word"></div><div class="meta" id="meta"></div></div>
+    <canvas id="cv" width="760" height="428" aria-label="Animated hand skeleton"></canvas>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="controls">
+      <button id="play" class="on">Pause</button>
+      <span id="exbtns"></span>
+      <button id="slow">Slow (½×)</button>
+      <button id="mirror" class="on">Mirror view</button>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--a)"></i>hand on the screen's left</span>
+      <span><i class="dot" style="background:var(--b)"></i>hand on the screen's right</span>
+      <span>faint lines = path of each wrist through the sign</span>
+    </div>
+    <ol class="tips">
+      <li>Open the app, choose <b>Words (262)</b>, press <b>Start Recognition</b>.</li>
+      <li>Sit so your head, chest and both hands are in the camera picture.</li>
+      <li>Raise your hands, make the sign <b>once</b> at the speed shown (press Slow to learn it first).</li>
+      <li>Drop your hands <b>out of the camera picture</b> and wait about half a second. The word (or "Not sure" with 3 guesses) appears then.</li>
+    </ol>
+    <div class="warn">Only the hands are shown, because the model only sees hands. A hand that disappears for a moment in the animation was not detected in that video frame.
+      For the full sign with face and body, look the word up in an ISL dictionary video (ISLRTC); your regional version may differ from the INCLUDE signers' version.</div>
+  </section>
+</main>
+<script>
+const DATA = /*__SIGN_DATA__*/[];
+const LINKS = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+let cur = 0, ex = 0, playing = true, slow = false, mirror = true, t0 = performance.now();
+
+function list() {
+  const nav = document.getElementById('list');
+  DATA.forEach((d, i) => {
+    const b = document.createElement('button');
+    const both = d.examples[0].both_hands >= 0.5 ? 'both hands' : 'one hand';
+    b.innerHTML = `${d.word}<span>${both}</span>`;
+    b.onclick = () => select(i);
+    nav.appendChild(b);
+  });
+}
+function select(i) {
+  cur = i; ex = 0; t0 = performance.now();
+  [...document.querySelectorAll('#list button')].forEach((b, k) => b.classList.toggle('on', k === i));
+  const d = DATA[i];
+  document.getElementById('word').textContent = d.word;
+  const eb = document.getElementById('exbtns'); eb.innerHTML = '';
+  d.examples.forEach((e, k) => {
+    const b = document.createElement('button'); b.textContent = `Example ${k + 1}`; b.className = k === ex ? 'on' : '';
+    b.onclick = () => { ex = k; t0 = performance.now(); [...eb.children].forEach((c, j) => c.classList.toggle('on', j === k)); meta(); };
+    eb.appendChild(b);
+  });
+  meta();
+}
+function meta() {
+  const e = DATA[cur].examples[ex];
+  document.getElementById('meta').textContent = `sign lasts ${e.seconds.toFixed(1)} s · both hands visible in ${Math.round(e.both_hands * 100)}% of frames · model confidence on this video ${Math.round(e.confidence * 100)}%`;
+  cv.height = Math.round(cv.width * e.h / e.w);
+}
+function pt(arr, j, W, H) { const x = arr[2 * j], y = arr[2 * j + 1]; return [(mirror ? 1 - x : x) * W, y * H]; }
+function draw(now) {
+  const e = DATA[cur] && DATA[cur].examples[ex];
+  if (e) {
+    const W = cv.width, H = cv.height, n = e.frames.length;
+    const dur = e.seconds * 1000 * (slow ? 2 : 1), pause = 700;
+    if (!playing) t0 = now - (window._frozen || 0);
+    const cyc = dur + pause, el = (((now - t0) % cyc) + cyc) % cyc; window._frozen = el;   // never negative (rAF time can be slightly before t0)
+    const f = Math.max(0, Math.min(n - 1, Math.floor(el / dur * n)));
+    ctx.fillStyle = '#0f172a'; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = '#334155'; ctx.setLineDash([6, 6]); ctx.strokeRect(4, 4, W - 8, H - 8); ctx.setLineDash([]);
+    // which slot is on the screen's left: decide per clip from the mean wrist x
+    const meanX = s => { let a = 0, c = 0; e.frames.forEach(fr => { if (fr[s]) { a += mirror ? 1 - fr[s][0] : fr[s][0]; c++; } }); return c ? a / c : (s ? 0.75 : 0.25); };
+    const leftSlot = meanX(0) <= meanX(1) ? 0 : 1;
+    const col = s => s === leftSlot ? '#22d3ee' : '#f59e0b';
+    for (const s of [0, 1]) {                                   // wrist path
+      ctx.strokeStyle = col(s) + '55'; ctx.lineWidth = 2; ctx.beginPath(); let started = false;
+      e.frames.forEach(fr => { if (fr[s]) { const [x, y] = pt(fr[s], 0, W, H); started ? ctx.lineTo(x, y) : ctx.moveTo(x, y); started = true; } else started = false; });
+      ctx.stroke();
+    }
+    const fr = e.frames[f] || [null, null];
+    for (const s of [0, 1]) {
+      if (!fr[s]) continue;
+      ctx.strokeStyle = col(s); ctx.lineWidth = 3; ctx.lineCap = 'round';
+      LINKS.forEach(([a, b]) => { const p = pt(fr[s], a, W, H), q = pt(fr[s], b, W, H); ctx.beginPath(); ctx.moveTo(...p); ctx.lineTo(...q); ctx.stroke(); });
+      ctx.fillStyle = '#f8fafc';
+      for (let j = 0; j < 21; j++) { const [x, y] = pt(fr[s], j, W, H); ctx.beginPath(); ctx.arc(x, y, j === 0 ? 5 : 3, 0, 7); ctx.fill(); }
+    }
+    if (el > dur) { ctx.fillStyle = '#94a3b8'; ctx.font = '15px system-ui'; ctx.fillText('…hands down, sign again', 16, H - 16); }
+    document.getElementById('prog').style.width = `${Math.min(100, el / dur * 100)}%`;
+  }
+  requestAnimationFrame(draw);
+}
+document.getElementById('play').onclick = e => { playing = !playing; e.target.textContent = playing ? 'Pause' : 'Play'; e.target.classList.toggle('on', playing); if (playing) t0 = performance.now() - (window._frozen || 0); };
+document.getElementById('slow').onclick = e => { slow = !slow; e.target.classList.toggle('on', slow); t0 = performance.now(); };
+document.getElementById('mirror').onclick = e => { mirror = !mirror; e.target.classList.toggle('on', mirror); };
+list(); if (DATA.length) select(0); requestAnimationFrame(draw);
+</script>
+</body>
+</html>

@@ -1,0 +1,1907 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 10059 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 804 595.28 37.89 re
+B
+Q
+
+BT
+/F2 9.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA  |  BACKEND IMPLEMENTATION STATUS) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 350 818 Tm
+(CURRENT IMPLEMENTATION STATUS) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 34 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 12 Tm
+(Verified Implementation Handover — Ready to Proceed to AI Services) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 12 Tm
+(Page 1 of 3) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.024 0.714 0.831 RG
+1.5 w
+36 685 523.28 105 re
+B
+Q
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 765 Tm
+(CURRENT CODEBASE STATUS & HANDOVER) Tj
+ET
+
+BT
+/F2 20 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54 738 Tm
+(What Has Been Implemented in Code So Far) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 54 715 Tm
+(Verified status of FastAPI backend, SQLAlchemy ORM, 6 MySQL models, and complete Auth module.) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 54 698 Tm
+(Stack: Python 3.11 • FastAPI • SQLAlchemy 2.0 • MySQL 8.0 • JWT • Bcrypt • Pydantic v2) Tj
+ET
+
+BT
+/F2 11 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 36 660 Tm
+(IMPLEMENTATION CHECKLIST \(COMPLETED VS PENDING\)) Tj
+ET
+
+BT
+/F4 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 36 638 Tm
+([DONE]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 638 Tm
+(FastAPI Async Backend Foundation \(CORS, RequestLogging, Centralized Error Handlers\)) Tj
+ET
+
+BT
+/F4 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 36 621 Tm
+([DONE]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 621 Tm
+(MySQL 8.0 & SQLAlchemy 2.0 ORM Setup with Connection Pool & Lifespan Verification) Tj
+ET
+
+BT
+/F4 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 36 604 Tm
+([DONE]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 604 Tm
+(All 6 Relational Database Models \(Users, Lessons, Progress, Quizzes, History, Practice\)) Tj
+ET
+
+BT
+/F4 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 36 587 Tm
+([DONE]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 587 Tm
+(Complete Authentication Module \(Registration, Bcrypt Hashing, Login, JWT Tokens, Profile\)) Tj
+ET
+
+BT
+/F4 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 36 570 Tm
+([DONE]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 570 Tm
+(10-Step Automated Verification Test Suite \(backend/scripts/test_auth.py - 100% Passed\)) Tj
+ET
+
+BT
+/F4 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 553 Tm
+([READY]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 553 Tm
+(Sign Recognition Service \(MediaPipe 21 3D Landmarks & Keras model\) — Next Step) Tj
+ET
+
+BT
+/F4 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 536 Tm
+([READY]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 536 Tm
+(Speech Recognition Service \(OpenAI Whisper & DB logging\) — Next Step) Tj
+ET
+
+BT
+/F4 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 519 Tm
+([READY]) Tj
+ET
+
+BT
+/F1 8.8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 519 Tm
+(Gemini Flash + RAG Service \(ISL Knowledge Retrieval & Quiz Generation\) — Next Step) Tj
+ET
+
+BT
+/F2 11 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 36 485 Tm
+(ALL 6 IMPLEMENTED MYSQL DATABASE SCHEMAS \(backend/app/models/\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 335 165 135 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 467 165 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 50 450 Tm
+(1. users \(user.py\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 432 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 432 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 418 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 418 Tm
+(name \(VARCHAR 150\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 404 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 404 Tm
+(email \(VARCHAR 255, Unique\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 390 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 390 Tm
+(password_hash \(VARCHAR 255\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 376 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 376 Tm
+(created_at \(DATETIME, UTC\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+215 335 165 135 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+215 467 165 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 229 450 Tm
+(2. lessons \(lesson.py\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 229 432 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 432 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 229 418 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 418 Tm
+(title \(VARCHAR 200\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 229 404 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 404 Tm
+(description \(TEXT\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 229 390 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 390 Tm
+(category \(VARCHAR 100\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 229 376 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 376 Tm
+(video_url \(VARCHAR 500\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+394 335 165 135 re
+B
+Q
+
+q
+0.063 0.725 0.506 rg
+394 467 165 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 408 450 Tm
+(3. learning_progress \(progress.py\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 408 432 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 432 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 408 418 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 418 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 408 404 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 404 Tm
+(lesson_id \(INT, FK -> lessons\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 408 390 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 390 Tm
+(completion_percentage \(INT\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 408 376 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 376 Tm
+(completed \(BOOLEAN\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 185 165 135 re
+B
+Q
+
+q
+0.961 0.620 0.043 rg
+36 317 165 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 50 300 Tm
+(4. quiz_results \(quiz.py\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 282 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 282 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 268 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 268 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 254 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 254 Tm
+(quiz_score \(INT\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 240 Tm
+(total_questions \(INT\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 226 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 226 Tm
+(submitted_at \(DATETIME\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+215 185 165 135 re
+B
+Q
+
+q
+0.545 0.361 0.965 rg
+215 317 165 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 229 300 Tm
+(5. conversation_history) Tj
+ET
+
+BT
+/F2 9 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 229 282 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 282 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 229 268 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 268 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 229 254 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 254 Tm
+(sender_type \(deaf/hearing\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 229 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 240 Tm
+(message \(TEXT\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 229 226 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 239 226 Tm
+(source_type \(sign/voice/text\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+394 185 165 135 re
+B
+Q
+
+q
+0.957 0.247 0.369 rg
+394 317 165 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 408 300 Tm
+(6. practice_attempts) Tj
+ET
+
+BT
+/F2 9 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 408 282 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 282 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 408 268 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 268 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 408 254 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 254 Tm
+(sign_name \(VARCHAR 100\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 408 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 240 Tm
+(confidence_score \(FLOAT\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 408 226 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 418 226 Tm
+(attempt_date \(DATETIME\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 45 523.28 125 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 54 150 Tm
+(CURRENT CODEBASE FILE TREE \(IMPLEMENTED\)) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 132 Tm
+(backend/app/main.py                 -> FastAPI app, CORS, Logging, Exception Handlers, Route Mounting) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 118 Tm
+(backend/app/core/security.py        -> Bcrypt pwd_context \(hash, verify\) & JWT token encode/decode) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 104 Tm
+(backend/app/core/config.py          -> Pydantic Settings \(.env configuration\)) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 90 Tm
+(backend/app/database/session.py     -> Engine, SessionLocal, get_db dependency, check_db_connection) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 76 Tm
+(backend/app/schemas/auth.py         -> RegisterRequest \(pwd match validator\), LoginRequest, Token, Profile) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 62 Tm
+(backend/app/services/auth_service.py-> AuthService \(register, login, update_profile\)) Tj
+ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 10 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 8291 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 804 595.28 37.89 re
+B
+Q
+
+BT
+/F2 9.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA  |  BACKEND IMPLEMENTATION STATUS) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 350 818 Tm
+(AUTHENTICATION & SECURITY VERIFICATION) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 34 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 12 Tm
+(Verified Implementation Handover — Ready to Proceed to AI Services) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 12 Tm
+(Page 2 of 3) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(AUTHENTICATION MODULE IMPLEMENTATION DETAILS) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(Exact endpoints, request schemas, security mechanisms, and automated test execution report.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 595 523.28 140 re
+B
+Q
+
+BT
+/F2 10.5 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 54 715 Tm
+(IMPLEMENTED AUTHENTICATION API ENDPOINTS \(backend/app/api/auth.py\)) Tj
+ET
+
+BT
+/F4 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 690 Tm
+(POST  /api/auth/register) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 215 690 Tm
+(Payload: name, email, password, password_confirmation. Hashes password using bcrypt. Status 201.) Tj
+ET
+
+BT
+/F4 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 54 665 Tm
+(POST  /api/auth/login) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 215 665 Tm
+(Payload: email, password. Verifies bcrypt hash; issues signed JWT access token. Status 200.) Tj
+ET
+
+BT
+/F4 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 54 640 Tm
+(GET   /api/auth/profile) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 215 640 Tm
+(Requires Authorization: Bearer <token>. Dependency get_current_user loads DB user. Status 200.) Tj
+ET
+
+BT
+/F4 9 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 54 615 Tm
+(PUT   /api/auth/profile) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 215 615 Tm
+(Requires Bearer JWT. Updates name/email and allows changing password with current_pwd check. Status 200.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 420 252 160 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 577 252 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 50 560 Tm
+(Password Hashing \(Bcrypt\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 542 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 542 Tm
+(Implemented via passlib.context.CryptContext.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 528 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 528 Tm
+(Auto-generates cryptographically secure 12-round salt.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 514 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 514 Tm
+(Enforces minimum 8 characters via Pydantic.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 500 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 500 Tm
+(Model validator ensures password == password_confirmation.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 486 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 486 Tm
+(Raw passwords are never stored or returned in responses.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 420 252 160 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+307 577 252 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 321 560 Tm
+(JWT Token Generation & Deps) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 321 542 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 331 542 Tm
+(Signed using HMAC-SHA256 \(HS256\) via python-jose.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 321 528 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 331 528 Tm
+(Access token contains sub \(user_id\), email, and expiry.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 321 514 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 331 514 Tm
+(HTTPBearer dependency get_current_user in deps.py.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 321 500 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 331 500 Tm
+(Rejects expired or tampered tokens with 401 Unauthorized.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 321 486 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 331 486 Tm
+(Mounted cleanly at both /api/auth/* and /api/v1/auth/*.) Tj
+ET
+
+q
+0.035 0.075 0.133 rg
+0.063 0.725 0.506 RG
+1.2 w
+36 45 523.28 360 re
+B
+Q
+
+BT
+/F2 10.5 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 54 385 Tm
+(AUTOMATED TEST SUITE EXECUTION REPORT: ALL 10 TESTS PASSED) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 54 370 Tm
+(Command: python backend/scripts/test_auth.py  |  Target: Database integration & Auth service) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 345 Tm
+(Step 01) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 345 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 345 Tm
+(Password Confirmation Validation) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 333 Tm
+(Registering with mismatched passwords correctly rejected with ValidationError.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 315 Tm
+(Step 02) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 315 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 315 Tm
+(User Registration with Bcrypt) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 303 Tm
+(User registered in DB; password_hash starts with $2b$; raw password != hash.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 285 Tm
+(Step 03) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 285 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 285 Tm
+(Duplicate Email Rejection) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 273 Tm
+(Second registration with identical email correctly threw ValidationException.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 255 Tm
+(Step 04) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 255 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 255 Tm
+(User Login & JWT Token Output) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 243 Tm
+(Valid email & password returned access_token, bearer token_type, and user_id.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 225 Tm
+(Step 05) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 225 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 225 Tm
+(Token Decoding & Claim Integrity) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 213 Tm
+(Decoded JWT payload verified: sub correctly equals registered user database ID.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 195 Tm
+(Step 06) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 195 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 195 Tm
+(Bad Password Rejection) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 183 Tm
+(Login with invalid password rejected with 401 AuthenticationException.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 165 Tm
+(Step 07) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 165 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 165 Tm
+(Protected Profile Retrieval) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 153 Tm
+(Valid token retrieved correct user profile \(name, email, created_at\) from DB.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 135 Tm
+(Step 08) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 135 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 135 Tm
+(Profile Update with New Password) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 123 Tm
+(Updated name and password; verified new bcrypt hash generated and saved.) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 105 Tm
+(Step 09) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 105 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 105 Tm
+(Old Password Invalidation) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 93 Tm
+(Attempted login with previous password failed as expected \(hash updated\).) Tj
+ET
+
+BT
+/F4 8 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 54 75 Tm
+(Step 10) Tj
+ET
+
+BT
+/F2 8 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 105 75 Tm
+([PASS]) Tj
+ET
+
+BT
+/F2 8.5 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 145 75 Tm
+(New Password Authentication) Tj
+ET
+
+BT
+/F1 7.8 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 145 63 Tm
+(Successfully logged in with updated password; new valid JWT access token issued.) Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 12 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+12 0 obj
+<< /Length 6147 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 804 595.28 37.89 re
+B
+Q
+
+BT
+/F2 9.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA  |  BACKEND IMPLEMENTATION STATUS) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 350 818 Tm
+(CURRENT BOUNDARY & NEXT STEPS) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 34 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 12 Tm
+(Verified Implementation Handover — Ready to Proceed to AI Services) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 12 Tm
+(Page 3 of 3) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(CURRENT CODEBASE BOUNDARY & NEXT IMPLEMENTATION STEPS) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(The foundation & authentication are complete. Here is the exact roadmap to proceed with implementation.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 615 523.28 115 re
+B
+Q
+
+BT
+/F2 10.5 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 54 710 Tm
+(CURRENT BOUNDARY: WHERE WE ARE STOPPED RIGHT NOW) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 690 Tm
+(• Completed: FastAPI backend, MySQL connection, 6 models, Pydantic schemas, Auth module, and test suite.) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 672 Tm
+(• Intentionally Deferred \(As per instructions\): MediaPipe, Whisper, TensorFlow, and Gemini Flash code.) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 654 Tm
+(• Status: All placeholder routers are registered and ready for their respective service integrations.) Tj
+ET
+
+BT
+/F1 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 54 636 Tm
+(• Ready for Next Step: You can now choose which AI or application service to implement next.) Tj
+ET
+
+BT
+/F2 11 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 36 590 Tm
+(RECOMMENDED NEXT IMPLEMENTATION MODULES \(PICK TO PROCEED\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 430 523.28 145 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 572 523.28 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 50 555 Tm
+(Option 1: Sign Recognition Service \(MediaPipe + Keras\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 537 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 537 Tm
+(Task: Implement app/services/sign_recognition_service.py and app/api/sign_recognition.py.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 523 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 523 Tm
+(Endpoint: POST /api/sign-recognition/predict-sign \(Input: array of 21 3D hand landmark coordinates\).) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 509 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 509 Tm
+(Output: { "sign": "Hello", "confidence": 0.92 } or { "message": "Low confidence. Please retry." } if < 0.70.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 495 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 495 Tm
+(Capabilities: Coordinate wrist normalization, distance invariance, mock/real Keras model loader.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 481 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 481 Tm
+(Dependencies: mediapipe, opencv-python, tensorflow/keras, numpy.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 270 523.28 145 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+36 412 523.28 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 50 395 Tm
+(Option 2: Speech Recognition Service \(OpenAI Whisper\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 50 377 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 377 Tm
+(Task: Implement app/services/speech_service.py and app/api/speech.py.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 50 363 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 363 Tm
+(Endpoint: POST /api/speech/speech-to-text \(Input: UploadFile audio file from microphone\).) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 50 349 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 349 Tm
+(Output: { "transcript": "...", "confidence": 0.95 } and auto-store into conversation_history table.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 50 335 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 335 Tm
+(Capabilities: Audio format conversion, noise filtering, timestamped history persistence linked to user_id.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 50 321 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 321 Tm
+(Dependencies: openai-whisper, pydub, ffmpeg.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 110 523.28 145 re
+B
+Q
+
+q
+0.961 0.620 0.043 rg
+36 252 523.28 3 re
+f
+Q
+
+BT
+/F2 11 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 50 235 Tm
+(Option 3: Gemini Flash + RAG Learning Assistant) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 217 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 217 Tm
+(Task: Implement app/services/ai_assistant_service.py and app/api/ai_assistant.py.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 203 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 203 Tm
+(Endpoint: POST /api/ai-assistant/ask-ai \(Input: user question/prompt\).) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 189 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 189 Tm
+(Capabilities: Retrieval-first architecture searching local ISL vector/knowledge store before calling Gemini Flash.) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 175 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 175 Tm
+(Strict Policy: Grounded answers only using retrieved sign learning corpus \(no hallucinations\).) Tj
+ET
+
+BT
+/F2 9 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 50 161 Tm
+(•) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 60 161 Tm
+(Dependencies: google-generativeai, langchain/chromadb or custom vector matcher.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.063 0.725 0.506 RG
+1 w
+36 45 523.28 55 re
+B
+Q
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 54 80 Tm
+(HOW TO PROCEED: Simply say "Implement Sign Recognition Service", "Implement Speech Service",) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 54 65 Tm
+(or "Implement Gemini RAG Service", and we will build the complete service, router, and tests immediately.) Tj
+ET
+
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000347 00000 n 
+0000000420 00000 n 
+0000000582 00000 n 
+0000010614 00000 n 
+0000010777 00000 n 
+0000019099 00000 n 
+0000019263 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+25423
+%%EOF

@@ -1,0 +1,537 @@
+{
+  "dataset": "INCLUDE pilot (Colours + Seasons), Stage 3A-4 MediaPipe landmarks",
+  "classes": [
+    "Black",
+    "Blue",
+    "Brown",
+    "Colour",
+    "Ex. Monsoon",
+    "Fall",
+    "Green",
+    "Grey",
+    "Orange",
+    "Pink",
+    "Red",
+    "Season",
+    "Spring",
+    "Summer",
+    "White",
+    "Winter",
+    "Yellow"
+  ],
+  "clips_used": 272,
+  "skipped": {
+    "quarantined_or_no_split": 35
+  },
+  "dropped_classes": [],
+  "split_counts": {
+    "train": 204,
+    "val": 20,
+    "test": 48
+  },
+  "class_counts_per_split": {
+    "train": {
+      "Summer": 8,
+      "Spring": 10,
+      "Winter": 10,
+      "Fall": 7,
+      "Season": 10,
+      "Ex. Monsoon": 10,
+      "Red": 12,
+      "Green": 14,
+      "Blue": 14,
+      "Yellow": 14,
+      "Brown": 14,
+      "Pink": 14,
+      "Orange": 14,
+      "Black": 10,
+      "White": 14,
+      "Grey": 15,
+      "Colour": 14
+    },
+    "val": {
+      "Spring": 1,
+      "Winter": 1,
+      "Season": 1,
+      "Ex. Monsoon": 1,
+      "Green": 2,
+      "Blue": 2,
+      "Yellow": 2,
+      "Brown": 2,
+      "Pink": 2,
+      "Orange": 2,
+      "Grey": 2,
+      "Colour": 2
+    },
+    "test": {
+      "Summer": 1,
+      "Spring": 3,
+      "Winter": 3,
+      "Fall": 1,
+      "Season": 3,
+      "Ex. Monsoon": 3,
+      "Red": 1,
+      "Green": 4,
+      "Blue": 4,
+      "Yellow": 4,
+      "Brown": 4,
+      "Pink": 4,
+      "Orange": 4,
+      "White": 1,
+      "Grey": 4,
+      "Colour": 4
+    }
+  },
+  "results": {
+    "majority_baseline": {
+      "accuracy": 0.0833,
+      "macro_precision": 0.0052,
+      "macro_recall": 0.0625,
+      "macro_f1": 0.0096,
+      "n": 48
+    },
+    "random_forest": {
+      "val": {
+        "accuracy": 0.85,
+        "macro_precision": 0.8333,
+        "macro_recall": 0.8333,
+        "macro_f1": 0.8028,
+        "n": 20
+      },
+      "test": {
+        "accuracy": 0.875,
+        "macro_precision": 0.8938,
+        "macro_recall": 0.9062,
+        "macro_f1": 0.8829,
+        "n": 48
+      }
+    },
+    "bigru_attention": {
+      "val": {
+        "accuracy": 0.9,
+        "macro_precision": 0.9583,
+        "macro_recall": 0.9167,
+        "macro_f1": 0.9167,
+        "n": 20
+      },
+      "test": {
+        "accuracy": 0.8542,
+        "macro_precision": 0.7657,
+        "macro_recall": 0.7941,
+        "macro_f1": 0.764,
+        "n": 48
+      },
+      "best_val_window_score": 0.8167,
+      "test_accuracy_by_visible_frames": {
+        "10": 0.5625,
+        "20": 0.8958,
+        "32": 0.875
+      },
+      "val_accuracy_by_visible_frames": {
+        "10": 0.65,
+        "20": 0.9,
+        "32": 0.9
+      },
+      "training": "live-style windows: random prefix of 5..32 frames (30% whole clips), same 254-D features as sequence_service"
+    }
+  },
+  "chosen_on_validation": "bigru_attention",
+  "per_class_test": {
+    "Black": {
+      "test_clips": 0,
+      "correct": 0
+    },
+    "Blue": {
+      "test_clips": 4,
+      "correct": 2
+    },
+    "Brown": {
+      "test_clips": 4,
+      "correct": 4
+    },
+    "Colour": {
+      "test_clips": 4,
+      "correct": 4
+    },
+    "Ex. Monsoon": {
+      "test_clips": 3,
+      "correct": 3
+    },
+    "Fall": {
+      "test_clips": 1,
+      "correct": 0
+    },
+    "Green": {
+      "test_clips": 4,
+      "correct": 4
+    },
+    "Grey": {
+      "test_clips": 4,
+      "correct": 4
+    },
+    "Orange": {
+      "test_clips": 4,
+      "correct": 3
+    },
+    "Pink": {
+      "test_clips": 4,
+      "correct": 2
+    },
+    "Red": {
+      "test_clips": 1,
+      "correct": 1
+    },
+    "Season": {
+      "test_clips": 3,
+      "correct": 3
+    },
+    "Spring": {
+      "test_clips": 3,
+      "correct": 3
+    },
+    "Summer": {
+      "test_clips": 1,
+      "correct": 1
+    },
+    "White": {
+      "test_clips": 1,
+      "correct": 1
+    },
+    "Winter": {
+      "test_clips": 3,
+      "correct": 3
+    },
+    "Yellow": {
+      "test_clips": 4,
+      "correct": 3
+    }
+  },
+  "confusion_matrix_test": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "seq_len": 30,
+  "mean_hand_frame_ratio": 0.847,
+  "disclosure": "INCLUDE has no signer IDs. The official train/val/test split is NOT signer-independent: the same signers, clothing and backgrounds can appear in train and test, so these numbers are optimistic for unseen people. Vocabulary is limited to the downloaded Colours and Seasons classes. Do not describe this as signer-independent. Additional caveat: the choice of live-style window training and of turning the geometric fallback off was made after replaying the TEST clips through the live pipeline (an earlier model scored 27%/44% there), so the test numbers are slightly optimistic as a final estimate; the validation split has only 20 clips."
+}

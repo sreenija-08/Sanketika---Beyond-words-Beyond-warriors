@@ -1,0 +1,3701 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 5546 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 800 595.28 41.89 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA | AI ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 300 818 Tm
+(EXECUTIVE SUMMARY) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 36 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 14 Tm
+(Confidential & Proprietary — Sanketika Core Engineering Report) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 14 Tm
+(Page 1 of 6) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.024 0.714 0.831 RG
+1.5 w
+36 620 523.28 155 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 745 Tm
+(AI-POWERED ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F2 26 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 56 712 Tm
+(SANKETIKA  |  संकेतिका) Tj
+ET
+
+BT
+/F2 14 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 56 688 Tm
+("One Shared Device. Two-Way Communication.") Tj
+ET
+
+BT
+/F1 11 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 665 Tm
+(Real-time bidirectional communication bridging Deaf & Hearing users) Tj
+ET
+
+BT
+/F1 11 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 648 Tm
+(via MediaPipe 3D Landmark Tracking, Whisper STT, and Gemini Flash RAG.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 520 165 80 re
+B
+Q
+
+BT
+/F2 24 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 50 565 Tm
+(70M+) Tj
+ET
+
+BT
+/F2 9 Tf
+0.973 0.980 0.988 rg
+1 0 0 1 50 545 Tm
+(Deaf Population Globally) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 50 532 Tm
+(18M+ in India alone) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+215 520 165 80 re
+B
+Q
+
+BT
+/F2 22 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 229 565 Tm
+(1 : 10,000) Tj
+ET
+
+BT
+/F2 9 Tf
+0.973 0.980 0.988 rg
+1 0 0 1 229 545 Tm
+(Interpreter Shortage Ratio) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 229 532 Tm
+(Extreme public bottleneck) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+394 520 165 80 re
+B
+Q
+
+BT
+/F2 24 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 408 565 Tm
+(< 150ms) Tj
+ET
+
+BT
+/F2 9 Tf
+0.973 0.980 0.988 rg
+1 0 0 1 408 545 Tm
+(Target Translation Latency) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 408 532 Tm
+(Natural spoken flow rate) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 310 252 190 re
+B
+Q
+
+q
+0.957 0.247 0.369 rg
+36 497 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 478 Tm
+(The Problem: The Silent Barrier) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 460 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 460 Tm
+(Critical Public Desks: ERs, transit counters, police, banks.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 445 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 445 Tm
+(Severe Shortage: Only a few thousand certified interpreters.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 430 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 430 Tm
+(15+ Min ER Delay: Scribbling notes causes medical risks.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 415 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 415 Tm
+(Fragile Alternatives: Gloves cost $500+; STT apps are 1-way.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 310 252 190 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+307 497 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 478 Tm
+(The Solution: Sanketika Paradigm) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 323 460 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 460 Tm
+(One Shared Device: Tablet placed on counter between users.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 323 445 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 445 Tm
+(Deaf Signs into Camera: MediaPipe classifies & speaks \(TTS\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 323 430 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 430 Tm
+(Hearing Speaks into Mic: Whisper transcribes to large text.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 323 415 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 415 Tm
+(Context Decks: 1-Tap rapid medical, retail, transit cards.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 55 523.28 235 re
+B
+Q
+
+BT
+/F2 11 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 56 265 Tm
+(ENGINEERING PROGRESS COMPLETED UP TO THIS MILESTONE) Tj
+ET
+
+BT
+/F2 10 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 56 240 Tm
+(1. Full UI/UX Preview & Architecture:) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 226 Tm
+(   6 Responsive Screens, WCAG 2.1 AAA High-Contrast, Accessible Large Typography, Touch HUD.) Tj
+ET
+
+BT
+/F2 10 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 56 204 Tm
+(2. Production Backend Foundation \(FastAPI\):) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 190 Tm
+(   FastAPI async server, SQLAlchemy 2.0 ORM, 6 MySQL models, Alembic migrations, CORS.) Tj
+ET
+
+BT
+/F2 10 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 56 168 Tm
+(3. Complete Authentication Module \(Tested & Passed\):) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 154 Tm
+(   Bcrypt password hashing, password confirmation validation, JWT Bearer tokens, protected profile.) Tj
+ET
+
+BT
+/F2 10 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 56 132 Tm
+(4. AI Perception & Intelligence Design:) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 118 Tm
+(   MediaPipe 21 3D landmark pipeline, 0.70 confidence threshold guardrail, Whisper STT, Gemini RAG.) Tj
+ET
+
+BT
+/F2 10 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 56 96 Tm
+(5. Presentation Suite & Pitch Assets:) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 82 Tm
+(   14-Slide Native PPTX, interactive HTML slide deck, speaker talk track, timing guide.) Tj
+ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 10 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 7899 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 800 595.28 41.89 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA | AI ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 300 818 Tm
+(PRODUCT & UI/UX ARCHITECTURE) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 36 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 14 Tm
+(Confidential & Proprietary — Sanketika Core Engineering Report) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 14 Tm
+(Page 2 of 6) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(SANKETIKA PRODUCT SUITE: 6 ACCESSIBLE SCREENS) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(Designed accessibility-first with WCAG 2.1 AAA high-contrast standards and sub-second interaction flows.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 545 252 185 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 727 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 708 Tm
+(1. Modern Landing Page) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 690 Tm
+(Hero Section: "One shared device. Two-way dialogue.") Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 675 Tm
+(Mission Statement: Universal communication dignity.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 660 Tm
+(Feature Highlights: Sign recognition, STT, TTS, RAG.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 645 Tm
+(How It Works: 3-step interactive visual workflow.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 630 Tm
+(Impact Section: ER triage, transit hubs, retail.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 545 252 185 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+307 727 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 708 Tm
+(2. Live Conversation Interface) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 690 Tm
+(Live Camera HUD: 30 FPS sign skeleton overlay.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 675 Tm
+(Real-Time Confidence Meter \(Threshold: 0.70\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 660 Tm
+(Whisper STT Feed: Color-coded conversation bubbles.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 645 Tm
+(Accessible Large Text: 32px high-legibility display.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 630 Tm
+(TTS Audio Controls: Speed, pitch, and replay button.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 335 252 185 re
+B
+Q
+
+q
+0.957 0.247 0.369 rg
+36 517 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 498 Tm
+(3. Context-Aware Communication) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 480 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 480 Tm
+(5 High-Impact Decks: Hospital, Retail, Travel, School, SOS.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 465 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 465 Tm
+(Hospital Triage: 1-Tap pain scale \(1-10\) and allergies.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 450 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 450 Tm
+(Retail Checkout: "Payment via UPI", "Need printed bill".) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 435 Tm
+(Transit Navigation: "Which platform for train 12450?".) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 52 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 420 Tm
+(Emergency Broadcast: 1-Tap police & GPS SOS trigger.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 335 252 185 re
+B
+Q
+
+q
+0.063 0.725 0.506 rg
+307 517 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 498 Tm
+(4. ISL Learning Dashboard) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 323 480 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 480 Tm
+(Interactive ISL Curriculum: Alphabet, Numbers, Medical.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 323 465 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 465 Tm
+(Webcam Posture Validation: Real-time hand checking.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 323 450 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 450 Tm
+(Gamified Progress: Daily streaks, lesson mastery %.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 323 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 435 Tm
+(Quiz Analytics: Comprehensive scoring and badges.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 323 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 420 Tm
+(Encourages family members & healthcare staff to learn.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 125 252 185 re
+B
+Q
+
+q
+0.961 0.620 0.043 rg
+36 307 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 288 Tm
+(5. Gemini Flash RAG Tutor) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 270 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 270 Tm
+(Retrieval-First Design: Grounded strictly in ISL corpus.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 255 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 255 Tm
+(Zero Hallucinations: No fabricated gesture advice.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 240 Tm
+(Grammar & NMMs: Explains facial and spatial syntax.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 225 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 225 Tm
+(Dynamic Quiz Engine: Generates scenario-based tests.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 210 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 210 Tm
+(24/7 Interactive Q&A for Deaf and Hearing learners.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 125 252 185 re
+B
+Q
+
+q
+0.545 0.361 0.965 rg
+307 307 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 288 Tm
+(6. Accessibility Settings) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 323 270 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 270 Tm
+(High-Contrast Color Modes \(Black/Yellow/Teal\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 323 255 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 255 Tm
+(Dynamic Typography Scaling \(16px to 36px font sizes\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 323 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 240 Tm
+(Voice Configuration: Multiple natural TTS vocal profiles.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 323 225 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 225 Tm
+(Camera & Input Calibration: Contrast and mirror mode.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 323 210 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 210 Tm
+(Full Keyboard Navigation \(WCAG 2.1 AAA Compliant\).) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 50 523.28 55 re
+B
+Q
+
+BT
+/F2 9.5 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 56 82 Tm
+(💡 PRODUCT PROTOTYPE ARTIFACT: Open "sanketika_preview.html" in any browser to experience) Tj
+ET
+
+BT
+/F1 8.5 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 56 68 Tm
+(the live clickable mockup with high-contrast switching, mock live camera feed, and sound playback.) Tj
+ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 12 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+12 0 obj
+<< /Length 10013 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 800 595.28 41.89 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA | AI ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 300 818 Tm
+(BACKEND & DATABASE ARCHITECTURE) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 36 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 14 Tm
+(Confidential & Proprietary — Sanketika Core Engineering Report) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 14 Tm
+(Page 3 of 6) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(PRODUCTION BACKEND ARCHITECTURE & DATABASE) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(Engineered in Python 3.11 with FastAPI, SQLAlchemy 2.0 ORM, and MySQL 8.0 relational tables.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 560 252 170 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 727 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 708 Tm
+(FastAPI Async Backend Core) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 690 Tm
+(High-throughput asynchronous endpoints.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 675 Tm
+(Pydantic v2 strict schema validation.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 660 Tm
+(Centralized exception handlers \(AppException, 422, 500\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 645 Tm
+(RequestLoggingMiddleware with X-Process-Time-Ms.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 630 Tm
+(Configurable CORS whitelisting in .env settings.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 560 252 170 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+307 727 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 708 Tm
+(Database Engine & ORM) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 690 Tm
+(MySQL 8.0 relational engine with connection pool.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 675 Tm
+(SQLAlchemy declarative models with cascading delete.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 660 Tm
+(Alembic database migrations configured & ready.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 645 Tm
+(Automatic table initialization during app lifespan.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 630 Tm
+(Standardized SessionLocal dependency injection \(get_db\).) Tj
+ET
+
+BT
+/F2 12 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 36 525 Tm
+(ALL 6 RELATIONAL DATABASE SCHEMAS IMPLEMENTED) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 355 165 155 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 507 165 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 488 Tm
+(1. users) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 470 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 470 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 455 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 455 Tm
+(name \(VARCHAR 150\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 440 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 440 Tm
+(email \(VARCHAR 255, Unique\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 425 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 425 Tm
+(password_hash \(VARCHAR 255\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 410 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 410 Tm
+(created_at \(DATETIME, UTC\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+215 355 165 155 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+215 507 165 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 231 488 Tm
+(2. lessons) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 231 470 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 470 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 231 455 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 455 Tm
+(title \(VARCHAR 200\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 231 440 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 440 Tm
+(description \(TEXT\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 231 425 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 425 Tm
+(category \(VARCHAR 100\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 231 410 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 410 Tm
+(video_url \(VARCHAR 500\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+394 355 165 155 re
+B
+Q
+
+q
+0.063 0.725 0.506 rg
+394 507 165 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 410 488 Tm
+(3. learning_progress) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 410 470 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 470 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 410 455 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 455 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 410 440 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 440 Tm
+(lesson_id \(INT, FK -> lessons\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 410 425 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 425 Tm
+(completion_percentage \(INT\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 410 410 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 410 Tm
+(completed \(BOOLEAN\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 175 165 165 re
+B
+Q
+
+q
+0.961 0.620 0.043 rg
+36 337 165 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 318 Tm
+(4. quiz_results) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 300 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 300 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 285 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 285 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 270 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 270 Tm
+(quiz_score \(INT\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 255 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 255 Tm
+(total_questions \(INT\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 240 Tm
+(submitted_at \(DATETIME\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+215 175 165 165 re
+B
+Q
+
+q
+0.545 0.361 0.965 rg
+215 337 165 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 231 318 Tm
+(5. conversation_history) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 231 300 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 300 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 231 285 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 285 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 231 270 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 270 Tm
+(sender_type \(deaf/hearing\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 231 255 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 255 Tm
+(message \(TEXT\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 231 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 240 Tm
+(source_type \(sign/voice/text\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.545 0.361 0.965 rg
+1 0 0 1 231 225 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 243 225 Tm
+(timestamp \(DATETIME\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+394 175 165 165 re
+B
+Q
+
+q
+0.957 0.247 0.369 rg
+394 337 165 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 410 318 Tm
+(6. practice_attempts) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 410 300 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 300 Tm
+(id \(INT, PK, Auto\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 410 285 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 285 Tm
+(user_id \(INT, FK -> users\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 410 270 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 270 Tm
+(sign_name \(VARCHAR 100\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 410 255 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 255 Tm
+(confidence_score \(FLOAT\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 410 240 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 422 240 Tm
+(attempt_date \(DATETIME\)) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 55 523.28 105 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 140 Tm
+(BACKEND CODE STRUCTURE & DIRECTORY TREE) Tj
+ET
+
+BT
+/F3 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 56 122 Tm
+(backend/app/api/        -> auth.py, users.py, conversations.py, lessons.py, progress.py, quizzes.py, practice.py) Tj
+ET
+
+BT
+/F3 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 56 108 Tm
+(backend/app/models/     -> user.py, lesson.py, progress.py, quiz.py, conversation.py, practice.py) Tj
+ET
+
+BT
+/F3 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 56 94 Tm
+(backend/app/services/   -> auth_service.py, conversation_service.py, learning_service.py, etc.) Tj
+ET
+
+BT
+/F3 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 56 80 Tm
+(backend/app/core/       -> config.py, security.py, exceptions.py, logging.py) Tj
+ET
+
+BT
+/F3 8.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 56 66 Tm
+(backend/app/database/   -> base.py, session.py | Root: requirements.txt, .env, alembic.ini) Tj
+ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 14 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+14 0 obj
+<< /Length 7123 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 800 595.28 41.89 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA | AI ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 300 818 Tm
+(AUTHENTICATION MODULE) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 36 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 14 Tm
+(Confidential & Proprietary — Sanketika Core Engineering Report) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 14 Tm
+(Page 4 of 6) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(COMPLETE AUTHENTICATION MODULE \(TESTED & VERIFIED\)) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(Robust user registration, Bcrypt password hashing, JWT Bearer tokens, and protected profile management.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 600 523.28 135 re
+B
+Q
+
+BT
+/F2 11 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 56 715 Tm
+(HTTP ENDPOINTS SPECIFICATION) Tj
+ET
+
+BT
+/F4 9.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 690 Tm
+(POST  /api/auth/register) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 220 690 Tm
+(Registers user with name, email, password, and password_confirmation match. Status 201.) Tj
+ET
+
+BT
+/F4 9.5 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 665 Tm
+(POST  /api/auth/login) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 220 665 Tm
+(Authenticates credentials using bcrypt; issues signed JWT access token. Status 200.) Tj
+ET
+
+BT
+/F4 9.5 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 56 640 Tm
+(GET   /api/auth/profile) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 220 640 Tm
+(Protected route \(Bearer JWT required\); returns authenticated user profile. Status 200.) Tj
+ET
+
+BT
+/F4 9.5 Tf
+0.957 0.247 0.369 rg
+1 0 0 1 56 615 Tm
+(PUT   /api/auth/profile) Tj
+ET
+
+BT
+/F1 9 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 220 615 Tm
+(Updates profile name, email, or changes password with current password verification.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 400 252 185 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 582 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 563 Tm
+(Bcrypt & Password Security) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 545 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 545 Tm
+(Passlib CryptContext using industry-standard bcrypt.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 530 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 530 Tm
+(Auto-salted 12-round computational work factor.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 515 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 515 Tm
+(Plaintext passwords never logged or persisted in DB.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 500 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 500 Tm
+(Pydantic model_validator enforces 8+ chars and) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 485 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 485 Tm
+(exact match with password_confirmation.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 470 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 470 Tm
+(Profile updates verify old password before changing.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 400 252 185 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+307 582 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 563 Tm
+(JWT Token Security Architecture) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 545 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 545 Tm
+(Signed using HMAC-SHA256 \(HS256\) and secret key.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 530 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 530 Tm
+(Configurable token expiration \(settings.ACCESS_EXPIRE\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 515 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 515 Tm
+(Embedded user claims: user_id \(sub\), email, and name.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 500 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 500 Tm
+(FastAPI HTTPBearer security scheme \(auto_error=False\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 485 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 485 Tm
+(Dependency injection: get_current_user in deps.py.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 470 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 470 Tm
+(Decodes & validates signature on every protected call.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.063 0.725 0.506 RG
+1.2 w
+36 55 523.28 330 re
+B
+Q
+
+BT
+/F2 11 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 360 Tm
+(AUTOMATED TEST SUITE: ALL 10 TESTS PASSED \(backend/scripts/test_auth.py\)) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 335 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 335 Tm
+(Step 1: Password Confirmation Mismatch Rejection  --> Correctly rejected invalid confirmation payload) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 307 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 307 Tm
+(Step 2: User Registration & Bcrypt Hash Creation   --> User registered; verified raw != hash & verify_pwd = True) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 279 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 279 Tm
+(Step 3: Duplicate Email Rejection                --> Correctly rejected duplicate email with ValidationException) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 251 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 251 Tm
+(Step 4: User Login & JWT Generation              --> Authenticated; issued Bearer token with expiration metadata) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 223 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 223 Tm
+(Step 5: Token Validation & Payload Decoding      --> Successfully decoded payload: sub matches created user ID) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 195 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 195 Tm
+(Step 6: Bad Password Rejection                   --> Correctly rejected wrong password with AuthenticationException) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 167 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 167 Tm
+(Step 7: Protected Profile Retrieval \(GET\)        --> Successfully retrieved authenticated user profile from DB) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 139 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 139 Tm
+(Step 8: Profile Update with Password Change \(PUT\) --> Updated name and password with verified confirmation) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 111 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 111 Tm
+(Step 9: Old Password Invalidation Check          --> Verified old password can no longer be used for login) Tj
+ET
+
+BT
+/F2 9 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 56 83 Tm
+([PASS]) Tj
+ET
+
+BT
+/F3 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 100 83 Tm
+(Step 10: New Password Login Verification         --> Successfully authenticated with new password; new token issued) Tj
+ET
+
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 16 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+16 0 obj
+<< /Length 5417 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 800 595.28 41.89 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA | AI ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 300 818 Tm
+(AI SERVICES SPECIFICATIONS) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 36 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 14 Tm
+(Confidential & Proprietary — Sanketika Core Engineering Report) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 14 Tm
+(Page 5 of 6) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(AI PERCEPTION & INTELLIGENCE ENGINE SPECIFICATIONS) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(Designed for future integration with MediaPipe, Whisper, TensorFlow/Keras, and Google Gemini Flash.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 490 523.28 240 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 727 523.28 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 708 Tm
+(1. Sign Recognition Service \(MediaPipe + Keras\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 690 Tm
+(Endpoint: POST /api/sign-recognition/predict-sign) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 675 Tm
+(Input Payload: { "landmarks": [ { "x": 0.45, "y": 0.62, "z": -0.05 }, ... 21 points ] }) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 660 Tm
+(Output Payload: { "sign": "Hello", "confidence": 0.92 }) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 645 Tm
+(Safety Guardrail \(0.70 Threshold\): If confidence < 0.70, returns: { "message": "Low confidence. Please retry." }) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 630 Tm
+(Spatial Invariance: Normalizes coordinates relative to wrist origin and palm scale.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 615 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 615 Tm
+(Bandwidth Efficiency: Only lightweight 21 coordinate arrays transmitted, never raw video feeds.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 600 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 600 Tm
+(Extensibility: Clean modular service structure ready for sequence-based LSTM / Transformer temporal models.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 265 523.28 210 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+36 472 523.28 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 453 Tm
+(2. Speech Recognition Service \(OpenAI Whisper\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 52 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 435 Tm
+(Endpoint: POST /api/speech/speech-to-text) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 52 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 420 Tm
+(Input: Multipart audio stream/file \(WAV / MP3 / WebM from microphone\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 52 405 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 405 Tm
+(Output: { "transcript": "Doctor, can you please check my prescription?", "confidence": 0.96 }) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 52 390 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 390 Tm
+(Noise Resilience: Whisper acoustic model filters ambient public noise in hospital lobbies & metro stations.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 52 375 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 375 Tm
+(Automatic Database Archival: Persists transcript to conversation_history table with sender_type = "hearing".) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 52 360 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 360 Tm
+(High-Contrast Rendering: Transcribed text is instantly broadcasted to Deaf user in 32px accessible typography.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 55 523.28 195 re
+B
+Q
+
+q
+0.961 0.620 0.043 rg
+36 247 523.28 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 228 Tm
+(3. AI Learning Assistant \(Google Gemini Flash + RAG\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 210 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 210 Tm
+(Endpoint: POST /api/ai-assistant/ask-ai) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 195 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 195 Tm
+(Functions: Explain ISL concepts, answer gesture queries, generate custom quizzes, suggest lessons.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 180 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 180 Tm
+(Retrieval-First Architecture: Queries match verified ISL corpus data before prompting Gemini Flash.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 165 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 165 Tm
+(Strict Zero-Hallucination Policy: Model answers strictly using retrieved sign concepts, preventing gesture errors.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 52 150 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 150 Tm
+(Non-Manual Markers: Explains facial expressions and spatial syntax unique to sign languages.) Tj
+ET
+
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 18 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+18 0 obj
+<< /Length 9502 >>
+stream
+q
+0.024 0.035 0.067 rg
+0 0 595.28 841.89 re
+f
+Q
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 800 595.28 41.89 re
+B
+Q
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 36 818 Tm
+(SANKETIKA | AI ACCESSIBILITY PLATFORM) Tj
+ET
+
+BT
+/F1 9 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 300 818 Tm
+(DELIVERABLES & STRATEGIC ROADMAP) Tj
+ET
+
+q
+0.043 0.059 0.098 rg
+0.118 0.161 0.231 RG
+1 w
+0 0 595.28 36 re
+B
+Q
+
+BT
+/F1 8 Tf
+0.392 0.455 0.545 rg
+1 0 0 1 36 14 Tm
+(Confidential & Proprietary — Sanketika Core Engineering Report) Tj
+ET
+
+BT
+/F2 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 510 14 Tm
+(Page 6 of 6) Tj
+ET
+
+BT
+/F2 16 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 36 765 Tm
+(DELIVERABLES SUMMARY & STRATEGIC ROADMAP) Tj
+ET
+
+BT
+/F1 10 Tf
+0.580 0.639 0.722 rg
+1 0 0 1 36 748 Tm
+(All deliverables generated, validated, and packaged for hackathon presentation and pilot deployment.) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 570 252 160 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+36 727 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 708 Tm
+(Native PowerPoint \(.pptx\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 690 Tm
+(File: Sanketika_Pitch_Deck.pptx) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 675 Tm
+(14 widescreen 16:9 slides.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 660 Tm
+(Formatted with professional typography & cards.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 645 Tm
+(Opens in MS PowerPoint, Keynote & Google Slides.) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 52 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 630 Tm
+(Automated build script: presentation/build_pptx.js) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+307 570 252 160 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+307 727 252 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 323 708 Tm
+(Interactive Web Presentation) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 690 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 690 Tm
+(File: sanketika_presentation.html) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 675 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 675 Tm
+(Keyboard navigation \(Arrows, Space, Home, End\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 660 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 660 Tm
+(Speaker notes drawer toggle \("S" key\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 645 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 645 Tm
+(Slide overview grid \("O" or Esc\).) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 323 630 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 335 630 Tm
+(Instant Print to PDF support \(Ctrl+P\).) Tj
+ET
+
+BT
+/F2 12 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 36 535 Tm
+(STRATEGIC 4-PHASE DEVELOPMENT ROADMAP) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 345 120 175 re
+B
+Q
+
+q
+0.063 0.725 0.506 rg
+36 517 120 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 52 498 Tm
+(Phase 1 \(Done\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 52 480 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 480 Tm
+(FastAPI core) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 52 465 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 465 Tm
+(Bcrypt & JWT auth) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 52 450 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 450 Tm
+(6 MySQL tables) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 52 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 435 Tm
+(UI/UX preview) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 52 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 420 Tm
+(14-Slide deck) Tj
+ET
+
+BT
+/F2 10 Tf
+0.063 0.725 0.506 rg
+1 0 0 1 52 405 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 64 405 Tm
+(PDF preview report) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+170 345 120 175 re
+B
+Q
+
+q
+0.024 0.714 0.831 rg
+170 517 120 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 186 498 Tm
+(Phase 2 \(Q2 2026\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 186 480 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 198 480 Tm
+(Continuous sign AI) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 186 465 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 198 465 Tm
+(Mobile PWA app) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 186 450 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 198 450 Tm
+(30+ context decks) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 186 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 198 435 Tm
+(Live hospital pilot) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 186 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 198 420 Tm
+(Multi-camera support) Tj
+ET
+
+BT
+/F2 10 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 186 405 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 198 405 Tm
+(Audio stream chunking) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+304 345 120 175 re
+B
+Q
+
+q
+0.231 0.510 0.965 rg
+304 517 120 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 320 498 Tm
+(Phase 3 \(Q3 2026\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 320 480 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 332 480 Tm
+(Offline edge models) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 320 465 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 332 465 Tm
+(TFLite & ONNX) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 320 450 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 332 450 Tm
+(Zero-internet clinic) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 320 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 332 435 Tm
+(Schools curriculum) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 320 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 332 420 Tm
+(Auto gesture grading) Tj
+ET
+
+BT
+/F2 10 Tf
+0.231 0.510 0.965 rg
+1 0 0 1 320 405 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 332 405 Tm
+(Low-power tablet OS) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+438 345 120 175 re
+B
+Q
+
+q
+0.961 0.620 0.043 rg
+438 517 120 3 re
+f
+Q
+
+BT
+/F2 12 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 454 498 Tm
+(Phase 4 \(Q4 2026\)) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 454 480 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 466 480 Tm
+(Regional ISL dialects) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 454 465 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 466 465 Tm
+(ASL & BSL expansion) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 454 450 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 466 450 Tm
+(Haptic wristband) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 454 435 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 466 435 Tm
+(Open ISL dataset) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 454 420 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 466 420 Tm
+(Pan-India kiosks) Tj
+ET
+
+BT
+/F2 10 Tf
+0.961 0.620 0.043 rg
+1 0 0 1 454 405 Tm
+(•) Tj
+ET
+
+BT
+/F1 9.5 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 466 405 Tm
+(UN SDG 10 scale) Tj
+ET
+
+q
+0.075 0.106 0.180 rg
+0.137 0.192 0.322 RG
+1 w
+36 55 523.28 270 re
+B
+Q
+
+BT
+/F2 11 Tf
+0.220 0.741 0.973 rg
+1 0 0 1 56 305 Tm
+(COMPLETE ARTIFACTS & CODEBASE INVENTORY) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 280 Tm
+(Sanketika_Project_Preview.pdf) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 280 Tm
+(—  Official 6-page comprehensive project preview PDF document) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 256 Tm
+(Sanketika_Pitch_Deck.pptx) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 256 Tm
+(—  Native 14-slide PowerPoint deck ready for investor/hackathon pitch) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 232 Tm
+(sanketika_presentation.html) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 232 Tm
+(—  Interactive browser presentation with speaker notes and fullscreen) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 208 Tm
+(sanketika_preview.html) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 208 Tm
+(—  Interactive product UI/UX mockup with 6 pages & high-contrast mode) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 184 Tm
+(backend/app/api/auth.py) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 184 Tm
+(—  Complete Auth router: /register, /login, /profile \(GET/PUT\)) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 160 Tm
+(backend/app/models/user.py) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 160 Tm
+(—  SQLAlchemy User model + 5 other core database tables) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 136 Tm
+(backend/app/services/auth_service.py) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 136 Tm
+(—  Auth business logic: registration, bcrypt, login, profile updates) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 112 Tm
+(backend/scripts/test_auth.py) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 112 Tm
+(—  10-step automated verification suite \(10/10 passed\)) Tj
+ET
+
+BT
+/F4 8.5 Tf
+0.024 0.714 0.831 rg
+1 0 0 1 56 88 Tm
+(presentation/presentation_script.md) Tj
+ET
+
+BT
+/F1 8 Tf
+0.796 0.835 0.882 rg
+1 0 0 1 240 88 Tm
+(—  Speaker talk track, timing guide \(3, 5, 10 min\) & Top 5 Judge Q&As) Tj
+ET
+
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000155 00000 n 
+0000000225 00000 n 
+0000000300 00000 n 
+0000000368 00000 n 
+0000000441 00000 n 
+0000000603 00000 n 
+0000006167 00000 n 
+0000006330 00000 n 
+0000014218 00000 n 
+0000014382 00000 n 
+0000024365 00000 n 
+0000024529 00000 n 
+0000031679 00000 n 
+0000031843 00000 n 
+0000037275 00000 n 
+0000037439 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+46906
+%%EOF

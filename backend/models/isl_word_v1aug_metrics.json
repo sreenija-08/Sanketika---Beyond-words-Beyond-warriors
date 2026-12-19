@@ -1,0 +1,1823 @@
+{
+ "arm": "v1",
+ "features": "v1_shape",
+ "input_dim": 254,
+ "classes": [
+  "Actor",
+  "Adult",
+  "Afternoon",
+  "Alright",
+  "Animal",
+  "Artist",
+  "Attack",
+  "Author",
+  "Baby",
+  "Bag",
+  "Ball",
+  "Bank",
+  "Bathroom",
+  "Beautiful",
+  "Bed",
+  "Bedroom",
+  "Bicycle",
+  "Bill",
+  "Bird",
+  "Black",
+  "Blind",
+  "Blue",
+  "Boat",
+  "Book",
+  "Box",
+  "Boy",
+  "Brother",
+  "Brown",
+  "Bus",
+  "Camera",
+  "Car",
+  "Card",
+  "Cat",
+  "Cell phone",
+  "Chair",
+  "Child",
+  "City",
+  "Clock",
+  "Clothing",
+  "Colour",
+  "Computer",
+  "Court",
+  "Cow",
+  "Crowd",
+  "Daughter",
+  "Deaf",
+  "Death",
+  "Doctor",
+  "Dog",
+  "Door",
+  "Dream",
+  "Dress",
+  "Election",
+  "Energy",
+  "Evening",
+  "Ex. Monsoon",
+  "Exercise",
+  "Fall",
+  "Family",
+  "Fan",
+  "Father",
+  "Fish",
+  "Friday",
+  "Friend",
+  "Gift",
+  "Girl",
+  "God",
+  "Good Morning",
+  "Good afternoon",
+  "Good evening",
+  "Good night",
+  "Grandfather",
+  "Grandmother",
+  "Green",
+  "Grey",
+  "Ground",
+  "Gun",
+  "Hat",
+  "Hello",
+  "Horse",
+  "Hospital",
+  "Hour",
+  "House",
+  "How are you",
+  "Husband",
+  "I",
+  "India",
+  "Job",
+  "Key",
+  "King",
+  "Kitchen",
+  "Lamp",
+  "Laptop",
+  "Lawyer",
+  "Letter",
+  "Library",
+  "Location",
+  "Lock",
+  "Man",
+  "Manager",
+  "Market",
+  "Marriage",
+  "Mean",
+  "Medicine",
+  "Minute",
+  "Monday",
+  "Money",
+  "Month",
+  "Morning",
+  "Mother",
+  "Mouse",
+  "Neighbour",
+  "Newspaper",
+  "Nice",
+  "Night",
+  "Office",
+  "Orange",
+  "Page",
+  "Paint",
+  "Pant",
+  "Paper",
+  "Parent",
+  "Park",
+  "Patient",
+  "Peace",
+  "Pen",
+  "Pencil",
+  "Photograph",
+  "Pink",
+  "Plane",
+  "Player",
+  "Pleased",
+  "Pocket",
+  "Police",
+  "President",
+  "Price",
+  "Priest",
+  "Queen",
+  "Race (ethnicity)",
+  "Radio",
+  "Red",
+  "Religion",
+  "Reporter",
+  "Restaurant",
+  "Ring",
+  "Saturday",
+  "School",
+  "Science",
+  "Screen",
+  "Season",
+  "Second",
+  "Secretary",
+  "Shirt",
+  "Shoes",
+  "Sign",
+  "Sister",
+  "Skirt",
+  "Soap",
+  "Soldier",
+  "Son",
+  "Sport",
+  "Spring",
+  "Store or Shop",
+  "Street or Road",
+  "Student",
+  "Suit",
+  "Summer",
+  "Sunday",
+  "T-Shirt",
+  "Table",
+  "Teacher",
+  "Team",
+  "Technology",
+  "Telephone",
+  "Television",
+  "Temple",
+  "Thank you",
+  "Thursday",
+  "Time",
+  "Today",
+  "Tomorrow",
+  "Tool",
+  "Train",
+  "Train Station",
+  "Transportation",
+  "Truck",
+  "Tuesday",
+  "Ugly",
+  "University",
+  "Waiter",
+  "War",
+  "Wednesday",
+  "Week",
+  "White",
+  "Wife",
+  "Window",
+  "Winter",
+  "Woman",
+  "Year",
+  "Yellow",
+  "Yesterday",
+  "alive",
+  "bad",
+  "big large",
+  "cheap",
+  "clean",
+  "cold",
+  "cool",
+  "curved",
+  "dead",
+  "deep",
+  "dirty",
+  "dry",
+  "expensive",
+  "famous",
+  "fast",
+  "female",
+  "flat",
+  "good",
+  "happy",
+  "hard",
+  "he",
+  "healthy",
+  "heavy",
+  "high",
+  "hot",
+  "it",
+  "light",
+  "long",
+  "loose",
+  "loud",
+  "low",
+  "male",
+  "narrow",
+  "new",
+  "old",
+  "poor",
+  "quiet",
+  "rich",
+  "sad",
+  "shallow",
+  "she",
+  "short",
+  "sick",
+  "slow",
+  "small little",
+  "soft",
+  "strong",
+  "tall",
+  "they",
+  "thick",
+  "thin",
+  "tight",
+  "train ticket",
+  "warm",
+  "we",
+  "weak",
+  "wet",
+  "wide",
+  "you",
+  "you (plural)",
+  "young"
+ ],
+ "results": {
+  "val_top1": 0.8571,
+  "test_top1": 0.8729,
+  "test_top3": 0.9492,
+  "test_half_rate_top1": 0.8341,
+  "test_half_rate_top3": 0.9357
+ },
+ "threshold_table": {
+  "val@0.4": {
+   "shown_%": 85.3,
+   "correct_%": 80.3,
+   "wrong_%": 5.0
+  },
+  "test@0.4": {
+   "shown_%": 89.2,
+   "correct_%": 82.4,
+   "wrong_%": 6.9
+  },
+  "val@0.5": {
+   "shown_%": 80.7,
+   "correct_%": 76.8,
+   "wrong_%": 3.9
+  },
+  "test@0.5": {
+   "shown_%": 82.8,
+   "correct_%": 77.9,
+   "wrong_%": 4.9
+  },
+  "val@0.6": {
+   "shown_%": 74.1,
+   "correct_%": 71.4,
+   "wrong_%": 2.7
+  },
+  "test@0.6": {
+   "shown_%": 75.8,
+   "correct_%": 72.2,
+   "wrong_%": 3.6
+  },
+  "val@0.7": {
+   "shown_%": 64.9,
+   "correct_%": 63.7,
+   "wrong_%": 1.2
+  },
+  "test@0.7": {
+   "shown_%": 67.6,
+   "correct_%": 65.6,
+   "wrong_%": 1.9
+  }
+ },
+ "per_class_test": {
+  "Actor": {
+   "test": 3,
+   "correct": 3
+  },
+  "Adult": {
+   "test": 4,
+   "correct": 2
+  },
+  "Afternoon": {
+   "test": 1,
+   "correct": 1
+  },
+  "Alright": {
+   "test": 4,
+   "correct": 4
+  },
+  "Animal": {
+   "test": 4,
+   "correct": 4
+  },
+  "Artist": {
+   "test": 3,
+   "correct": 3
+  },
+  "Attack": {
+   "test": 3,
+   "correct": 3
+  },
+  "Author": {
+   "test": 3,
+   "correct": 3
+  },
+  "Baby": {
+   "test": 4,
+   "correct": 3
+  },
+  "Bag": {
+   "test": 3,
+   "correct": 2
+  },
+  "Ball": {
+   "test": 3,
+   "correct": 3
+  },
+  "Bank": {
+   "test": 0,
+   "correct": 0
+  },
+  "Bathroom": {
+   "test": 3,
+   "correct": 3
+  },
+  "Beautiful": {
+   "test": 1,
+   "correct": 1
+  },
+  "Bed": {
+   "test": 3,
+   "correct": 2
+  },
+  "Bedroom": {
+   "test": 3,
+   "correct": 3
+  },
+  "Bicycle": {
+   "test": 4,
+   "correct": 4
+  },
+  "Bill": {
+   "test": 3,
+   "correct": 2
+  },
+  "Bird": {
+   "test": 0,
+   "correct": 0
+  },
+  "Black": {
+   "test": 0,
+   "correct": 0
+  },
+  "Blind": {
+   "test": 1,
+   "correct": 1
+  },
+  "Blue": {
+   "test": 4,
+   "correct": 0
+  },
+  "Boat": {
+   "test": 4,
+   "correct": 1
+  },
+  "Book": {
+   "test": 3,
+   "correct": 3
+  },
+  "Box": {
+   "test": 3,
+   "correct": 3
+  },
+  "Boy": {
+   "test": 0,
+   "correct": 0
+  },
+  "Brother": {
+   "test": 1,
+   "correct": 1
+  },
+  "Brown": {
+   "test": 4,
+   "correct": 4
+  },
+  "Bus": {
+   "test": 4,
+   "correct": 4
+  },
+  "Camera": {
+   "test": 3,
+   "correct": 3
+  },
+  "Car": {
+   "test": 1,
+   "correct": 1
+  },
+  "Card": {
+   "test": 3,
+   "correct": 3
+  },
+  "Cat": {
+   "test": 4,
+   "correct": 4
+  },
+  "Cell phone": {
+   "test": 0,
+   "correct": 0
+  },
+  "Chair": {
+   "test": 3,
+   "correct": 1
+  },
+  "Child": {
+   "test": 4,
+   "correct": 2
+  },
+  "City": {
+   "test": 4,
+   "correct": 4
+  },
+  "Clock": {
+   "test": 3,
+   "correct": 3
+  },
+  "Clothing": {
+   "test": 4,
+   "correct": 2
+  },
+  "Colour": {
+   "test": 4,
+   "correct": 4
+  },
+  "Computer": {
+   "test": 3,
+   "correct": 3
+  },
+  "Court": {
+   "test": 1,
+   "correct": 0
+  },
+  "Cow": {
+   "test": 1,
+   "correct": 1
+  },
+  "Crowd": {
+   "test": 4,
+   "correct": 3
+  },
+  "Daughter": {
+   "test": 4,
+   "correct": 4
+  },
+  "Deaf": {
+   "test": 1,
+   "correct": 1
+  },
+  "Death": {
+   "test": 1,
+   "correct": 1
+  },
+  "Doctor": {
+   "test": 3,
+   "correct": 3
+  },
+  "Dog": {
+   "test": 2,
+   "correct": 2
+  },
+  "Door": {
+   "test": 3,
+   "correct": 3
+  },
+  "Dream": {
+   "test": 3,
+   "correct": 3
+  },
+  "Dress": {
+   "test": 4,
+   "correct": 3
+  },
+  "Election": {
+   "test": 1,
+   "correct": 1
+  },
+  "Energy": {
+   "test": 3,
+   "correct": 3
+  },
+  "Evening": {
+   "test": 1,
+   "correct": 0
+  },
+  "Ex. Monsoon": {
+   "test": 3,
+   "correct": 3
+  },
+  "Exercise": {
+   "test": 3,
+   "correct": 3
+  },
+  "Fall": {
+   "test": 1,
+   "correct": 0
+  },
+  "Family": {
+   "test": 3,
+   "correct": 3
+  },
+  "Fan": {
+   "test": 0,
+   "correct": 0
+  },
+  "Father": {
+   "test": 0,
+   "correct": 0
+  },
+  "Fish": {
+   "test": 4,
+   "correct": 2
+  },
+  "Friday": {
+   "test": 1,
+   "correct": 1
+  },
+  "Friend": {
+   "test": 4,
+   "correct": 1
+  },
+  "Gift": {
+   "test": 3,
+   "correct": 3
+  },
+  "Girl": {
+   "test": 0,
+   "correct": 0
+  },
+  "God": {
+   "test": 3,
+   "correct": 3
+  },
+  "Good Morning": {
+   "test": 1,
+   "correct": 1
+  },
+  "Good afternoon": {
+   "test": 6,
+   "correct": 6
+  },
+  "Good evening": {
+   "test": 7,
+   "correct": 6
+  },
+  "Good night": {
+   "test": 4,
+   "correct": 3
+  },
+  "Grandfather": {
+   "test": 3,
+   "correct": 3
+  },
+  "Grandmother": {
+   "test": 3,
+   "correct": 3
+  },
+  "Green": {
+   "test": 4,
+   "correct": 3
+  },
+  "Grey": {
+   "test": 4,
+   "correct": 4
+  },
+  "Ground": {
+   "test": 4,
+   "correct": 4
+  },
+  "Gun": {
+   "test": 3,
+   "correct": 1
+  },
+  "Hat": {
+   "test": 1,
+   "correct": 1
+  },
+  "Hello": {
+   "test": 1,
+   "correct": 1
+  },
+  "Horse": {
+   "test": 4,
+   "correct": 1
+  },
+  "Hospital": {
+   "test": 4,
+   "correct": 4
+  },
+  "Hour": {
+   "test": 1,
+   "correct": 1
+  },
+  "House": {
+   "test": 0,
+   "correct": 0
+  },
+  "How are you": {
+   "test": 4,
+   "correct": 4
+  },
+  "Husband": {
+   "test": 4,
+   "correct": 3
+  },
+  "I": {
+   "test": 0,
+   "correct": 0
+  },
+  "India": {
+   "test": 4,
+   "correct": 4
+  },
+  "Job": {
+   "test": 3,
+   "correct": 3
+  },
+  "Key": {
+   "test": 3,
+   "correct": 2
+  },
+  "King": {
+   "test": 4,
+   "correct": 4
+  },
+  "Kitchen": {
+   "test": 3,
+   "correct": 3
+  },
+  "Lamp": {
+   "test": 3,
+   "correct": 3
+  },
+  "Laptop": {
+   "test": 3,
+   "correct": 3
+  },
+  "Lawyer": {
+   "test": 3,
+   "correct": 3
+  },
+  "Letter": {
+   "test": 3,
+   "correct": 2
+  },
+  "Library": {
+   "test": 4,
+   "correct": 4
+  },
+  "Location": {
+   "test": 4,
+   "correct": 4
+  },
+  "Lock": {
+   "test": 3,
+   "correct": 2
+  },
+  "Man": {
+   "test": 4,
+   "correct": 3
+  },
+  "Manager": {
+   "test": 3,
+   "correct": 3
+  },
+  "Market": {
+   "test": 3,
+   "correct": 3
+  },
+  "Marriage": {
+   "test": 3,
+   "correct": 3
+  },
+  "Mean": {
+   "test": 2,
+   "correct": 2
+  },
+  "Medicine": {
+   "test": 3,
+   "correct": 3
+  },
+  "Minute": {
+   "test": 1,
+   "correct": 1
+  },
+  "Monday": {
+   "test": 0,
+   "correct": 0
+  },
+  "Money": {
+   "test": 3,
+   "correct": 2
+  },
+  "Month": {
+   "test": 1,
+   "correct": 1
+  },
+  "Morning": {
+   "test": 1,
+   "correct": 1
+  },
+  "Mother": {
+   "test": 4,
+   "correct": 3
+  },
+  "Mouse": {
+   "test": 4,
+   "correct": 3
+  },
+  "Neighbour": {
+   "test": 4,
+   "correct": 3
+  },
+  "Newspaper": {
+   "test": 3,
+   "correct": 3
+  },
+  "Nice": {
+   "test": 1,
+   "correct": 1
+  },
+  "Night": {
+   "test": 1,
+   "correct": 1
+  },
+  "Office": {
+   "test": 4,
+   "correct": 4
+  },
+  "Orange": {
+   "test": 4,
+   "correct": 2
+  },
+  "Page": {
+   "test": 3,
+   "correct": 2
+  },
+  "Paint": {
+   "test": 0,
+   "correct": 0
+  },
+  "Pant": {
+   "test": 4,
+   "correct": 4
+  },
+  "Paper": {
+   "test": 3,
+   "correct": 2
+  },
+  "Parent": {
+   "test": 4,
+   "correct": 4
+  },
+  "Park": {
+   "test": 4,
+   "correct": 4
+  },
+  "Patient": {
+   "test": 3,
+   "correct": 3
+  },
+  "Peace": {
+   "test": 3,
+   "correct": 3
+  },
+  "Pen": {
+   "test": 1,
+   "correct": 1
+  },
+  "Pencil": {
+   "test": 3,
+   "correct": 3
+  },
+  "Photograph": {
+   "test": 3,
+   "correct": 3
+  },
+  "Pink": {
+   "test": 4,
+   "correct": 3
+  },
+  "Plane": {
+   "test": 4,
+   "correct": 4
+  },
+  "Player": {
+   "test": 4,
+   "correct": 4
+  },
+  "Pleased": {
+   "test": 4,
+   "correct": 3
+  },
+  "Pocket": {
+   "test": 4,
+   "correct": 3
+  },
+  "Police": {
+   "test": 3,
+   "correct": 3
+  },
+  "President": {
+   "test": 4,
+   "correct": 4
+  },
+  "Price": {
+   "test": 3,
+   "correct": 3
+  },
+  "Priest": {
+   "test": 0,
+   "correct": 0
+  },
+  "Queen": {
+   "test": 4,
+   "correct": 4
+  },
+  "Race (ethnicity)": {
+   "test": 3,
+   "correct": 3
+  },
+  "Radio": {
+   "test": 3,
+   "correct": 3
+  },
+  "Red": {
+   "test": 1,
+   "correct": 1
+  },
+  "Religion": {
+   "test": 3,
+   "correct": 3
+  },
+  "Reporter": {
+   "test": 3,
+   "correct": 2
+  },
+  "Restaurant": {
+   "test": 4,
+   "correct": 3
+  },
+  "Ring": {
+   "test": 3,
+   "correct": 3
+  },
+  "Saturday": {
+   "test": 1,
+   "correct": 1
+  },
+  "School": {
+   "test": 4,
+   "correct": 4
+  },
+  "Science": {
+   "test": 3,
+   "correct": 3
+  },
+  "Screen": {
+   "test": 3,
+   "correct": 3
+  },
+  "Season": {
+   "test": 3,
+   "correct": 3
+  },
+  "Second": {
+   "test": 2,
+   "correct": 1
+  },
+  "Secretary": {
+   "test": 3,
+   "correct": 3
+  },
+  "Shirt": {
+   "test": 4,
+   "correct": 4
+  },
+  "Shoes": {
+   "test": 0,
+   "correct": 0
+  },
+  "Sign": {
+   "test": 3,
+   "correct": 2
+  },
+  "Sister": {
+   "test": 4,
+   "correct": 3
+  },
+  "Skirt": {
+   "test": 4,
+   "correct": 3
+  },
+  "Soap": {
+   "test": 3,
+   "correct": 2
+  },
+  "Soldier": {
+   "test": 3,
+   "correct": 2
+  },
+  "Son": {
+   "test": 4,
+   "correct": 2
+  },
+  "Sport": {
+   "test": 3,
+   "correct": 2
+  },
+  "Spring": {
+   "test": 3,
+   "correct": 3
+  },
+  "Store or Shop": {
+   "test": 1,
+   "correct": 1
+  },
+  "Street or Road": {
+   "test": 4,
+   "correct": 3
+  },
+  "Student": {
+   "test": 3,
+   "correct": 3
+  },
+  "Suit": {
+   "test": 4,
+   "correct": 4
+  },
+  "Summer": {
+   "test": 1,
+   "correct": 1
+  },
+  "Sunday": {
+   "test": 1,
+   "correct": 1
+  },
+  "T-Shirt": {
+   "test": 0,
+   "correct": 0
+  },
+  "Table": {
+   "test": 3,
+   "correct": 3
+  },
+  "Teacher": {
+   "test": 1,
+   "correct": 1
+  },
+  "Team": {
+   "test": 3,
+   "correct": 3
+  },
+  "Technology": {
+   "test": 3,
+   "correct": 3
+  },
+  "Telephone": {
+   "test": 3,
+   "correct": 3
+  },
+  "Television": {
+   "test": 3,
+   "correct": 1
+  },
+  "Temple": {
+   "test": 4,
+   "correct": 4
+  },
+  "Thank you": {
+   "test": 1,
+   "correct": 1
+  },
+  "Thursday": {
+   "test": 1,
+   "correct": 0
+  },
+  "Time": {
+   "test": 0,
+   "correct": 0
+  },
+  "Today": {
+   "test": 1,
+   "correct": 1
+  },
+  "Tomorrow": {
+   "test": 1,
+   "correct": 1
+  },
+  "Tool": {
+   "test": 3,
+   "correct": 3
+  },
+  "Train": {
+   "test": 4,
+   "correct": 2
+  },
+  "Train Station": {
+   "test": 4,
+   "correct": 4
+  },
+  "Transportation": {
+   "test": 4,
+   "correct": 4
+  },
+  "Truck": {
+   "test": 4,
+   "correct": 4
+  },
+  "Tuesday": {
+   "test": 1,
+   "correct": 1
+  },
+  "Ugly": {
+   "test": 2,
+   "correct": 2
+  },
+  "University": {
+   "test": 4,
+   "correct": 4
+  },
+  "Waiter": {
+   "test": 3,
+   "correct": 3
+  },
+  "War": {
+   "test": 3,
+   "correct": 3
+  },
+  "Wednesday": {
+   "test": 1,
+   "correct": 1
+  },
+  "Week": {
+   "test": 1,
+   "correct": 1
+  },
+  "White": {
+   "test": 1,
+   "correct": 1
+  },
+  "Wife": {
+   "test": 4,
+   "correct": 4
+  },
+  "Window": {
+   "test": 0,
+   "correct": 0
+  },
+  "Winter": {
+   "test": 3,
+   "correct": 2
+  },
+  "Woman": {
+   "test": 4,
+   "correct": 4
+  },
+  "Year": {
+   "test": 1,
+   "correct": 1
+  },
+  "Yellow": {
+   "test": 4,
+   "correct": 3
+  },
+  "Yesterday": {
+   "test": 1,
+   "correct": 1
+  },
+  "alive": {
+   "test": 1,
+   "correct": 1
+  },
+  "bad": {
+   "test": 4,
+   "correct": 3
+  },
+  "big large": {
+   "test": 0,
+   "correct": 0
+  },
+  "cheap": {
+   "test": 2,
+   "correct": 2
+  },
+  "clean": {
+   "test": 1,
+   "correct": 1
+  },
+  "cold": {
+   "test": 4,
+   "correct": 3
+  },
+  "cool": {
+   "test": 4,
+   "correct": 4
+  },
+  "curved": {
+   "test": 1,
+   "correct": 1
+  },
+  "dead": {
+   "test": 1,
+   "correct": 1
+  },
+  "deep": {
+   "test": 2,
+   "correct": 2
+  },
+  "dirty": {
+   "test": 1,
+   "correct": 1
+  },
+  "dry": {
+   "test": 0,
+   "correct": 0
+  },
+  "expensive": {
+   "test": 2,
+   "correct": 2
+  },
+  "famous": {
+   "test": 1,
+   "correct": 1
+  },
+  "fast": {
+   "test": 4,
+   "correct": 4
+  },
+  "female": {
+   "test": 2,
+   "correct": 2
+  },
+  "flat": {
+   "test": 1,
+   "correct": 1
+  },
+  "good": {
+   "test": 1,
+   "correct": 1
+  },
+  "happy": {
+   "test": 0,
+   "correct": 0
+  },
+  "hard": {
+   "test": 2,
+   "correct": 2
+  },
+  "he": {
+   "test": 4,
+   "correct": 4
+  },
+  "healthy": {
+   "test": 4,
+   "correct": 4
+  },
+  "heavy": {
+   "test": 1,
+   "correct": 1
+  },
+  "high": {
+   "test": 2,
+   "correct": 2
+  },
+  "hot": {
+   "test": 2,
+   "correct": 2
+  },
+  "it": {
+   "test": 2,
+   "correct": 1
+  },
+  "light": {
+   "test": 2,
+   "correct": 2
+  },
+  "long": {
+   "test": 0,
+   "correct": 0
+  },
+  "loose": {
+   "test": 1,
+   "correct": 0
+  },
+  "loud": {
+   "test": 2,
+   "correct": 2
+  },
+  "low": {
+   "test": 1,
+   "correct": 1
+  },
+  "male": {
+   "test": 2,
+   "correct": 2
+  },
+  "narrow": {
+   "test": 4,
+   "correct": 4
+  },
+  "new": {
+   "test": 0,
+   "correct": 0
+  },
+  "old": {
+   "test": 4,
+   "correct": 4
+  },
+  "poor": {
+   "test": 1,
+   "correct": 1
+  },
+  "quiet": {
+   "test": 1,
+   "correct": 1
+  },
+  "rich": {
+   "test": 2,
+   "correct": 2
+  },
+  "sad": {
+   "test": 1,
+   "correct": 1
+  },
+  "shallow": {
+   "test": 1,
+   "correct": 1
+  },
+  "she": {
+   "test": 4,
+   "correct": 4
+  },
+  "short": {
+   "test": 1,
+   "correct": 1
+  },
+  "sick": {
+   "test": 4,
+   "correct": 4
+  },
+  "slow": {
+   "test": 4,
+   "correct": 1
+  },
+  "small little": {
+   "test": 0,
+   "correct": 0
+  },
+  "soft": {
+   "test": 1,
+   "correct": 1
+  },
+  "strong": {
+   "test": 2,
+   "correct": 2
+  },
+  "tall": {
+   "test": 4,
+   "correct": 4
+  },
+  "they": {
+   "test": 4,
+   "correct": 3
+  },
+  "thick": {
+   "test": 2,
+   "correct": 2
+  },
+  "thin": {
+   "test": 1,
+   "correct": 0
+  },
+  "tight": {
+   "test": 1,
+   "correct": 0
+  },
+  "train ticket": {
+   "test": 2,
+   "correct": 2
+  },
+  "warm": {
+   "test": 4,
+   "correct": 4
+  },
+  "we": {
+   "test": 4,
+   "correct": 4
+  },
+  "weak": {
+   "test": 2,
+   "correct": 2
+  },
+  "wet": {
+   "test": 4,
+   "correct": 4
+  },
+  "wide": {
+   "test": 4,
+   "correct": 2
+  },
+  "you": {
+   "test": 4,
+   "correct": 4
+  },
+  "you (plural)": {
+   "test": 1,
+   "correct": 1
+  },
+  "young": {
+   "test": 4,
+   "correct": 3
+  }
+ },
+ "history": [
+  [
+   1,
+   5.462,
+   0.0193
+  ],
+  [
+   2,
+   4.9337,
+   0.0579
+  ],
+  [
+   3,
+   4.5317,
+   0.0927
+  ],
+  [
+   4,
+   4.246,
+   0.1622
+  ],
+  [
+   5,
+   3.9645,
+   0.2124
+  ],
+  [
+   6,
+   3.704,
+   0.2471
+  ],
+  [
+   7,
+   3.4503,
+   0.2857
+  ],
+  [
+   8,
+   3.2387,
+   0.4054
+  ],
+  [
+   9,
+   3.01,
+   0.3977
+  ],
+  [
+   10,
+   2.8617,
+   0.4672
+  ],
+  [
+   11,
+   2.7044,
+   0.5097
+  ],
+  [
+   12,
+   2.5612,
+   0.529
+  ],
+  [
+   13,
+   2.4629,
+   0.5328
+  ],
+  [
+   14,
+   2.3685,
+   0.5676
+  ],
+  [
+   15,
+   2.2874,
+   0.5714
+  ],
+  [
+   16,
+   2.2156,
+   0.6139
+  ],
+  [
+   17,
+   2.1463,
+   0.6293
+  ],
+  [
+   18,
+   2.0927,
+   0.6564
+  ],
+  [
+   19,
+   2.0658,
+   0.6718
+  ],
+  [
+   20,
+   1.9943,
+   0.695
+  ],
+  [
+   21,
+   1.9438,
+   0.6834
+  ],
+  [
+   22,
+   1.8815,
+   0.695
+  ],
+  [
+   23,
+   1.8533,
+   0.695
+  ],
+  [
+   24,
+   1.8642,
+   0.7413
+  ],
+  [
+   25,
+   1.7953,
+   0.7297
+  ],
+  [
+   26,
+   1.7459,
+   0.7181
+  ],
+  [
+   27,
+   1.7123,
+   0.7375
+  ],
+  [
+   28,
+   1.7017,
+   0.7413
+  ],
+  [
+   29,
+   1.6739,
+   0.7606
+  ],
+  [
+   30,
+   1.6361,
+   0.7336
+  ],
+  [
+   31,
+   1.6598,
+   0.7375
+  ],
+  [
+   32,
+   1.6056,
+   0.7259
+  ],
+  [
+   33,
+   1.5983,
+   0.7568
+  ],
+  [
+   34,
+   1.5734,
+   0.7606
+  ],
+  [
+   35,
+   1.5358,
+   0.7722
+  ],
+  [
+   36,
+   1.5054,
+   0.7606
+  ],
+  [
+   37,
+   1.5148,
+   0.7838
+  ],
+  [
+   38,
+   1.5028,
+   0.8031
+  ],
+  [
+   39,
+   1.4869,
+   0.7645
+  ],
+  [
+   40,
+   1.4508,
+   0.7683
+  ],
+  [
+   41,
+   1.4473,
+   0.7722
+  ],
+  [
+   42,
+   1.4263,
+   0.7954
+  ],
+  [
+   43,
+   1.426,
+   0.7954
+  ],
+  [
+   44,
+   1.4014,
+   0.8108
+  ],
+  [
+   45,
+   1.3835,
+   0.8108
+  ],
+  [
+   46,
+   1.3913,
+   0.7954
+  ],
+  [
+   47,
+   1.382,
+   0.7838
+  ],
+  [
+   48,
+   1.3637,
+   0.7954
+  ],
+  [
+   49,
+   1.3611,
+   0.8108
+  ],
+  [
+   50,
+   1.352,
+   0.8108
+  ],
+  [
+   51,
+   1.3449,
+   0.8185
+  ],
+  [
+   52,
+   1.3439,
+   0.7992
+  ],
+  [
+   53,
+   1.325,
+   0.8378
+  ],
+  [
+   54,
+   1.3069,
+   0.8263
+  ],
+  [
+   55,
+   1.3056,
+   0.834
+  ],
+  [
+   56,
+   1.3009,
+   0.8263
+  ],
+  [
+   57,
+   1.3043,
+   0.8378
+  ],
+  [
+   58,
+   1.2953,
+   0.8456
+  ],
+  [
+   59,
+   1.2771,
+   0.8417
+  ],
+  [
+   60,
+   1.2759,
+   0.834
+  ],
+  [
+   61,
+   1.2884,
+   0.8263
+  ],
+  [
+   62,
+   1.2596,
+   0.8301
+  ],
+  [
+   63,
+   1.2583,
+   0.8417
+  ],
+  [
+   64,
+   1.2445,
+   0.8571
+  ],
+  [
+   65,
+   1.2525,
+   0.8494
+  ],
+  [
+   66,
+   1.2607,
+   0.8417
+  ],
+  [
+   67,
+   1.2392,
+   0.8571
+  ],
+  [
+   68,
+   1.2423,
+   0.8571
+  ],
+  [
+   69,
+   1.2311,
+   0.8533
+  ],
+  [
+   70,
+   1.237,
+   0.8533
+  ],
+  [
+   71,
+   1.2332,
+   0.8494
+  ],
+  [
+   72,
+   1.2252,
+   0.8378
+  ],
+  [
+   73,
+   1.2296,
+   0.8378
+  ],
+  [
+   74,
+   1.2202,
+   0.8494
+  ],
+  [
+   75,
+   1.2259,
+   0.8571
+  ],
+  [
+   76,
+   1.2227,
+   0.8571
+  ],
+  [
+   77,
+   1.2192,
+   0.8417
+  ],
+  [
+   78,
+   1.2243,
+   0.8378
+  ],
+  [
+   79,
+   1.214,
+   0.8456
+  ],
+  [
+   80,
+   1.2134,
+   0.8417
+  ],
+  [
+   81,
+   1.2077,
+   0.8417
+  ],
+  [
+   82,
+   1.2162,
+   0.8378
+  ],
+  [
+   83,
+   1.2204,
+   0.8417
+  ],
+  [
+   84,
+   1.2146,
+   0.8456
+  ],
+  [
+   85,
+   1.2142,
+   0.8533
+  ],
+  [
+   86,
+   1.2093,
+   0.8417
+  ],
+  [
+   87,
+   1.2118,
+   0.8417
+  ],
+  [
+   88,
+   1.2157,
+   0.8417
+  ],
+  [
+   89,
+   1.2034,
+   0.8417
+  ],
+  [
+   90,
+   1.2083,
+   0.8417
+  ]
+ ],
+ "elapsed_s": 952,
+ "training": "whole-sign (segment) training with webcam-like augmentation: half frame rate, boundary cuts <=15%, one-hand dropouts, rotation +-8deg, scale/aspect +-8%, noise",
+ "disclosure": "INCLUDE has no signer IDs; split is NOT signer-independent. Hands only (no face/body)."
+}

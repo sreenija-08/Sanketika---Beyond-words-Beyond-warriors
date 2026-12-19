@@ -1,0 +1,229 @@
+{
+ "steps": {
+  "2": {
+   "val": {
+    "0.0": {
+     "n": 259,
+     "correct_%": 79.5,
+     "wrong_%": 12.4,
+     "no_word_%": 8.1,
+     "precision_%": 86.6
+    },
+    "0.3": {
+     "n": 259,
+     "correct_%": 76.8,
+     "wrong_%": 8.9,
+     "no_word_%": 14.3,
+     "precision_%": 89.6
+    },
+    "0.4": {
+     "n": 259,
+     "correct_%": 74.5,
+     "wrong_%": 6.2,
+     "no_word_%": 19.3,
+     "precision_%": 92.3
+    },
+    "0.5": {
+     "n": 259,
+     "correct_%": 71.0,
+     "wrong_%": 4.6,
+     "no_word_%": 24.3,
+     "precision_%": 93.9
+    },
+    "0.6": {
+     "n": 259,
+     "correct_%": 68.3,
+     "wrong_%": 2.7,
+     "no_word_%": 29.0,
+     "precision_%": 96.2
+    },
+    "0.7": {
+     "n": 259,
+     "correct_%": 64.1,
+     "wrong_%": 1.9,
+     "no_word_%": 34.0,
+     "precision_%": 97.1
+    },
+    "0.8": {
+     "n": 259,
+     "correct_%": 56.8,
+     "wrong_%": 1.2,
+     "no_word_%": 42.1,
+     "precision_%": 98.0
+    }
+   },
+   "test": {
+    "0.0": {
+     "n": 669,
+     "correct_%": 80.9,
+     "wrong_%": 13.2,
+     "no_word_%": 6.0,
+     "precision_%": 86.0
+    },
+    "0.3": {
+     "n": 669,
+     "correct_%": 79.4,
+     "wrong_%": 7.8,
+     "no_word_%": 12.9,
+     "precision_%": 91.1
+    },
+    "0.4": {
+     "n": 669,
+     "correct_%": 77.1,
+     "wrong_%": 5.5,
+     "no_word_%": 17.3,
+     "precision_%": 93.3
+    },
+    "0.5": {
+     "n": 669,
+     "correct_%": 75.6,
+     "wrong_%": 3.3,
+     "no_word_%": 21.1,
+     "precision_%": 95.8
+    },
+    "0.6": {
+     "n": 669,
+     "correct_%": 70.6,
+     "wrong_%": 2.2,
+     "no_word_%": 27.2,
+     "precision_%": 96.9
+    },
+    "0.7": {
+     "n": 669,
+     "correct_%": 65.9,
+     "wrong_%": 1.0,
+     "no_word_%": 33.0,
+     "precision_%": 98.4
+    },
+    "0.8": {
+     "n": 669,
+     "correct_%": 58.4,
+     "wrong_%": 0.4,
+     "no_word_%": 41.1,
+     "precision_%": 99.2
+    }
+   },
+   "val_extra": {
+    "0.0": {
+     "n": 182,
+     "correct_%": 98.4,
+     "wrong_%": 0.5,
+     "no_word_%": 1.1,
+     "precision_%": 99.4
+    },
+    "0.3": {
+     "n": 182,
+     "correct_%": 97.8,
+     "wrong_%": 0.5,
+     "no_word_%": 1.6,
+     "precision_%": 99.4
+    },
+    "0.4": {
+     "n": 182,
+     "correct_%": 97.8,
+     "wrong_%": 0.5,
+     "no_word_%": 1.6,
+     "precision_%": 99.4
+    },
+    "0.5": {
+     "n": 182,
+     "correct_%": 97.3,
+     "wrong_%": 0.5,
+     "no_word_%": 2.2,
+     "precision_%": 99.4
+    },
+    "0.6": {
+     "n": 182,
+     "correct_%": 96.7,
+     "wrong_%": 0.5,
+     "no_word_%": 2.7,
+     "precision_%": 99.4
+    },
+    "0.7": {
+     "n": 182,
+     "correct_%": 96.2,
+     "wrong_%": 0.5,
+     "no_word_%": 3.3,
+     "precision_%": 99.4
+    },
+    "0.8": {
+     "n": 182,
+     "correct_%": 95.1,
+     "wrong_%": 0.5,
+     "no_word_%": 4.4,
+     "precision_%": 99.4
+    }
+   },
+   "test_extra": {
+    "0.0": {
+     "n": 182,
+     "correct_%": 98.4,
+     "wrong_%": 0.5,
+     "no_word_%": 1.1,
+     "precision_%": 99.4
+    },
+    "0.3": {
+     "n": 182,
+     "correct_%": 98.4,
+     "wrong_%": 0.5,
+     "no_word_%": 1.1,
+     "precision_%": 99.4
+    },
+    "0.4": {
+     "n": 182,
+     "correct_%": 98.4,
+     "wrong_%": 0.5,
+     "no_word_%": 1.1,
+     "precision_%": 99.4
+    },
+    "0.5": {
+     "n": 182,
+     "correct_%": 97.8,
+     "wrong_%": 0.5,
+     "no_word_%": 1.6,
+     "precision_%": 99.4
+    },
+    "0.6": {
+     "n": 182,
+     "correct_%": 97.8,
+     "wrong_%": 0.0,
+     "no_word_%": 2.2,
+     "precision_%": 100.0
+    },
+    "0.7": {
+     "n": 182,
+     "correct_%": 97.8,
+     "wrong_%": 0.0,
+     "no_word_%": 2.2,
+     "precision_%": 100.0
+    },
+    "0.8": {
+     "n": 182,
+     "correct_%": 97.3,
+     "wrong_%": 0.0,
+     "no_word_%": 2.7,
+     "precision_%": 100.0
+    }
+   },
+   "test_mean_decisions_per_clip": 0.94
+  }
+ },
+ "still_hand_false_word_%": {
+  "0.0": 4.6,
+  "0.3": 2.3,
+  "0.4": 2.0,
+  "0.5": 1.2,
+  "0.6": 1.2,
+  "0.7": 0.9,
+  "0.8": 0.6
+ },
+ "still_hand_samples": 346,
+ "settings": {
+  "end_no_hand_frames": 4,
+  "min_frames": 5,
+  "max_frames": 45,
+  "min_motion": 0.012
+ },
+ "elapsed_s": 36,
+ "note": "step 1 ~13 frames/s, 2 ~6.5/s (browser), 3 ~4.3/s. Threshold chosen on val. INCLUDE split not signer-independent."
+}

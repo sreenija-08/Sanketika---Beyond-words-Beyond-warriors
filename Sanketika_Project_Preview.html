@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanketika — Complete Project Preview & Engineering Report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0b0f19;
+      --bg-card: #131b2e;
+      --border-color: #233152;
+      --teal: #06b6d4;
+      --blue: #3b82f6;
+      --emerald: #10b981;
+      --rose: #f43f5e;
+      --amber: #f59e0b;
+      --purple: #8b5cf6;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #060911;
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .report-container {
+      max-width: 960px;
+      width: 100%;
+      background: var(--bg-dark);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 48px;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+    }
+    .header-banner {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--teal);
+      background: rgba(6, 182, 212, 0.1);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      padding: 4px 12px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .tagline {
+      font-size: 18px;
+      color: var(--teal);
+      font-weight: 600;
+      margin-top: 6px;
+    }
+    .action-btn {
+      background: var(--teal);
+      color: #060911;
+      border: none;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+    .action-btn:hover { background: #38bdf8; }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+    }
+    .metric-val {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--teal);
+    }
+    .metric-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin-top: 4px;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin: 32px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-left: 3px solid var(--teal);
+      padding-left: 12px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 20px;
+      position: relative;
+    }
+    .card.teal-top { border-top: 3px solid var(--teal); }
+    .card.blue-top { border-top: 3px solid var(--blue); }
+    .card.emerald-top { border-top: 3px solid var(--emerald); }
+    .card.rose-top { border-top: 3px solid var(--rose); }
+    .card.amber-top { border-top: 3px solid var(--amber); }
+    .card.purple-top { border-top: 3px solid var(--purple); }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    ul.bullets {
+      list-style: none;
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    ul.bullets li {
+      position: relative;
+      padding-left: 18px;
+    }
+    ul.bullets li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--teal);
+    }
+    .test-box {
+      background: #091322;
+      border: 1px solid #10b981;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .test-line {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      margin-bottom: 8px;
+      display: flex;
+      gap: 12px;
+    }
+    .test-pass {
+      color: #10b981;
+      font-weight: 700;
+    }
+    .test-text {
+      color: #cbd5e1;
+    }
+    .manifest-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      margin-top: 12px;
+    }
+    .manifest-table th, .manifest-table td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .manifest-table th {
+      background: #18233c;
+      color: #fff;
+      font-weight: 700;
+    }
+    .manifest-table td:first-child {
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--teal);
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; padding: 0 !important; }
+      .report-container { border: none !important; box-shadow: none !important; max-width: 100% !important; padding: 20px !important; }
+      .action-btn { display: none !important; }
+      .card, .metric-card { border-color: #cbd5e1 !important; background: #f8fafc !important; color: #0f172a !important; }
+      .card-title, h1, .section-title { color: #0f172a !important; }
+      ul.bullets { color: #334155 !important; }
+      .test-box { background: #f0fdf4 !important; border-color: #10b981 !important; }
+      .test-text { color: #1e293b !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="report-container">
+    <!-- Header Banner -->
+    <header class="header-banner">
+      <div>
+        <div class="badge">Official Engineering Milestone Preview</div>
+        <h1>SANKETIKA  |  संकेतिका</h1>
+        <p class="tagline">"One Shared Device. Two-Way Communication."</p>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 6px;">
+          AI-Powered Assistive Accessibility Platform for Deaf, Hard-of-Hearing, and Speech-Impaired Users.
+        </p>
+      </div>
+      <div>
+        <button class="action-btn" onclick="window.print()">
+          <span>🖨️ Print / Save as PDF</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Key Metrics -->
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-val">70M+</div>
+        <div class="metric-label">Deaf Population Globally (18M+ in India)</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-val" style="color: var(--rose);">1 : 10,000</div>
+        <div class="metric-label">Interpreter to Deaf Ratio</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-val" style="color: var(--emerald);">&lt; 150ms</div>
+        <div class="metric-label">Target Roundtrip Latency</div>
+      </div>
+    </div>
+
+    <!-- Section 1: Product Preview & UI/UX Screens -->
+    <div class="section-title">1. Complete Product UI/UX Architecture (6 Screens)</div>
+    <div class="grid-3">
+      <div class="card teal-top">
+        <div class="card-title">1. Landing Page</div>
+        <ul class="bullets">
+          <li>Hero section with dual-user vision.</li>
+          <li>Mission statement & public impact.</li>
+          <li>How Sanketika works in 3 steps.</li>
+          <li>Accessible CTA & Get Started.</li>
+        </ul>
+      </div>
+      <div class="card blue-top">
+        <div class="card-title">2. Live Conversation</div>
+        <ul class="bullets">
+          <li>MediaPipe 30 FPS landmark HUD.</li>
+          <li>0.70 confidence threshold meter.</li>
+          <li>Whisper STT speech bubble feed.</li>
+          <li>Edge TTS audio playback controls.</li>
+        </ul>
+      </div>
+      <div class="card rose-top">
+        <div class="card-title">3. Context-Aware Decks</div>
+        <ul class="bullets">
+          <li>Hospital ER triage & 1-10 pain scale.</li>
+          <li>Retail checkout: UPI / printed bill.</li>
+          <li>Transit: Train platform & delay info.</li>
+          <li>Emergency SOS with GPS broadcast.</li>
+        </ul>
+      </div>
+      <div class="card emerald-top">
+        <div class="card-title">4. Learning Dashboard</div>
+        <ul class="bullets">
+          <li>Structured ISL curriculum.</li>
+          <li>Camera posture validation.</li>
+          <li>Daily streaks & completion %.</li>
+          <li>ISL practice modules & quizzes.</li>
+        </ul>
+      </div>
+      <div class="card amber-top">
+        <div class="card-title">5. Gemini RAG Tutor</div>
+        <ul class="bullets">
+          <li>Retrieval-first architecture.</li>
+          <li>Zero hallucination guarantee.</li>
+          <li>Explains facial expressions (NMMs).</li>
+          <li>Dynamic scenario quiz generator.</li>
+        </ul>
+      </div>
+      <div class="card purple-top">
+        <div class="card-title">6. Accessibility Settings</div>
+        <ul class="bullets">
+          <li>WCAG 2.1 AAA high-contrast modes.</li>
+          <li>Typography scaling up to 36px.</li>
+          <li>Natural voice profile selectors.</li>
+          <li>Full keyboard navigation.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Section 2: Backend Architecture & Database -->
+    <div class="section-title">2. Production Backend Architecture & Relational Database</div>
+    <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 16px;">
+      Implemented in Python 3.11 with FastAPI async endpoints, SQLAlchemy 2.0 ORM, and MySQL 8.0 relational tables.
+    </p>
+    <div class="grid-3">
+      <div class="card teal-top">
+        <div class="card-title">users</div>
+        <ul class="bullets">
+          <li><code>id</code>: INT (Primary Key)</li>
+          <li><code>name</code>: VARCHAR(150)</li>
+          <li><code>email</code>: VARCHAR(255, Unique)</li>
+          <li><code>password_hash</code>: VARCHAR(255)</li>
+          <li><code>created_at</code>: DATETIME</li>
+        </ul>
+      </div>
+      <div class="card blue-top">
+        <div class="card-title">lessons</div>
+        <ul class="bullets">
+          <li><code>id</code>: INT (Primary Key)</li>
+          <li><code>title</code>: VARCHAR(200)</li>
+          <li><code>description</code>: TEXT</li>
+          <li><code>category</code>: VARCHAR(100)</li>
+          <li><code>video_url</code>: VARCHAR(500)</li>
+        </ul>
+      </div>
+      <div class="card emerald-top">
+        <div class="card-title">learning_progress</div>
+        <ul class="bullets">
+          <li><code>id</code>: INT (Primary Key)</li>
+          <li><code>user_id</code>: INT (FK -> users)</li>
+          <li><code>lesson_id</code>: INT (FK -> lessons)</li>
+          <li><code>completion_percentage</code>: INT</li>
+          <li><code>completed</code>: BOOLEAN</li>
+        </ul>
+      </div>
+      <div class="card amber-top">
+        <div class="card-title">quiz_results</div>
+        <ul class="bullets">
+          <li><code>id</code>: INT (Primary Key)</li>
+          <li><code>user_id</code>: INT (FK -> users)</li>
+          <li><code>quiz_score</code>: INT</li>
+          <li><code>total_questions</code>: INT</li>
+          <li><code>submitted_at</code>: DATETIME</li>
+        </ul>
+      </div>
+      <div class="card purple-top">
+        <div class="card-title">conversation_history</div>
+        <ul class="bullets">
+          <li><code>id</code>: INT (Primary Key)</li>
+          <li><code>user_id</code>: INT (FK -> users)</li>
+          <li><code>sender_type</code>: deaf / hearing</li>
+          <li><code>message</code>: TEXT</li>
+          <li><code>source_type</code>: sign / voice / text</li>
+        </ul>
+      </div>
+      <div class="card rose-top">
+        <div class="card-title">practice_attempts</div>
+        <ul class="bullets">
+          <li><code>id</code>: INT (Primary Key)</li>
+          <li><code>user_id</code>: INT (FK -> users)</li>
+          <li><code>sign_name</code>: VARCHAR(100)</li>
+          <li><code>confidence_score</code>: FLOAT</li>
+          <li><code>attempt_date</code>: DATETIME</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Section 3: Authentication Module -->
+    <div class="section-title">3. Authentication Module (10-Step Automated Verification Passed)</div>
+    <div class="test-box">
+      <div style="font-weight: 700; color: #10b981; font-size: 13px; margin-bottom: 12px;">
+        ✓ ALL 10 TESTS PASSED — backend/scripts/test_auth.py
+      </div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 1: Password Confirmation Mismatch Rejection (Validated match)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 2: User Registration & Bcrypt Hashing (Verified auto-salt 12 work factor)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 3: Duplicate Email Rejection (ValidationException thrown)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 4: User Login & JWT Access Token Generation (HS256 signed Bearer token)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 5: JWT Token Validation & Payload Claims Decoding (sub, email, name)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 6: Bad Password Rejection (AuthenticationException thrown)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 7: Protected Profile Retrieval via GET /api/auth/profile</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 8: Profile Update with Password Change via PUT /api/auth/profile</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 9: Old Password Invalidation Check (Old credentials rejected)</span></div>
+      <div class="test-line"><span class="test-pass">[PASS]</span><span class="test-text">Step 10: New Password Login Verification (New token issued successfully)</span></div>
+    </div>
+
+    <!-- Section 4: Deliverables Manifest -->
+    <div class="section-title">4. Complete Deliverables Inventory</div>
+    <table class="manifest-table">
+      <thead>
+        <tr>
+          <th>File / Asset</th>
+          <th>Type</th>
+          <th>Description & Scope</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sanketika_Project_Preview.pdf</td>
+          <td>Document (PDF)</td>
+          <td>6-page executive engineering preview and architecture specification.</td>
+        </tr>
+        <tr>
+          <td>Sanketika_Pitch_Deck.pptx</td>
+          <td>Presentation (.pptx)</td>
+          <td>14-slide native PowerPoint deck for investor and hackathon jury pitches.</td>
+        </tr>
+        <tr>
+          <td>sanketika_presentation.html</td>
+          <td>Web App</td>
+          <td>Interactive slide deck with keyboard controls, speaker notes, and fullscreen mode.</td>
+        </tr>
+        <tr>
+          <td>sanketika_preview.html</td>
+          <td>UI Prototype</td>
+          <td>6-screen accessible interactive product mockup with live camera simulation.</td>
+        </tr>
+        <tr>
+          <td>backend/app/api/auth.py</td>
+          <td>API Router</td>
+          <td>FastAPI endpoints: /register, /login, /profile (GET/PUT) + /me alias.</td>
+        </tr>
+        <tr>
+          <td>backend/app/models/user.py</td>
+          <td>Database Model</td>
+          <td>SQLAlchemy User table with relationships to progress, quizzes, and history.</td>
+        </tr>
+        <tr>
+          <td>backend/app/services/auth_service.py</td>
+          <td>Service Layer</td>
+          <td>Bcrypt password hashing, JWT creation/verification, profile updating.</td>
+        </tr>
+        <tr>
+          <td>backend/scripts/test_auth.py</td>
+          <td>Test Suite</td>
+          <td>10-step end-to-end automated verification script.</td>
+        </tr>
+        <tr>
+          <td>presentation/presentation_script.md</td>
+          <td>Pitch Guide</td>
+          <td>Speaker talk tracks (3, 5, 10 min) & Top 5 anticipated judge Q&As.</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</body>
+</html>

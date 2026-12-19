@@ -1,0 +1,299 @@
+{
+ "clips": 48,
+ "first_emitted_correct": 36,
+ "most_frequent_correct": 39,
+ "no_token_emitted": 6,
+ "first_emitted_accuracy": 0.75,
+ "most_frequent_accuracy": 0.8125,
+ "note": "Live-pipeline replay of held-out clips; official split is not signer-independent.",
+ "rows": [
+  {
+   "label": "Summer",
+   "first_emitted": null,
+   "most_frequent": null,
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Spring",
+   "first_emitted": "Spring",
+   "most_frequent": "Spring",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Spring",
+   "first_emitted": "Spring",
+   "most_frequent": "Spring",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Spring",
+   "first_emitted": "Spring",
+   "most_frequent": "Spring",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Winter",
+   "first_emitted": "Winter",
+   "most_frequent": "Winter",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Winter",
+   "first_emitted": "Winter",
+   "most_frequent": "Winter",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Winter",
+   "first_emitted": null,
+   "most_frequent": "Winter",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Fall",
+   "first_emitted": null,
+   "most_frequent": null,
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Season",
+   "first_emitted": null,
+   "most_frequent": null,
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Season",
+   "first_emitted": "Season",
+   "most_frequent": "Season",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Season",
+   "first_emitted": "Season",
+   "most_frequent": "Season",
+   "engine": "none"
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first_emitted": "Ex. Monsoon",
+   "most_frequent": "Ex. Monsoon",
+   "engine": "none"
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first_emitted": "Ex. Monsoon",
+   "most_frequent": "Ex. Monsoon",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Ex. Monsoon",
+   "first_emitted": "Ex. Monsoon",
+   "most_frequent": "Ex. Monsoon",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Red",
+   "first_emitted": "Red",
+   "most_frequent": "Red",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Green",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Green",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Green",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Green",
+   "first_emitted": "Green",
+   "most_frequent": "Green",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Blue",
+   "most_frequent": "Blue",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Blue",
+   "first_emitted": "Blue",
+   "most_frequent": "Blue",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "Yellow",
+   "most_frequent": "Yellow",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "Yellow",
+   "most_frequent": "Yellow",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": "Yellow",
+   "most_frequent": "Yellow",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Yellow",
+   "first_emitted": null,
+   "most_frequent": null,
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Brown",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Brown",
+   "engine": "none"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Brown",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Brown",
+   "first_emitted": "Brown",
+   "most_frequent": "Brown",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "White",
+   "most_frequent": "White",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": null,
+   "most_frequent": null,
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "Pink",
+   "most_frequent": "Pink",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Pink",
+   "first_emitted": "Pink",
+   "most_frequent": "Pink",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Orange",
+   "most_frequent": "Orange",
+   "engine": "none"
+  },
+  {
+   "label": "Orange",
+   "first_emitted": "Blue",
+   "most_frequent": "Blue",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "White",
+   "first_emitted": "White",
+   "most_frequent": "White",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Grey",
+   "most_frequent": "Grey",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Black",
+   "most_frequent": "Grey",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Black",
+   "most_frequent": "Grey",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Grey",
+   "first_emitted": "Grey",
+   "most_frequent": "Grey",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "heuristic_geometric"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "pytorch_gru"
+  },
+  {
+   "label": "Colour",
+   "first_emitted": "Colour",
+   "most_frequent": "Colour",
+   "engine": "pytorch_gru"
+  }
+ ]
+}
