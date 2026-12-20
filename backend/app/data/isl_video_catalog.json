@@ -1,0 +1,849 @@
+{
+  "generated_from": "frontend/src/data/scenarioPhrases.js",
+  "changes_note": "Changes made for SANKETIKA: re-encoded to H.264 at up to 480p, audio removed. The signing itself is unedited.",
+  "translations_note": "Telugu and Hindi were written for the phrase library and await native-speaker review.",
+  "situations": {
+    "everyday": "Everyday Basics",
+    "hospital": "Hospitals & Clinics",
+    "pharmacy": "Pharmacy",
+    "shopping": "Shopping & Retail",
+    "restaurant": "Restaurants & Food",
+    "transport": "Public Transport & Travel",
+    "station": "Railway Station & Airport",
+    "education": "Classroom & Education",
+    "emergency": "Police Station & Emergency",
+    "hotel": "Hotels & Accommodation",
+    "bank": "Banking",
+    "government": "Government Office"
+  },
+  "sources": {
+    "isl_csltr": {
+      "short": "ISL-CSLTR corpus",
+      "title": "ISL-CSLTR: Indian Sign Language Dataset for Continuous Sign Language Translation and Recognition",
+      "authors": "Elakkiya R & Natarajan B (SASTRA Deemed University)",
+      "signers": "Recorded with native signers of Navajeevan Residential School for the Deaf (Andhra Pradesh) and student volunteers of SASTRA University.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.17632/kcmpdxky7p.1",
+      "year": 2021
+    },
+    "islvt": {
+      "short": "ISLVT dataset",
+      "title": "Indian Sign Language Video and Text dataset for sentences (ISLVT)",
+      "authors": "Prachi Waghmare & Ashwini Deshpande (Cummins College of Engineering for Women)",
+      "signers": "Recorded with one professional ISL signer.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.17632/98mzk82wbb.1",
+      "year": 2024
+    }
+  },
+  "videos": [
+    {
+      "id": "i_need_water",
+      "signed_sentence": "I need water",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "i_need_water",
+          "video_url": "/videos/isl/i_need_water.mp4",
+          "poster_url": "/videos/isl/i_need_water.jpg"
+        },
+        {
+          "id": "i_need_water_b",
+          "video_url": "/videos/isl/i_need_water_b.mp4",
+          "poster_url": "/videos/isl/i_need_water_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h12",
+          "en": "I need water.",
+          "te": "నాకు నీళ్లు కావాలి.",
+          "hi": "मुझे पानी चाहिए।",
+          "situation": "hospital",
+          "places": [
+            "hospital"
+          ]
+        },
+        {
+          "id": "r03",
+          "en": "I want water.",
+          "te": "నాకు నీళ్లు కావాలి.",
+          "hi": "मुझे पानी चाहिए।",
+          "situation": "restaurant",
+          "places": [
+            "restaurant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help_me",
+      "signed_sentence": "Help me",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "help_me",
+          "video_url": "/videos/isl/help_me.mp4",
+          "poster_url": "/videos/isl/help_me.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h11",
+          "en": "Please help me.",
+          "te": "దయచేసి నాకు సహాయం చేయండి.",
+          "hi": "कृपया मेरी मदद कीजिए।",
+          "situation": "hospital",
+          "places": [
+            "hospital",
+            "police",
+            "everyday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fever",
+      "signed_sentence": "I am suffering from fever",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "fever",
+          "video_url": "/videos/isl/fever.mp4",
+          "poster_url": "/videos/isl/fever.jpg"
+        },
+        {
+          "id": "fever_b",
+          "video_url": "/videos/isl/fever_b.mp4",
+          "poster_url": "/videos/isl/fever_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h13",
+          "en": "I am suffering from fever.",
+          "te": "నాకు జ్వరంగా ఉంది.",
+          "hi": "मुझे बुखार है।",
+          "situation": "hospital",
+          "places": [
+            "hospital",
+            "pharmacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "got_hurt",
+      "signed_sentence": "I got hurt",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "got_hurt",
+          "video_url": "/videos/isl/got_hurt.mp4",
+          "poster_url": "/videos/isl/got_hurt.jpg"
+        },
+        {
+          "id": "got_hurt_b",
+          "video_url": "/videos/isl/got_hurt_b.mp4",
+          "poster_url": "/videos/isl/got_hurt_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h14",
+          "en": "I got hurt.",
+          "te": "నాకు దెబ్బ తగిలింది.",
+          "hi": "मुझे चोट लगी है।",
+          "situation": "hospital",
+          "places": [
+            "hospital",
+            "police"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feeling_cold",
+      "signed_sentence": "I am feeling cold",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "feeling_cold",
+          "video_url": "/videos/isl/feeling_cold.mp4",
+          "poster_url": "/videos/isl/feeling_cold.jpg"
+        },
+        {
+          "id": "feeling_cold_b",
+          "video_url": "/videos/isl/feeling_cold_b.mp4",
+          "poster_url": "/videos/isl/feeling_cold_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h15",
+          "en": "I am feeling cold.",
+          "te": "నాకు చలిగా ఉంది.",
+          "hi": "मुझे ठंड लग रही है।",
+          "situation": "hospital",
+          "places": [
+            "hospital",
+            "hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tired",
+      "signed_sentence": "I am tired",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "tired",
+          "video_url": "/videos/isl/tired.mp4",
+          "poster_url": "/videos/isl/tired.jpg"
+        },
+        {
+          "id": "tired_b",
+          "video_url": "/videos/isl/tired_b.mp4",
+          "poster_url": "/videos/isl/tired_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h16",
+          "en": "I am very tired.",
+          "te": "నేను చాలా అలసిపోయాను.",
+          "hi": "मुझे बहुत थकान हो रही है।",
+          "situation": "hospital",
+          "places": [
+            "hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hungry",
+      "signed_sentence": "I am hungry",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "hungry",
+          "video_url": "/videos/isl/hungry.mp4",
+          "poster_url": "/videos/isl/hungry.jpg"
+        },
+        {
+          "id": "hungry_b",
+          "video_url": "/videos/isl/hungry_b.mp4",
+          "poster_url": "/videos/isl/hungry_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "r10",
+          "en": "I am hungry.",
+          "te": "నాకు ఆకలిగా ఉంది.",
+          "hi": "मुझे भूख लगी है।",
+          "situation": "restaurant",
+          "places": [
+            "restaurant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bring_water",
+      "signed_sentence": "Bring water for me",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "bring_water",
+          "video_url": "/videos/isl/bring_water.mp4",
+          "poster_url": "/videos/isl/bring_water.jpg"
+        },
+        {
+          "id": "bring_water_b",
+          "video_url": "/videos/isl/bring_water_b.mp4",
+          "poster_url": "/videos/isl/bring_water_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "r11",
+          "en": "Please bring water for me.",
+          "te": "దయచేసి నాకు నీళ్లు తీసుకురండి.",
+          "hi": "कृपया मेरे लिए पानी लाइए।",
+          "situation": "restaurant",
+          "places": [
+            "restaurant",
+            "hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pour_water",
+      "signed_sentence": "Pour some more water into the glass",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "pour_water",
+          "video_url": "/videos/isl/pour_water.mp4",
+          "poster_url": "/videos/isl/pour_water.jpg"
+        },
+        {
+          "id": "pour_water_b",
+          "video_url": "/videos/isl/pour_water_b.mp4",
+          "poster_url": "/videos/isl/pour_water_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "r12",
+          "en": "Please pour some more water into the glass.",
+          "te": "దయచేసి గ్లాసులో ఇంకొంచెం నీళ్లు పోయండి.",
+          "hi": "कृपया गिलास में थोड़ा और पानी डालिए।",
+          "situation": "restaurant",
+          "places": [
+            "restaurant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "train_leave",
+      "signed_sentence": "When will the train leave?",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "train_leave",
+          "video_url": "/videos/isl/train_leave.mp4",
+          "poster_url": "/videos/isl/train_leave.jpg"
+        },
+        {
+          "id": "train_leave_b",
+          "video_url": "/videos/isl/train_leave_b.mp4",
+          "poster_url": "/videos/isl/train_leave_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "t11",
+          "en": "When will the train leave?",
+          "te": "రైలు ఎప్పుడు బయలుదేరుతుంది?",
+          "hi": "ट्रेन कब छूटेगी?",
+          "situation": "transport",
+          "places": [
+            "railway"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repeat_please",
+      "signed_sentence": "Can you repeat that please?",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "repeat_please",
+          "video_url": "/videos/isl/repeat_please.mp4",
+          "poster_url": "/videos/isl/repeat_please.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x07",
+          "en": "Can you repeat that, please?",
+          "te": "దయచేసి మళ్ళీ చెప్పగలరా?",
+          "hi": "क्या आप कृपया दोबारा बता सकते हैं?",
+          "situation": "everyday",
+          "places": [
+            "everyday",
+            "school",
+            "bank",
+            "government",
+            "hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talk_slower",
+      "signed_sentence": "Could you please talk slower?",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "talk_slower",
+          "video_url": "/videos/isl/talk_slower.mp4",
+          "poster_url": "/videos/isl/talk_slower.jpg"
+        },
+        {
+          "id": "talk_slower_b",
+          "video_url": "/videos/isl/talk_slower_b.mp4",
+          "poster_url": "/videos/isl/talk_slower_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x08",
+          "en": "Could you please talk slower?",
+          "te": "దయచేసి కొంచెం నెమ్మదిగా మాట్లాడగలరా?",
+          "hi": "क्या आप कृपया धीरे बोल सकते हैं?",
+          "situation": "everyday",
+          "places": [
+            "everyday",
+            "school",
+            "bank",
+            "government"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "not_sure",
+      "signed_sentence": "I am not really sure",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "not_sure",
+          "video_url": "/videos/isl/not_sure.mp4",
+          "poster_url": "/videos/isl/not_sure.jpg"
+        },
+        {
+          "id": "not_sure_b",
+          "video_url": "/videos/isl/not_sure_b.mp4",
+          "poster_url": "/videos/isl/not_sure_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "e10",
+          "en": "I am not really sure.",
+          "te": "నాకు సరిగ్గా తెలియదు.",
+          "hi": "मुझे पक्का पता नहीं है।",
+          "situation": "education",
+          "places": [
+            "school"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stopped_by_someone",
+      "signed_sentence": "I was stopped by someone",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "stopped_by_someone",
+          "video_url": "/videos/isl/stopped_by_someone.mp4",
+          "poster_url": "/videos/isl/stopped_by_someone.jpg"
+        },
+        {
+          "id": "stopped_by_someone_b",
+          "video_url": "/videos/isl/stopped_by_someone_b.mp4",
+          "poster_url": "/videos/isl/stopped_by_someone_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "p11",
+          "en": "I was stopped by someone.",
+          "te": "నన్ను ఎవరో ఆపారు.",
+          "hi": "मुझे किसी ने रोका था।",
+          "situation": "emergency",
+          "places": [
+            "police"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "do_not_hurt_me",
+      "signed_sentence": "Do not hurt me",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "do_not_hurt_me",
+          "video_url": "/videos/isl/do_not_hurt_me.mp4",
+          "poster_url": "/videos/isl/do_not_hurt_me.jpg"
+        },
+        {
+          "id": "do_not_hurt_me_b",
+          "video_url": "/videos/isl/do_not_hurt_me_b.mp4",
+          "poster_url": "/videos/isl/do_not_hurt_me_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "p12",
+          "en": "Do not hurt me.",
+          "te": "నన్ను బాధపెట్టొద్దు.",
+          "hi": "मुझे चोट मत पहुँचाइए।",
+          "situation": "emergency",
+          "places": [
+            "police"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thank_you_so_much",
+      "signed_sentence": "Thank you so much",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "thank_you_so_much",
+          "video_url": "/videos/isl/thank_you_so_much.mp4",
+          "poster_url": "/videos/isl/thank_you_so_much.jpg"
+        },
+        {
+          "id": "thank_you_so_much_b",
+          "video_url": "/videos/isl/thank_you_so_much_b.mp4",
+          "poster_url": "/videos/isl/thank_you_so_much_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x05",
+          "en": "Thank you so much.",
+          "te": "చాలా ధన్యవాదాలు.",
+          "hi": "बहुत-बहुत धन्यवाद।",
+          "situation": "everyday",
+          "places": [
+            "everyday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hi_how_are_you",
+      "signed_sentence": "Hi, how are you?",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "hi_how_are_you",
+          "video_url": "/videos/isl/hi_how_are_you.mp4",
+          "poster_url": "/videos/isl/hi_how_are_you.jpg"
+        },
+        {
+          "id": "hi_how_are_you_b",
+          "video_url": "/videos/isl/hi_how_are_you_b.mp4",
+          "poster_url": "/videos/isl/hi_how_are_you_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x02",
+          "en": "Hi, how are you?",
+          "te": "హాయ్, ఎలా ఉన్నారు?",
+          "hi": "नमस्ते, आप कैसे हैं?",
+          "situation": "everyday",
+          "places": [
+            "everyday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nice_to_meet_you",
+      "signed_sentence": "Nice to meet you",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "nice_to_meet_you",
+          "video_url": "/videos/isl/nice_to_meet_you.mp4",
+          "poster_url": "/videos/isl/nice_to_meet_you.jpg"
+        },
+        {
+          "id": "nice_to_meet_you_b",
+          "video_url": "/videos/isl/nice_to_meet_you_b.mp4",
+          "poster_url": "/videos/isl/nice_to_meet_you_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x03",
+          "en": "Nice to meet you.",
+          "te": "మిమ్మల్ని కలవడం సంతోషంగా ఉంది.",
+          "hi": "आपसे मिलकर खुशी हुई।",
+          "situation": "everyday",
+          "places": [
+            "everyday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "you_are_welcome",
+      "signed_sentence": "You are welcome",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "you_are_welcome",
+          "video_url": "/videos/isl/you_are_welcome.mp4",
+          "poster_url": "/videos/isl/you_are_welcome.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x06",
+          "en": "You are welcome.",
+          "te": "పర్వాలేదు.",
+          "hi": "कोई बात नहीं।",
+          "situation": "everyday",
+          "places": [
+            "everyday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phone_number",
+      "signed_sentence": "What is your phone number?",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "phone_number",
+          "video_url": "/videos/isl/phone_number.mp4",
+          "poster_url": "/videos/isl/phone_number.jpg"
+        },
+        {
+          "id": "phone_number_b",
+          "video_url": "/videos/isl/phone_number_b.mp4",
+          "poster_url": "/videos/isl/phone_number_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x09",
+          "en": "What is your phone number?",
+          "te": "మీ ఫోన్ నంబర్ ఏమిటి?",
+          "hi": "आपका फ़ोन नंबर क्या है?",
+          "situation": "everyday",
+          "places": [
+            "everyday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how_can_i_help",
+      "signed_sentence": "How can I help you?",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "how_can_i_help",
+          "video_url": "/videos/isl/how_can_i_help.mp4",
+          "poster_url": "/videos/isl/how_can_i_help.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x10",
+          "en": "How can I help you? (for staff)",
+          "te": "నేను మీకు ఎలా సహాయం చేయగలను?",
+          "hi": "मैं आपकी क्या मदद करूँ?",
+          "situation": "everyday",
+          "places": [
+            "everyday",
+            "hotel",
+            "bank",
+            "government",
+            "mall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_name_is",
+      "signed_sentence": "My name is … (the signer fingerspells a name)",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "my_name_is",
+          "video_url": "/videos/isl/my_name_is.mp4",
+          "poster_url": "/videos/isl/my_name_is.jpg"
+        },
+        {
+          "id": "my_name_is_b",
+          "video_url": "/videos/isl/my_name_is_b.mp4",
+          "poster_url": "/videos/isl/my_name_is_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x04",
+          "en": "My name is …",
+          "te": "నా పేరు …",
+          "hi": "मेरा नाम … है।",
+          "situation": "everyday",
+          "places": [
+            "everyday",
+            "hospital",
+            "police",
+            "hotel",
+            "bank",
+            "government"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medicine_take_this",
+      "signed_sentence": "You need a medicine, take this one",
+      "gloss": null,
+      "source": "isl_csltr",
+      "recordings": [
+        {
+          "id": "medicine_take_this",
+          "video_url": "/videos/isl/medicine_take_this.mp4",
+          "poster_url": "/videos/isl/medicine_take_this.jpg"
+        },
+        {
+          "id": "medicine_take_this_b",
+          "video_url": "/videos/isl/medicine_take_this_b.mp4",
+          "poster_url": "/videos/isl/medicine_take_this_b.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "ph05",
+          "en": "You need a medicine, take this one. (pharmacist)",
+          "te": "మీకు మందు కావాలి, ఇది వేసుకోండి.",
+          "hi": "आपको दवा चाहिए, यह लीजिए।",
+          "situation": "pharmacy",
+          "places": [
+            "pharmacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ticket_cost",
+      "signed_sentence": "What is the cost of tickets?",
+      "gloss": "TICKETS COST WHAT",
+      "source": "islvt",
+      "recordings": [
+        {
+          "id": "ticket_cost",
+          "video_url": "/videos/isl/ticket_cost.mp4",
+          "poster_url": "/videos/isl/ticket_cost.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "t12",
+          "en": "What is the cost of the tickets?",
+          "te": "టికెట్ల ధర ఎంత?",
+          "hi": "टिकट की कीमत क्या है?",
+          "situation": "transport",
+          "places": [
+            "bus",
+            "railway",
+            "airport"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grandfather_sick",
+      "signed_sentence": "Grandfather is sick",
+      "gloss": "GRANDFATHER SICK",
+      "source": "islvt",
+      "recordings": [
+        {
+          "id": "grandfather_sick",
+          "video_url": "/videos/isl/grandfather_sick.mp4",
+          "poster_url": "/videos/isl/grandfather_sick.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "h17",
+          "en": "My grandfather is sick.",
+          "te": "మా తాతయ్యకు ఒంట్లో బాగాలేదు.",
+          "hi": "मेरे दादाजी बीमार हैं।",
+          "situation": "hospital",
+          "places": [
+            "hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food_tasty",
+      "signed_sentence": "Food is tasty",
+      "gloss": "FOOD TASTE GOOD",
+      "source": "islvt",
+      "recordings": [
+        {
+          "id": "food_tasty",
+          "video_url": "/videos/isl/food_tasty.mp4",
+          "poster_url": "/videos/isl/food_tasty.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "r13",
+          "en": "The food is tasty.",
+          "te": "భోజనం రుచిగా ఉంది.",
+          "hi": "खाना स्वादिष्ट है।",
+          "situation": "restaurant",
+          "places": [
+            "restaurant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bathroom",
+      "signed_sentence": "I go to the bathroom",
+      "gloss": "I BATHROOM GO",
+      "source": "islvt",
+      "recordings": [
+        {
+          "id": "bathroom",
+          "video_url": "/videos/isl/bathroom.mp4",
+          "poster_url": "/videos/isl/bathroom.jpg"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "x11",
+          "en": "I need to go to the bathroom.",
+          "te": "నేను బాత్‌రూమ్‌కి వెళ్లాలి.",
+          "hi": "मुझे बाथरूम जाना है।",
+          "situation": "everyday",
+          "places": [
+            "everyday",
+            "restaurant",
+            "hospital"
+          ]
+        }
+      ]
+    }
+  ]
+}

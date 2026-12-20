@@ -1,0 +1,1552 @@
+{
+ "letters": {
+  "A": [
+   {
+    "url": "/academy/media/7049355ceab14a5a.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/A1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/77185b6c336130a2.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/A3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "B": [
+   {
+    "url": "/academy/media/08f1617c9d9d1ca7.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/B1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/56b95ed72b6b228f.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/B2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "C": [
+   {
+    "url": "/academy/media/6a52d674c25ccee0.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/C1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/b176d3ba6869a029.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/C2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "D": [
+   {
+    "url": "/academy/media/53654170b72163fb.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/D1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/814229a85c8b309d.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/D2(1).jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "E": [
+   {
+    "url": "/academy/media/41e19eb54f4d2e11.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/E2.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/dbc2076c94de0a7f.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/E3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "F": [
+   {
+    "url": "/academy/media/c7697b3766e1db4e.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/F2.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/00ec6367ceb7cef1.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/F4.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "G": [
+   {
+    "url": "/academy/media/bd1a05570e869deb.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/G1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/53e86b8864a0fd21.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/G4.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "H": [
+   {
+    "url": "/academy/media/ec860de1950ba4ed.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/H1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/7a77a94d3d9a5340.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/H3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "I": [
+   {
+    "url": "/academy/media/de4a41cc6480298e.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/I2(1).jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/09be205489b38de8.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/I4(1).jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "J": [],
+  "K": [
+   {
+    "url": "/academy/media/e9186103811f0ddf.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/K1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/c8c08022e8eb1830.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/K4.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "L": [
+   {
+    "url": "/academy/media/9e44c3a066936fd9.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/L1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/0bb2136d5a06986f.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/L2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "M": [
+   {
+    "url": "/academy/media/5e9ad414117350d0.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/M1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/f25cd6615c448a0b.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/M4.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "N": [
+   {
+    "url": "/academy/media/09c76c39f924d2e0.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/N1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/f2aa06c7eefecea0.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/N3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "O": [
+   {
+    "url": "/academy/media/445c181ab439d73e.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/O1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/943fe48a9b37670d.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/O2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "P": [
+   {
+    "url": "/academy/media/071c08c66610fd8e.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/P2.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/5c3fad47e582104d.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/P3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "Q": [
+   {
+    "url": "/academy/media/5dfa2491e7997698.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/Q1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/e096f52beda8c464.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/Q2(1).jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "R": [
+   {
+    "url": "/academy/media/3b40e3fa20c16dec.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/R3.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/b7b70bf642574d93.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/R2(1).jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "S": [
+   {
+    "url": "/academy/media/f1a1c97d40af769b.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/S4.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/2b4adf64d992411b.jpg",
+    "signer": "Signer 6",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_6/S6.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "T": [
+   {
+    "url": "/academy/media/eda3e544cbc6f6ef.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/T1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/4d9ef4bbeba75949.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/T3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "U": [
+   {
+    "url": "/academy/media/eb9d36dd0cdd5805.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/U1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/4d524c4031d57ef8.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/U3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "V": [
+   {
+    "url": "/academy/media/e0753c515ed86b8c.jpg",
+    "signer": "Signer 4",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_4/V4.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/09caff33c0666330.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/V2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "W": [
+   {
+    "url": "/academy/media/70d1c2effe71a088.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/W1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/cc5ca839dfae21ef.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/W2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "X": [
+   {
+    "url": "/academy/media/cd504885135de5c9.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/X1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/bd639a32f513af39.jpg",
+    "signer": "Signer 6",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_6/X6.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "Y": [
+   {
+    "url": "/academy/media/617b0bd6e398856a.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/Y2.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/011476027173b731.jpg",
+    "signer": "Signer 3",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_3/Y3.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "Z": [
+   {
+    "url": "/academy/media/734f01ea67d5521d.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Double_Handed_Alphabets/Z1.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/f89da6ba1b3a9aea.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/Z2.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ]
+ },
+ "numbers": {
+  "1": [
+   {
+    "url": "/academy/media/dbd701c9e07a160f.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/11.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/0969cb198d0e0bef.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/12.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "2": [
+   {
+    "url": "/academy/media/c3b79862fc9aa687.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/21.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/d4fecee44bd0f427.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/22.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "3": [
+   {
+    "url": "/academy/media/2e303ac259131a4b.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/31.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/674820a08a3833f3.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/32.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "4": [
+   {
+    "url": "/academy/media/c0e8ede6000b498f.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/41.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/72899000a9f026ae.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/42.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "5": [
+   {
+    "url": "/academy/media/259cc96a81ec193f.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/51.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/dcce67be6425a3bf.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/52.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "6": [
+   {
+    "url": "/academy/media/40a1d89d24ff7e90.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/61.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/a81c35da113ffe5c.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/62.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "7": [
+   {
+    "url": "/academy/media/d2a87d5b1cb21524.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/71.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/9d024a38087da280.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/72.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "8": [
+   {
+    "url": "/academy/media/32d5c2d791a4e6b5.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/81.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/01a06d4b85a1b911.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/82.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "9": [
+   {
+    "url": "/academy/media/1cdf1ca38fa8da13.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/92.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/138775cd1f52347e.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/91.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ],
+  "10": [
+   {
+    "url": "/academy/media/8d7f6cb23932bffb.jpg",
+    "signer": "Signer 1",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_1/Number/101.jpg",
+    "width": 480,
+    "height": 360
+   },
+   {
+    "url": "/academy/media/9c8cf70a7fbbe159.jpg",
+    "signer": "Signer 2",
+    "source": "islan",
+    "original_file": "Multi-Signers/Signer_2/102.jpg",
+    "width": 480,
+    "height": 360
+   }
+  ]
+ },
+ "generated_by": "backend/scripts/build_academy_content.py",
+ "words": {
+  "Alright": {
+   "url": "/academy/media/9bee7328e2b1530d.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Baby": {
+   "url": "/academy/media/a871d6985479d43b.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Bag": {
+   "url": "/academy/media/775d26766b0aae39.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Bank": {
+   "url": "/academy/media/0010cc388794b3e2.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Bathroom": {
+   "url": "/academy/media/134a491d3d14eb3d.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Bicycle": {
+   "url": "/academy/media/1a035ee8942276b2.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Bill": {
+   "url": "/academy/media/441973e7a96f17a5.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Boat": {
+   "url": "/academy/media/985d9ce67ff922ad.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Book": {
+   "url": "/academy/media/255ccd088eafa83d.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Brother": {
+   "url": "/academy/media/eaace5717ca23e7b.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Bus": {
+   "url": "/academy/media/2bd926e64bd77a0b.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Busy": {
+   "url": "/academy/media/22bdf6740ecc7c19.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Cabbage": {
+   "url": "/academy/media/49d79491feecb241.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Car": {
+   "url": "/academy/media/a17d11cead26a619.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Carrot": {
+   "url": "/academy/media/e589506e15e066ce.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Cell phone": {
+   "url": "/academy/media/0691b2948c618a1f.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Child": {
+   "url": "/academy/media/a88ba0c75c6a1921.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Chilli": {
+   "url": "/academy/media/768a15b58382d661.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "City": {
+   "url": "/academy/media/fbde31fc6779e433.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Close": {
+   "url": "/academy/media/a66061c3afa7a002.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Come": {
+   "url": "/academy/media/3017bc8c94cae94d.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Cook": {
+   "url": "/academy/media/b65d66ff56da505f.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Cucumber": {
+   "url": "/academy/media/4a14d7a2742dc2b5.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Daughter": {
+   "url": "/academy/media/9c618e254231dafc.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Doctor": {
+   "url": "/academy/media/d9e6ffe86bc56037.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Drink": {
+   "url": "/academy/media/3889e352f5e7b24c.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Exam": {
+   "url": "/academy/media/5aa6f22e201efa58.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Exercise": {
+   "url": "/academy/media/55be87b67b8880e6.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Family": {
+   "url": "/academy/media/447e7a97a7650b60.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Father": {
+   "url": "/academy/media/caa385b672bc9dc1.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Fever": {
+   "url": "/academy/media/8a2291cdd4c8ff13.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Give": {
+   "url": "/academy/media/efeab008eb41be39.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Good Morning": {
+   "url": "/academy/media/b36a6b49674d2326.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Good afternoon": {
+   "url": "/academy/media/87df43ebf2281af1.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Good evening": {
+   "url": "/academy/media/d67f3807a3710736.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Good night": {
+   "url": "/academy/media/4bac5fe0e632dba4.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Grandfather": {
+   "url": "/academy/media/d62d112893adab36.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Grandmother": {
+   "url": "/academy/media/8241d7dd525af12f.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Hello": {
+   "url": "/academy/media/9fc5350e846c4726.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Hospital": {
+   "url": "/academy/media/b160ae63856fb234.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "How are you": {
+   "url": "/academy/media/5a3425fd1a930d23.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Hug": {
+   "url": "/academy/media/7cd4c611fad16ee8.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Husband": {
+   "url": "/academy/media/b3ab86fa5c1c00e0.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "India": {
+   "url": "/academy/media/43a3d72323f3c403.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Injury": {
+   "url": "/academy/media/523df25d430b5fcd.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Jump": {
+   "url": "/academy/media/55198dd202f886cd.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Knife": {
+   "url": "/academy/media/30552ee2f46c6b4a.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Lemon": {
+   "url": "/academy/media/a9760a65d8f48fa7.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Library": {
+   "url": "/academy/media/58090318139534d5.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Location": {
+   "url": "/academy/media/1a9c53a72250f86e.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Market": {
+   "url": "/academy/media/faf94fbea27ad372.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Maths": {
+   "url": "/academy/media/fecf7edb472f0d14.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Medicine": {
+   "url": "/academy/media/d291b5c3f6bfa546.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Money": {
+   "url": "/academy/media/b684282d22984642.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Morning": {
+   "url": "/academy/media/690324647a45552f.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Mother": {
+   "url": "/academy/media/6e0ed9f4abe5bb1e.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Night": {
+   "url": "/academy/media/ffa4cdaf63324eed.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Onion": {
+   "url": "/academy/media/5056f0fb52a042e1.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Paper": {
+   "url": "/academy/media/71a5f6e238398164.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Parent": {
+   "url": "/academy/media/935a7574993e8882.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Patient": {
+   "url": "/academy/media/da0c3d394f3e3cff.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Pen": {
+   "url": "/academy/media/160e88e0f609e154.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Pencil": {
+   "url": "/academy/media/6e3a81d473486be3.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Plane": {
+   "url": "/academy/media/9b167acb08abb439.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Pleased": {
+   "url": "/academy/media/b72be7f09fb6fdbc.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Police": {
+   "url": "/academy/media/c80b50cefe8ac707.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Pour": {
+   "url": "/academy/media/4119a0fb7e080548.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Price": {
+   "url": "/academy/media/899196b603734325.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "School": {
+   "url": "/academy/media/18c558b310cec4fa.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Science": {
+   "url": "/academy/media/13726d053012f046.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Shirt": {
+   "url": "/academy/media/40606c70af762d44.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Shoes": {
+   "url": "/academy/media/612c8347545564f4.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Sister": {
+   "url": "/academy/media/8054637e95abdaf8.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Son": {
+   "url": "/academy/media/d31fd587a37d3d88.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Store or Shop": {
+   "url": "/academy/media/90a4cae2b0d9bd2d.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Street or Road": {
+   "url": "/academy/media/f2306e575e573263.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Student": {
+   "url": "/academy/media/990de2d944cd1917.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Tea": {
+   "url": "/academy/media/2e0ad70c277d4931.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Teacher": {
+   "url": "/academy/media/893488dd97e7047a.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Telephone": {
+   "url": "/academy/media/2a8adf36bea5d9e3.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Thank you": {
+   "url": "/academy/media/4b95d9f6857af0f6.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Time": {
+   "url": "/academy/media/bbe6507140e02aeb.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Today": {
+   "url": "/academy/media/0c826da01ebe353d.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Tomorrow": {
+   "url": "/academy/media/48d356f1ce01e2c2.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Train": {
+   "url": "/academy/media/1d2f2696dda3ebef.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Train Station": {
+   "url": "/academy/media/65449bcfb97f14dd.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Uncle": {
+   "url": "/academy/media/6fbcf194f5af8e4f.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "University": {
+   "url": "/academy/media/b73670c8d8b46a57.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "Vegetables": {
+   "url": "/academy/media/c831040c3171607d.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Wife": {
+   "url": "/academy/media/e47d321e33cf9c15.json",
+   "examples": 2,
+   "sources": [
+    "isl60"
+   ]
+  },
+  "Yesterday": {
+   "url": "/academy/media/7285826cec87b8b8.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "cheap": {
+   "url": "/academy/media/0bc46f9f4449dcc0.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "expensive": {
+   "url": "/academy/media/7f198db59b63fabc.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "healthy": {
+   "url": "/academy/media/3e88834f16ba9417.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "sick": {
+   "url": "/academy/media/e3125b7ec4a0ffc3.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  },
+  "train ticket": {
+   "url": "/academy/media/cbb29e02501284d5.json",
+   "examples": 2,
+   "sources": [
+    "include"
+   ]
+  }
+ },
+ "phrase_videos": {
+  "i_need_water": [
+   {
+    "video_url": "/academy/media/83f0a64362c071f2.mp4",
+    "poster_url": "/academy/media/26e6d7181ca072d5.jpg"
+   },
+   {
+    "video_url": "/academy/media/b85b0f3d62fbc0cd.mp4",
+    "poster_url": "/academy/media/2626aada08f5625a.jpg"
+   }
+  ],
+  "help_me": [
+   {
+    "video_url": "/academy/media/0f36784334e21998.mp4",
+    "poster_url": "/academy/media/eff065033f1c4787.jpg"
+   }
+  ],
+  "fever": [
+   {
+    "video_url": "/academy/media/d4825b2b5a70cbc8.mp4",
+    "poster_url": "/academy/media/274ece3b7740202e.jpg"
+   },
+   {
+    "video_url": "/academy/media/23b9f6b183afb17d.mp4",
+    "poster_url": "/academy/media/f80b9d922de006de.jpg"
+   }
+  ],
+  "got_hurt": [
+   {
+    "video_url": "/academy/media/d0ca8697bc5f0117.mp4",
+    "poster_url": "/academy/media/229a06249cf36b96.jpg"
+   },
+   {
+    "video_url": "/academy/media/bab1d6e6802e92bf.mp4",
+    "poster_url": "/academy/media/f6b46eefe213cc0e.jpg"
+   }
+  ],
+  "feeling_cold": [
+   {
+    "video_url": "/academy/media/f3f0fd63ce4d8434.mp4",
+    "poster_url": "/academy/media/3bc2ddefd38ffbd5.jpg"
+   },
+   {
+    "video_url": "/academy/media/3fbf6122780e8397.mp4",
+    "poster_url": "/academy/media/20acec38ea767e23.jpg"
+   }
+  ],
+  "tired": [
+   {
+    "video_url": "/academy/media/d68a77375bf2d5b9.mp4",
+    "poster_url": "/academy/media/955b796ba84b319f.jpg"
+   },
+   {
+    "video_url": "/academy/media/0eb579f879a12aa6.mp4",
+    "poster_url": "/academy/media/981df8457663f893.jpg"
+   }
+  ],
+  "hungry": [
+   {
+    "video_url": "/academy/media/a48e99a617f54ae3.mp4",
+    "poster_url": "/academy/media/1fce3ce783a66c1d.jpg"
+   },
+   {
+    "video_url": "/academy/media/94cbbe68a07acc47.mp4",
+    "poster_url": "/academy/media/e5019cd37cb411d6.jpg"
+   }
+  ],
+  "bring_water": [
+   {
+    "video_url": "/academy/media/fdf26ff652d7741a.mp4",
+    "poster_url": "/academy/media/e353759b53333d64.jpg"
+   },
+   {
+    "video_url": "/academy/media/8dc1d1e0e3bd42a0.mp4",
+    "poster_url": "/academy/media/6b8b8c4871619585.jpg"
+   }
+  ],
+  "pour_water": [
+   {
+    "video_url": "/academy/media/44a81a52c37af3c0.mp4",
+    "poster_url": "/academy/media/a6b191cb1f26140f.jpg"
+   },
+   {
+    "video_url": "/academy/media/75dbc5f675606119.mp4",
+    "poster_url": "/academy/media/05473de8c7bebdad.jpg"
+   }
+  ],
+  "train_leave": [
+   {
+    "video_url": "/academy/media/d514f1fec352df20.mp4",
+    "poster_url": "/academy/media/2f6c60004c45f728.jpg"
+   },
+   {
+    "video_url": "/academy/media/2b6355c1001206b8.mp4",
+    "poster_url": "/academy/media/4ac936077e276eb2.jpg"
+   }
+  ],
+  "repeat_please": [
+   {
+    "video_url": "/academy/media/37ee813269bd98d2.mp4",
+    "poster_url": "/academy/media/a2ac518446bc3c99.jpg"
+   }
+  ],
+  "talk_slower": [
+   {
+    "video_url": "/academy/media/7ffed82e79cebb08.mp4",
+    "poster_url": "/academy/media/a933cc27a390602b.jpg"
+   },
+   {
+    "video_url": "/academy/media/b307df9758c6f0a9.mp4",
+    "poster_url": "/academy/media/ecd2f2ca1c94f3b9.jpg"
+   }
+  ],
+  "not_sure": [
+   {
+    "video_url": "/academy/media/6fe014f64c286454.mp4",
+    "poster_url": "/academy/media/e7fa3856c4072618.jpg"
+   },
+   {
+    "video_url": "/academy/media/8171ea897139f902.mp4",
+    "poster_url": "/academy/media/c0866a30ddb996bb.jpg"
+   }
+  ],
+  "stopped_by_someone": [
+   {
+    "video_url": "/academy/media/b28a120b276f194c.mp4",
+    "poster_url": "/academy/media/0a67720c120895cd.jpg"
+   },
+   {
+    "video_url": "/academy/media/d040ea2d1c111947.mp4",
+    "poster_url": "/academy/media/567994708c97b915.jpg"
+   }
+  ],
+  "do_not_hurt_me": [
+   {
+    "video_url": "/academy/media/adc32fc0c3775a4f.mp4",
+    "poster_url": "/academy/media/69a47c86eb828695.jpg"
+   },
+   {
+    "video_url": "/academy/media/2a76c8638dbe9cef.mp4",
+    "poster_url": "/academy/media/d833736223fe8c22.jpg"
+   }
+  ],
+  "thank_you_so_much": [
+   {
+    "video_url": "/academy/media/f8a3dc1a914e697d.mp4",
+    "poster_url": "/academy/media/9f661618bd66a4c2.jpg"
+   },
+   {
+    "video_url": "/academy/media/8a0156931cc446c7.mp4",
+    "poster_url": "/academy/media/4d0ce88e39bb0b1a.jpg"
+   }
+  ],
+  "hi_how_are_you": [
+   {
+    "video_url": "/academy/media/f51ce35768acfb37.mp4",
+    "poster_url": "/academy/media/bfc83fba5012c813.jpg"
+   },
+   {
+    "video_url": "/academy/media/09866497e4f33bf4.mp4",
+    "poster_url": "/academy/media/89b3813e977c6b50.jpg"
+   }
+  ],
+  "nice_to_meet_you": [
+   {
+    "video_url": "/academy/media/491982139e28700e.mp4",
+    "poster_url": "/academy/media/4720f6493ee67547.jpg"
+   },
+   {
+    "video_url": "/academy/media/4c5bdcbb27318bcf.mp4",
+    "poster_url": "/academy/media/563370b381427b5b.jpg"
+   }
+  ],
+  "you_are_welcome": [
+   {
+    "video_url": "/academy/media/73d3cc95d8d2845c.mp4",
+    "poster_url": "/academy/media/d5d9bcbf177ad9ec.jpg"
+   }
+  ],
+  "phone_number": [
+   {
+    "video_url": "/academy/media/54e3e8bb91e55f3d.mp4",
+    "poster_url": "/academy/media/27273a826bd5ed0d.jpg"
+   },
+   {
+    "video_url": "/academy/media/356cef135738f964.mp4",
+    "poster_url": "/academy/media/b5b1957b7c87cc0b.jpg"
+   }
+  ],
+  "how_can_i_help": [
+   {
+    "video_url": "/academy/media/14b747a1fb1850ad.mp4",
+    "poster_url": "/academy/media/7858d0845fbee832.jpg"
+   }
+  ],
+  "my_name_is": [
+   {
+    "video_url": "/academy/media/cea4b3f244a37e61.mp4",
+    "poster_url": "/academy/media/b9d9437180955420.jpg"
+   },
+   {
+    "video_url": "/academy/media/374f3dba30b6362d.mp4",
+    "poster_url": "/academy/media/c1ff47d30b08b4af.jpg"
+   }
+  ],
+  "medicine_take_this": [
+   {
+    "video_url": "/academy/media/be268c25028b1fd5.mp4",
+    "poster_url": "/academy/media/afd1dd468ea8c211.jpg"
+   },
+   {
+    "video_url": "/academy/media/1f7b14f1ba53825e.mp4",
+    "poster_url": "/academy/media/8b823676235c53a0.jpg"
+   }
+  ],
+  "ticket_cost": [
+   {
+    "video_url": "/academy/media/a0a0097689fb8e9f.mp4",
+    "poster_url": "/academy/media/c514a66a071f9b73.jpg"
+   }
+  ],
+  "grandfather_sick": [
+   {
+    "video_url": "/academy/media/27e282818bf3cbbe.mp4",
+    "poster_url": "/academy/media/6b9e93533be6c46e.jpg"
+   }
+  ],
+  "food_tasty": [
+   {
+    "video_url": "/academy/media/d6ecc52d42bd554f.mp4",
+    "poster_url": "/academy/media/5a35ff99a44cc9ff.jpg"
+   }
+  ],
+  "bathroom": [
+   {
+    "video_url": "/academy/media/e399ace43944af00.mp4",
+    "poster_url": "/academy/media/271f948a7ff95fa7.jpg"
+   }
+  ]
+ }
+}
