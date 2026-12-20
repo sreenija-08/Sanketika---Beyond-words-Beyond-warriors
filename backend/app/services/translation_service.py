@@ -139,6 +139,82 @@ def _gemini(text: str, source: str, target: str) -> Tuple[str, str]:
     return (out or "").strip(), model_name
 
 
+_TRANSCRIBE_PROMPT = """You are a speech-to-text engine. The recording is expected to be {lang} speech (it may contain a few English words).
+Write down exactly what is said, word for word, in {script}. Write numbers as the spoken words.
+Do not translate, summarise, answer, explain or correct anything.
+If the recording has no intelligible speech, set "transcript" to "". If it is clearly another language, give that
+language's code and transcribe it in that language's own script.
+{note}Reply with JSON only: {{"language": "te" | "hi" | "en" | "other" | "none", "transcript": "..."}}"""
+
+# Extra instruction per language. Whisper wrote some Hindi in Urdu script; Gemini is told plainly not to.
+_TRANSCRIBE_NOTES = {
+    "hi": "Hindi must be written in Devanagari (हिन्दी), never in Urdu (Perso-Arabic) script and never in Latin letters.\n",
+}
+
+
+_TRANSCRIBE_CONFIG = {"response_mime_type": "application/json", "temperature": 0}
+
+
+def _parse_transcript_answer(raw: str) -> Optional[Tuple[str, str]]:
+    """(transcript, language) from Gemini's reply, or None. Strict JSON first; otherwise the two fields are read
+    leniently: a reply whose JSON is broken only by a malformed \\u escape still carries a usable transcript (the bad
+    escape is dropped, never guessed)."""
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw or "").strip())
+    try:
+        data = json.loads(cleaned)
+        if isinstance(data, dict):
+            return str(data.get("transcript") or "").strip(), str(data.get("language") or "").strip().lower()
+    except ValueError:
+        pass
+    m = re.search(r'"transcript"\s*:\s*"((?:[^"\\]|\\.)*)"', cleaned, re.S)
+    if not m:
+        return None
+    body = re.sub(r"\\u([0-9a-fA-F]{4})", lambda x: chr(int(x.group(1), 16)), m.group(1))
+    body = re.sub(r"\\u[0-9a-fA-F]{0,3}", "", body)                      # malformed escape: dropped
+    body = re.sub(r'\\(["\\/])', r"\1", body).replace("\\n", " ").replace("\\t", " ")
+    lang = re.search(r'"language"\s*:\s*"([a-z]+)"', cleaned)
+    return body.strip(), (lang.group(1) if lang else "")
+
+
+def gemini_speech_languages() -> List[str]:
+    from app.core.config import settings
+    return [c.strip() for c in (settings.TRANSLATOR_GEMINI_SPEECH_LANGUAGES or "").split(",") if c.strip() in LANGUAGES]
+
+
+def transcribe_with_gemini(audio: bytes, lang: str, mime: str = "audio/ogg") -> Tuple[str, str, str]:
+    """(transcript, language it is in, model name) for a 16 kHz recording (Ogg/Opus, 16 KB for 6 s, or WAV). The audio
+    is sent to Google Gemini; one attempt is limited to TRANSLATOR_SPEECH_TIMEOUT_SECONDS.
+    Raises TranslationError: 503 not configured / failed, 429 quota, 422 no intelligible speech or wrong script."""
+    from app.services.ai_assistant_service import ai_assistant_service
+    if not ai_assistant_service.is_gemini_active():
+        raise TranslationError(503, "speech_engine_missing",
+                               f"{LANGUAGES[lang]} speech needs Gemini (GEMINI_API_KEY on the server). Type the message instead.")
+    prompt = _TRANSCRIBE_PROMPT.format(lang=LANGUAGES[lang], script=_SCRIPTS[lang], note=_TRANSCRIBE_NOTES.get(lang, ""))
+    try:
+        raw, model_name = ai_assistant_service._generate_with_gemini(
+            [prompt, {"mime_type": mime, "data": audio}],
+            timeout=settings.TRANSLATOR_SPEECH_TIMEOUT_SECONDS, budget=settings.TRANSLATOR_SPEECH_BUDGET_SECONDS,
+            # JSON output at temperature 0: free text sometimes carried broken \u escapes for Devanagari (measured).
+            generation_config=_TRANSCRIBE_CONFIG)
+    except Exception as e:
+        msg = str(e).lower()
+        if "429" in msg or "quota" in msg or "exhausted" in msg:
+            raise TranslationError(429, "engine_quota", "The Gemini quota or rate limit was reached. Try again later.")
+        raise TranslationError(503, "speech_failed", f"Gemini could not transcribe the recording right now ({type(e).__name__}).")
+    parsed = _parse_transcript_answer(raw)
+    if parsed is None:
+        raise TranslationError(502, "engine_bad_answer", "Gemini returned an answer that was not a transcript.")
+    text, said_lang = parsed
+    if not text or not has_letters(text) or said_lang == "none":
+        raise TranslationError(422, "no_speech", "No clear speech was heard. Speak clearly into the microphone and try again.")
+    if said_lang in LANGUAGES and said_lang != lang and output_matches(text, said_lang):
+        lang = said_lang                                        # e.g. Hindi spoken while Telugu was expected
+    if not output_matches(text, lang):
+        raise TranslationError(422, "unclear_speech",
+                               f"The {LANGUAGES[lang]} speech could not be recognised clearly. Try again, or type the message.")
+    return text, lang, model_name
+
+
 def translate(text: str, source: str, target: str) -> Dict[str, object]:
     """source may be "auto". Returns translated_text, source/target, detected flag and the engine actually used."""
     text = (text or "").strip()

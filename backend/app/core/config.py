@@ -139,6 +139,16 @@ class Settings(BaseSettings):
     # WHISPER_MODEL_DIR (default backend/models/whisper); never downloaded by the app. Missing -> WHISPER_MODEL_SIZE.
     TRANSLATOR_WHISPER_MODEL_SIZE: str = "small"
     WHISPER_MODEL_DIR: Optional[str] = None
+    # Offline Telugu/Hindi voices for the translator (Meta MMS-TTS, CC-BY-NC-4.0): <dir>/mms-tts-tel, <dir>/mms-tts-hin.
+    # Default backend/models/tts. Never downloaded by the app; a missing voice is reported as unavailable.
+    TTS_MODEL_DIR: Optional[str] = None
+    # Spoken languages the translator transcribes with Gemini instead of Whisper (comma separated). Whisper turns
+    # Telugu speech into nonsense; Gemini transcribed it accurately in tests. The recording is sent to Google.
+    TRANSLATOR_GEMINI_SPEECH_LANGUAGES: str = "te,hi"
+    TRANSLATOR_WARMUP: bool = True          # load language-id + Telugu/Hindi voices in the background when the page opens
+    TRANSLATOR_SPEECH_TIMEOUT_SECONDS: float = 20.0   # one Gemini transcription attempt
+    TRANSLATOR_SPEECH_BUDGET_SECONDS: float = 28.0    # all attempts (primary + fallback models) for one recording
+    TTS_SPEAKING_RATE: float = 0.9          # a little slower than the voices' default: clearer in listening tests
     CHROMA_PERSIST_DIRECTORY: str = "data/chroma_db"
     RAG_SIMILARITY_THRESHOLD: float = 0.20
     # Documents scoring more than this below the best match are not given to Gemini as context.

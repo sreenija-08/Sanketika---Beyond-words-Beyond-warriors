@@ -1,9 +1,12 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  Languages, ArrowLeftRight, Mic, Square, Loader2, Copy, Check, Volume2, VolumeX, Trash2, History, Send,
+  Languages, ArrowLeftRight, Mic, Square, Loader2, Copy, Check, Trash2, History, Send,
   MessagesSquare, Type, AlertTriangle, Info, RefreshCw, Plus, X
 } from 'lucide-react';
-import { TR_LANGUAGES, langName, translatorApi, newConversationId, copyText, voiceFor, serverSpeak } from '../services/translatorApi';
+import { TR_LANGUAGES, langName, translatorApi, newConversationId, copyText, voiceFor } from '../services/translatorApi';
+import { getPlayer, setServerLanguages } from '../services/translatorPlayer';
+import AudioControl from '../components/translator/AudioControl';
+import { speechRouting, speechBadge } from '../services/speechRouting';
 
 const cardCls = 'min-w-0 rounded-3xl border border-[#9D4EDD]/15 shadow-[0_14px_36px_rgba(60,9,108,0.08)] bg-white hc-surface';
 const btnPrimary = 'inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#3C096C] text-white text-sm font-bold hover:bg-[#240046] disabled:opacity-50 disabled:cursor-not-allowed hc-btn-primary';
@@ -40,63 +43,76 @@ function LangSelect({ id, label, value, onChange, allowAuto = false, disabled })
 
 // ------------------------------------------------------------------ voices (text-to-speech)
 
+/** The device's voices. Browsers fill the list late (Chrome fires voiceschanged, Safari and some Android builds do
+ * not, Edge adds its online voices after a while), so it is read now, on every voiceschanged, and polled for a few
+ * seconds. `ready` turns true once a list arrived or the wait is over, so "no voice" is never claimed too early. */
 function useVoices() {
-  const [voices, setVoices] = useState([]);
+  const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  const [state, setState] = useState({ voices: [], ready: !supported });
   useEffect(() => {
-    if (!('speechSynthesis' in window)) return undefined;
-    const load = () => setVoices(window.speechSynthesis.getVoices() || []);
-    load();
-    window.speechSynthesis.addEventListener?.('voiceschanged', load);
-    const t = setTimeout(load, 800);
-    return () => { clearTimeout(t); window.speechSynthesis.removeEventListener?.('voiceschanged', load); };
-  }, []);
-  return voices;
+    if (!supported) return undefined;
+    const synth = window.speechSynthesis;
+    let timer = null;
+    let alive = true;
+    const startedAt = Date.now();
+    let lastCount = -1;
+    let stable = 0;
+    const read = () => {
+      const list = synth.getVoices() || [];
+      if (alive) setState(s => ({ voices: list, ready: s.ready || list.length > 0 }));
+      return list.length;
+    };
+    const poll = () => {
+      const n = read();
+      stable = n === lastCount ? stable + 1 : 0;
+      lastCount = n;
+      if ((n > 0 && stable >= 3) || Date.now() - startedAt > 5000) {
+        if (alive) setState(s => ({ ...s, ready: true }));
+        return;
+      }
+      timer = setTimeout(poll, 250);
+    };
+    poll();
+    const onChange = () => read();
+    synth.addEventListener?.('voiceschanged', onChange);
+    const previous = synth.onvoiceschanged;
+    if (!synth.addEventListener) synth.onvoiceschanged = onChange;
+    return () => {
+      alive = false;
+      clearTimeout(timer);
+      synth.removeEventListener?.('voiceschanged', onChange);
+      if (!synth.addEventListener) synth.onvoiceschanged = previous;
+    };
+  }, [supported]);
+  return state;
 }
 
-function useSpeaker(voices, serverLangs) {
-  const [speakingKey, setSpeakingKey] = useState(null);
-  const audioRef = useRef(null);
-
-  const stop = useCallback(() => {
-    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-    if (audioRef.current) { audioRef.current.pause(); audioRef.current = null; }
-    setSpeakingKey(null);
+/** One recording-or-typing run at a time. Starting a new one cancels the old one's requests, and a run that is no
+ * longer the latest never shows its result or starts audio. */
+function useRun() {
+  const ref = useRef({ id: 0, ctl: null });
+  const begin = useCallback(() => {
+    ref.current.ctl?.abort();
+    const ctl = new AbortController();
+    const id = ref.current.id + 1;
+    ref.current = { id, ctl };
+    return { id, signal: ctl.signal, live: () => ref.current.id === id };
   }, []);
+  const cancel = useCallback(() => { ref.current.ctl?.abort(); ref.current = { id: ref.current.id + 1, ctl: null }; }, []);
+  useEffect(() => () => ref.current.ctl?.abort(), []);
+  return { begin, cancel };
+}
 
-  /** Speaks text in a language. Returns null on success, or a reason why it could not be spoken. */
-  const speak = useCallback(async (text, lang, key = 'x') => {
-    stop();
-    if (!text) return null;
-    const voice = voiceFor(voices, lang);
-    if (voice && 'speechSynthesis' in window) {
-      const u = new SpeechSynthesisUtterance(text);
-      u.voice = voice;
-      u.lang = voice.lang;
-      u.rate = 0.95;
-      u.onend = () => setSpeakingKey(k => (k === key ? null : k));
-      u.onerror = () => setSpeakingKey(k => (k === key ? null : k));
-      setSpeakingKey(key);
-      window.speechSynthesis.speak(u);
-      return null;
-    }
-    if (lang === 'en' && (serverLangs || []).includes('en')) {
-      try {
-        setSpeakingKey(key);
-        const audio = await serverSpeak(text);
-        audioRef.current = audio;
-        audio.onended = () => setSpeakingKey(k => (k === key ? null : k));
-        await audio.play();
-        return null;
-      } catch (e) {
-        setSpeakingKey(null);
-        return e.message;
-      }
-    }
-    return `This device has no ${langName(lang)} voice, so the translation is shown as text only. Microsoft Edge on Windows and Chrome on Android usually include Telugu and Hindi voices.`;
-  }, [voices, serverLangs, stop]);
+const secs = (ms) => `${(ms / 1000).toFixed(1)} s`;
 
-  useEffect(() => () => stop(), [stop]);
-  return { speak, stop, speakingKey };
+function SpeechNote({ caps, lang, compact = false }) {
+  const r = speechRouting(caps?.speech_recognition, lang);
+  if (!r) return null;
+  return (
+    <p className={`${compact ? 'text-[10px]' : 'text-[11px]'} ${r.missing ? 'text-amber-800' : 'text-slate-500'} [overflow-wrap:anywhere]`} data-testid="speech-note">
+      {r.missing || r.text}
+    </p>
+  );
 }
 
 // ------------------------------------------------------------------ microphone
@@ -160,11 +176,13 @@ function useRecorder() {
   return { start, stop, owner, seconds, micProblem };
 }
 
-function MicButton({ recorder, who, busy, onRecorded, onError, label = 'Speak' }) {
+function MicButton({ recorder, who, busy, onRecorded, onError, onStart, label = 'Speak' }) {
   const active = recorder.owner === who;
   const otherActive = recorder.owner && !active;
   const click = async () => {
     if (active) { recorder.stop(); return; }
+    getPlayer().stop();                       // never record the translation that is being read aloud
+    onStart?.();                              // a new recording makes any result still on its way out of date
     try {
       const blob = await recorder.start(who);
       if (!blob || blob.size < 1200) { onError('The recording was too short. Hold the button a little longer while you speak.'); return; }
@@ -192,64 +210,86 @@ function CopyButton({ text, label = 'Copy translation' }) {
   );
 }
 
-function SpeakButton({ speaker, text, lang, id, onProblem }) {
-  const on = speaker.speakingKey === id;
-  return (
-    <button type="button" className={iconBtn} aria-label={on ? 'Stop speaking' : `Speak in ${langName(lang)}`} title={on ? 'Stop' : `Speak in ${langName(lang)}`}
-      onClick={async () => { if (on) { speaker.stop(); return; } const why = await speaker.speak(text, lang, id); if (why) onProblem(why); }}>
-      {on ? <VolumeX className="w-4 h-4" aria-hidden="true" /> : <Volume2 className="w-4 h-4" aria-hidden="true" />}
-    </button>
-  );
-}
-
 function EngineTag({ entry }) {
   if (!entry) return null;
   const parts = [];
-  if (entry.input_type === 'speech') parts.push(`Heard as ${langName(entry.source_lang)}${entry.speech_confidence != null ? ` (${entry.speech_confidence}% confidence)` : ''}`);
+  if (entry.input_type === 'speech') parts.push(`Heard as ${langName(entry.source_lang)}${entry.speech_confidence != null ? ` (${entry.speech_confidence}% confidence)` : ''}${entry.speech_engine ? ` by ${entry.speech_engine}` : ''}`);
   else if (entry.detected) parts.push(`Detected ${langName(entry.source_lang)}`);
   parts.push(entry.engine === 'none' ? 'Same language' : entry.engine_detail || entry.engine);
-  return <p className="text-[11px] text-slate-500">{parts.join(' · ')}</p>;
+  if (entry.clientTimings) {
+    const t = entry.clientTimings;
+    parts.push(t.recognise_ms != null ? `heard in ${secs(t.recognise_ms)}, translated in ${secs(t.translate_ms)}` : `translated in ${secs(t.translate_ms)}`);
+  }
+  return <p className="text-[11px] text-slate-500" data-testid="engine-tag">{parts.join(' · ')}</p>;
 }
 
 // ------------------------------------------------------------------ text & voice translator
 
-function TranslatePanel({ caps, recorder, speaker, autoSpeak, onSaved, setNotice }) {
+function TranslatePanel({ caps, recorder, autoSpeak, onSaved, setNotice }) {
   const [src, setSrc] = useState('auto');
   const [tgt, setTgt] = useState('te');
   const [text, setText] = useState('');
   const [result, setResult] = useState(null);
-  const [busy, setBusy] = useState(false);
+  const [stage, setStage] = useState(null);           // null | 'recognising' | 'translating'
+  const [heard, setHeard] = useState(null);           // transcript info while the translation is still coming
+  const busy = stage !== null;
   const noEngine = caps && !caps.translation_engines?.length;
+  const run = useRun();
+  const player = getPlayer();
 
-  const finish = async (entry) => {
+  /** Anything that makes the shown translation (or one being made) out of date: cancel it and stop its audio. */
+  const invalidate = () => { run.cancel(); setStage(null); setHeard(null); setResult(null); player.reset(); };
+
+  const finish = (entry, r) => {
+    if (!r.live()) return;
     setResult(entry);
     onSaved(entry);
-    if (autoSpeak && entry.translated_text) {
-      const why = await speaker.speak(entry.translated_text, entry.target_lang, `out-${entry.id || 'x'}`);
-      if (why) setNotice({ kind: 'warning', text: why });
-    }
+    // Shown first, then read aloud: the translation never waits for the audio.
+    if (autoSpeak && entry.translated_text) player.play(`out-${entry.id || r.id}`, entry.translated_text, entry.target_lang);
   };
 
   const translate = async () => {
     const t = text.trim();
     if (!t) { setNotice({ kind: 'error', text: 'Type something to translate, or press Speak.' }); return; }
-    setBusy(true); setNotice(null);
-    try { await finish(await translatorApi.translate({ text: t, source_lang: src, target_lang: tgt, mode: 'text' })); }
-    catch (e) { setResult(null); setNotice({ kind: 'error', text: e.message }); }
-    finally { setBusy(false); }
+    const r = run.begin();
+    player.reset();
+    setStage('translating'); setHeard(null); setResult(null); setNotice(null);
+    const t0 = performance.now();
+    try {
+      const entry = await translatorApi.translate({ text: t, source_lang: src, target_lang: tgt, mode: 'text' }, r.signal);
+      finish({ ...entry, clientTimings: { translate_ms: performance.now() - t0 } }, r);
+    } catch (e) {
+      if (e.name !== 'AbortError' && r.live()) setNotice({ kind: 'error', text: e.message });
+    } finally { if (r.live()) setStage(null); }
   };
 
+  /** Recording -> transcript (shown at once) -> translation (shown when ready) -> read aloud if voice-to-voice is on. */
   const recorded = async (blob) => {
-    setBusy(true); setNotice(null);
+    const r = run.begin();
+    player.reset();
+    setStage('recognising'); setHeard(null); setResult(null); setNotice(null);
+    const t0 = performance.now();
     try {
-      const entry = await translatorApi.speech(blob, { target_lang: tgt, source_lang: src, mode: 'speech' });
-      setText(entry.source_text);
-      await finish(entry);
+      const h = await translatorApi.transcribe(blob, src, r.signal);
+      if (!r.live()) return;
+      const recognise_ms = performance.now() - t0;
+      setText(h.transcript);
+      setHeard(h);
+      setStage('translating');
+      const t1 = performance.now();
+      let entry;
+      try {
+        entry = await translatorApi.translate({ text: h.transcript, source_lang: h.language, target_lang: tgt, mode: 'speech',
+          input_type: 'speech', speech_confidence: h.confidence ?? null }, r.signal);
+      } catch (e) {
+        if (e.name !== 'AbortError' && r.live()) setNotice({ kind: 'error', text: `Heard “${h.transcript}”, but it could not be translated: ${e.message}` });
+        return;
+      }
+      finish({ ...entry, detected: h.detected, speech_engine: h.engine,
+        clientTimings: { recognise_ms, translate_ms: performance.now() - t1 } }, r);
     } catch (e) {
-      if (e.transcript) setText(e.transcript);
-      setResult(null);
-      setNotice({ kind: 'error', text: e.message });
-    } finally { setBusy(false); }
+      if (e.name !== 'AbortError' && r.live()) setNotice({ kind: 'error', text: e.message });
+    } finally { if (r.live()) { setStage(null); setHeard(null); } }
   };
 
   const swap = () => {
@@ -257,25 +297,25 @@ function TranslatePanel({ caps, recorder, speaker, autoSpeak, onSaved, setNotice
     setSrc(tgt);
     setTgt(from);
     if (result?.translated_text) setText(result.translated_text);
-    setResult(null);
+    invalidate();
   };
 
   return (
     <section className={`${cardCls} p-5 sm:p-6 space-y-5`} aria-labelledby="translate-heading">
       <h2 id="translate-heading" className="sr-only">Translate text or speech</h2>
       <div className="grid grid-cols-[1fr_auto_1fr] items-end gap-2 sm:gap-3">
-        <LangSelect id="src-lang" label="From" value={src} onChange={(v) => { setSrc(v); setResult(null); }} allowAuto disabled={busy} />
+        <LangSelect id="src-lang" label="From" value={src} onChange={(v) => { setSrc(v); invalidate(); }} allowAuto />
         <button type="button" onClick={swap} disabled={busy} className={`${iconBtn} mb-0.5`} aria-label="Swap languages" title="Swap languages" data-testid="swap">
           <ArrowLeftRight className="w-5 h-5" aria-hidden="true" />
         </button>
-        <LangSelect id="tgt-lang" label="To" value={tgt} onChange={(v) => { setTgt(v); setResult(null); }} disabled={busy} />
+        <LangSelect id="tgt-lang" label="To" value={tgt} onChange={(v) => { setTgt(v); invalidate(); }} />
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="min-w-0 space-y-2">
           <label htmlFor="tr-input" className="block text-[11px] font-bold uppercase tracking-wide text-slate-500">Text or speech</label>
-          <textarea id="tr-input" value={text} maxLength={MAX_TEXT} rows={6} disabled={busy}
-            onChange={(e) => { setText(e.target.value); setResult(null); }}
+          <textarea id="tr-input" value={text} maxLength={MAX_TEXT} rows={6} disabled={stage === 'recognising'}
+            onChange={(e) => { setText(e.target.value); if (result || busy) invalidate(); }}
             onKeyDown={(e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) translate(); }}
             placeholder="Type in English, తెలుగు or हिन्दी — or press Speak"
             className="w-full rounded-2xl border border-[#9D4EDD]/25 bg-white px-4 py-3 text-base text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#9D4EDD] hc-surface resize-y"
@@ -284,24 +324,30 @@ function TranslatePanel({ caps, recorder, speaker, autoSpeak, onSaved, setNotice
             <button type="button" onClick={translate} disabled={busy || noEngine || !text.trim()} className={btnPrimary} data-testid="translate">
               {busy ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : <Languages className="w-4 h-4" aria-hidden="true" />} Translate
             </button>
-            <MicButton recorder={recorder} who="single" busy={busy || noEngine} onRecorded={recorded} onError={(m) => setNotice({ kind: 'error', text: m })} />
-            {text && <button type="button" onClick={() => { setText(''); setResult(null); }} disabled={busy} className="text-xs font-bold text-[#5A189A] hover:underline">Clear</button>}
+            <MicButton recorder={recorder} who="single" busy={stage === 'recognising' || noEngine} onRecorded={recorded} onStart={invalidate} onError={(m) => setNotice({ kind: 'error', text: m })} />
+            {text && <button type="button" onClick={() => { setText(''); invalidate(); }} className="text-xs font-bold text-[#5A189A] hover:underline">Clear</button>}
             <span className="ml-auto text-[11px] text-slate-400">{text.length}/{MAX_TEXT}</span>
           </div>
+          <SpeechNote caps={caps} lang={src} />
         </div>
 
         <div className="min-w-0 space-y-2" aria-live="polite">
           <span className="block text-[11px] font-bold uppercase tracking-wide text-slate-500">Translation ({langName(tgt)})</span>
           <div className="min-h-[9.5rem] rounded-2xl border border-[#9D4EDD]/15 bg-[#FBF7FF] px-4 py-3 hc-surface" data-testid="tr-output">
-            {busy && <p className="flex items-center gap-2 text-sm text-[#5A189A]"><Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> {recorder.owner ? 'Listening…' : 'Working…'}</p>}
+            {busy && (
+              <p className="flex items-center gap-2 text-sm text-[#5A189A]" data-testid="tr-stage">
+                <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+                {stage === 'recognising' ? 'Recognising speech…' : `Translating${heard ? ` what was heard (${langName(heard.language)})` : ''}…`}
+              </p>
+            )}
             {!busy && result && <p className="text-lg leading-relaxed text-slate-900 whitespace-pre-wrap [overflow-wrap:anywhere]" lang={result.target_lang}>{result.translated_text}</p>}
             {!busy && !result && <p className="text-sm text-slate-400 italic">The translation appears here.</p>}
           </div>
           {result && (
-            <div className="flex items-center gap-1">
-              <SpeakButton speaker={speaker} text={result.translated_text} lang={result.target_lang} id={`out-${result.id || 'x'}`} onProblem={(m) => setNotice({ kind: 'warning', text: m })} />
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <AudioControl id={`out-${result.id || 'x'}`} text={result.translated_text} lang={result.target_lang} />
               <CopyButton text={result.translated_text} />
-              <div className="ml-2"><EngineTag entry={result} /></div>
+              <EngineTag entry={result} />
             </div>
           )}
         </div>
@@ -312,7 +358,7 @@ function TranslatePanel({ caps, recorder, speaker, autoSpeak, onSaved, setNotice
 
 // ------------------------------------------------------------------ two-person conversation
 
-function PersonPanel({ who, lang, setLang, otherLang, busy, recorder, onSend, onRecorded, setNotice, disabled }) {
+function PersonPanel({ caps, who, lang, setLang, otherLang, busy, recorder, onSend, onRecorded, setNotice, disabled }) {
   const [draft, setDraft] = useState('');
   const send = () => { const t = draft.trim(); if (t) { onSend(who, t); setDraft(''); } };
   return (
@@ -332,55 +378,78 @@ function PersonPanel({ who, lang, setLang, otherLang, busy, recorder, onSend, on
         </button>
         <span className="text-[11px] text-slate-500">→ {langName(otherLang)}</span>
       </div>
+      <SpeechNote caps={caps} lang={lang} compact />
     </div>
   );
 }
 
-function ConversationPanel({ caps, recorder, speaker, autoSpeak, onSaved, setNotice }) {
+function ConversationPanel({ caps, recorder, autoSpeak, onSaved, setNotice }) {
   const [langA, setLangA] = useState('en');
   const [langB, setLangB] = useState('te');
   const [convId, setConvId] = useState(() => newConversationId());
   const [turns, setTurns] = useState([]);
-  const [busy, setBusy] = useState(false);
+  const [pending, setPending] = useState(null);     // { who, stage, heard } while a turn is being recognised / translated
+  const busy = pending !== null;
   const endRef = useRef(null);
+  const run = useRun();
+  const player = getPlayer();
   const noEngine = caps && !caps.translation_engines?.length;
   const same = langA === langB;
 
-  useEffect(() => { endRef.current?.scrollIntoView({ block: 'nearest' }); }, [turns.length]);
+  useEffect(() => { endRef.current?.scrollIntoView({ block: 'nearest' }); }, [turns.length, pending]);
 
-  const after = async (entry) => {
+  const after = (entry, r) => {
+    if (!r.live()) return;
     setTurns(t => [...t, entry]);
     onSaved(entry);
-    if (autoSpeak) {
-      const why = await speaker.speak(entry.translated_text, entry.target_lang, `turn-${entry.id}`);
-      if (why) setNotice({ kind: 'warning', text: why });
-    }
+    if (autoSpeak && entry.translated_text) player.play(`turn-${entry.id}`, entry.translated_text, entry.target_lang);
   };
   const langs = (who) => (who === 'A' ? [langA, langB] : [langB, langA]);
 
   const onSend = async (who, text) => {
     const [from, to] = langs(who);
-    setBusy(true); setNotice(null);
-    try { await after(await translatorApi.translate({ text, source_lang: from, target_lang: to, mode: 'conversation', speaker: who, conversation_id: convId })); }
-    catch (e) { setNotice({ kind: 'error', text: `Person ${who}: ${e.message}` }); }
-    finally { setBusy(false); }
+    const r = run.begin();
+    player.stop();
+    setPending({ who, stage: 'translating', heard: null }); setNotice(null);
+    const t0 = performance.now();
+    try {
+      const entry = await translatorApi.translate({ text, source_lang: from, target_lang: to, mode: 'conversation', speaker: who, conversation_id: convId }, r.signal);
+      after({ ...entry, clientTimings: { translate_ms: performance.now() - t0 } }, r);
+    } catch (e) { if (e.name !== 'AbortError' && r.live()) setNotice({ kind: 'error', text: `Person ${who}: ${e.message}` }); }
+    finally { if (r.live()) setPending(null); }
   };
   const onRecorded = async (who, blob) => {
     const [from, to] = langs(who);
-    setBusy(true); setNotice(null);
-    try { await after(await translatorApi.speech(blob, { source_lang: from, target_lang: to, mode: 'conversation', speaker: who, conversation_id: convId })); }
-    catch (e) { setNotice({ kind: 'error', text: `Person ${who}: ${e.message}${e.transcript ? ` (heard: “${e.transcript}”)` : ''}` }); }
-    finally { setBusy(false); }
+    const r = run.begin();
+    setPending({ who, stage: 'recognising', heard: null }); setNotice(null);
+    const t0 = performance.now();
+    try {
+      const h = await translatorApi.transcribe(blob, from, r.signal);
+      if (!r.live()) return;
+      const recognise_ms = performance.now() - t0;
+      setPending({ who, stage: 'translating', heard: h });
+      const t1 = performance.now();
+      let entry;
+      try {
+        entry = await translatorApi.translate({ text: h.transcript, source_lang: h.language, target_lang: to, mode: 'conversation', speaker: who,
+          conversation_id: convId, input_type: 'speech', speech_confidence: h.confidence ?? null }, r.signal);
+      } catch (e) {
+        if (e.name !== 'AbortError' && r.live()) setNotice({ kind: 'error', text: `Person ${who}: heard “${h.transcript}”, but it could not be translated: ${e.message}` });
+        return;
+      }
+      after({ ...entry, speech_engine: h.engine, clientTimings: { recognise_ms, translate_ms: performance.now() - t1 } }, r);
+    } catch (e) { if (e.name !== 'AbortError' && r.live()) setNotice({ kind: 'error', text: `Person ${who}: ${e.message}` }); }
+    finally { if (r.live()) setPending(null); }
   };
-  const restart = () => { speaker.stop(); setTurns([]); setConvId(newConversationId()); setNotice(null); };
+  const restart = () => { run.cancel(); setPending(null); player.reset(); setTurns([]); setConvId(newConversationId()); setNotice(null); };
 
   return (
     <section className="space-y-4" aria-labelledby="conv-heading">
       <h2 id="conv-heading" className="sr-only">Two-person conversation</h2>
       {same && <Notice kind="warning">Choose two different languages, one for each person.</Notice>}
       <div className="grid gap-4 md:grid-cols-2">
-        <PersonPanel who="A" lang={langA} setLang={setLangA} otherLang={langB} busy={busy} recorder={recorder} onSend={onSend} onRecorded={onRecorded} setNotice={setNotice} disabled={noEngine || same} />
-        <PersonPanel who="B" lang={langB} setLang={setLangB} otherLang={langA} busy={busy} recorder={recorder} onSend={onSend} onRecorded={onRecorded} setNotice={setNotice} disabled={noEngine || same} />
+        <PersonPanel caps={caps} who="A" lang={langA} setLang={setLangA} otherLang={langB} busy={busy} recorder={recorder} onSend={onSend} onRecorded={onRecorded} setNotice={setNotice} disabled={noEngine || same} />
+        <PersonPanel caps={caps} who="B" lang={langB} setLang={setLangB} otherLang={langA} busy={busy} recorder={recorder} onSend={onSend} onRecorded={onRecorded} setNotice={setNotice} disabled={noEngine || same} />
       </div>
       <div className={`${cardCls} p-4 sm:p-5`}>
         <div className="flex items-center justify-between gap-2 mb-3">
@@ -395,15 +464,23 @@ function ConversationPanel({ caps, recorder, speaker, autoSpeak, onSaved, setNot
                 <p className="text-[11px] font-bold text-[#7B2CBF]">Person {t.speaker} · {langName(t.source_lang)} → {langName(t.target_lang)}</p>
                 <p className="text-sm text-slate-600 mt-1 [overflow-wrap:anywhere]" lang={t.source_lang}>{t.source_text}</p>
                 <p className="text-base font-semibold text-slate-900 mt-1 [overflow-wrap:anywhere]" lang={t.target_lang}>{t.translated_text}</p>
-                <div className="flex items-center gap-1 mt-1">
-                  <SpeakButton speaker={speaker} text={t.translated_text} lang={t.target_lang} id={`turn-${t.id}`} onProblem={(m) => setNotice({ kind: 'warning', text: m })} />
+                <div className="flex flex-wrap items-center gap-1 mt-1">
+                  <AudioControl id={`turn-${t.id}`} text={t.translated_text} lang={t.target_lang} compact />
                   <CopyButton text={t.translated_text} />
                   <EngineTag entry={t} />
                 </div>
               </div>
             </li>
           ))}
-          {busy && <li className="flex items-center gap-2 text-sm text-[#5A189A]"><Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> Translating…</li>}
+          {pending && (
+            <li className={`flex ${pending.who === 'A' ? 'justify-start' : 'justify-end'}`} data-testid="pending-turn">
+              <div className="max-w-[88%] sm:max-w-[75%] rounded-2xl px-4 py-3 border border-dashed border-[#9D4EDD]/40 bg-white hc-surface">
+                <p className="text-[11px] font-bold text-[#7B2CBF]">Person {pending.who}</p>
+                {pending.heard && <p className="text-sm text-slate-600 mt-1 [overflow-wrap:anywhere]" lang={pending.heard.language}>{pending.heard.transcript}</p>}
+                <p className="flex items-center gap-2 text-sm text-[#5A189A] mt-1"><Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> {pending.stage === 'recognising' ? 'Recognising speech…' : 'Translating…'}</p>
+              </div>
+            </li>
+          )}
           <li ref={endRef} aria-hidden="true" />
         </ol>
       </div>
@@ -413,7 +490,7 @@ function ConversationPanel({ caps, recorder, speaker, autoSpeak, onSaved, setNot
 
 // ------------------------------------------------------------------ history
 
-function HistoryPanel({ entries, loading, error, onReload, onDelete, onClear, speaker, setNotice }) {
+function HistoryPanel({ entries, loading, error, onReload, onDelete, onClear }) {
   const [confirming, setConfirming] = useState(false);
   const newest = useMemo(() => [...entries].reverse(), [entries]);
   return (
@@ -445,8 +522,8 @@ function HistoryPanel({ entries, loading, error, onReload, onDelete, onClear, sp
               <p className="text-sm text-slate-600 [overflow-wrap:anywhere]" lang={e.source_lang}>{e.source_text}</p>
               <p className="text-sm font-semibold text-slate-900 [overflow-wrap:anywhere]" lang={e.target_lang}>{e.translated_text}</p>
             </div>
-            <div className="flex flex-col sm:flex-row items-center gap-0.5 shrink-0">
-              <SpeakButton speaker={speaker} text={e.translated_text} lang={e.target_lang} id={`hist-${e.id}`} onProblem={(m) => setNotice({ kind: 'warning', text: m })} />
+            <div className="flex flex-col sm:flex-row items-end sm:items-start gap-0.5 shrink-0 max-w-[50%]">
+              <AudioControl id={`hist-${e.id}`} text={e.translated_text} lang={e.target_lang} compact />
               <CopyButton text={e.translated_text} />
               <button type="button" onClick={() => onDelete(e.id)} className={iconBtn} aria-label="Delete this entry" title="Delete"><Trash2 className="w-4 h-4" aria-hidden="true" /></button>
             </div>
@@ -468,9 +545,11 @@ const TranslatorPage = () => {
   const [entries, setEntries] = useState([]);
   const [histLoading, setHistLoading] = useState(true);
   const [histError, setHistError] = useState(null);
-  const voices = useVoices();
-  const speaker = useSpeaker(voices, caps?.server_tts_languages);
+  const voiceState = useVoices();
   const recorder = useRecorder();
+  const player = getPlayer();
+  useEffect(() => { setServerLanguages(caps?.server_tts_languages); }, [caps]);
+  useEffect(() => () => player.reset(), [player]);     // leaving the page stops reading aloud
 
   const loadHistory = useCallback(async () => {
     setHistLoading(true); setHistError(null);
@@ -482,7 +561,7 @@ const TranslatorPage = () => {
     loadHistory();
   }, [loadHistory]);
   useEffect(() => { localStorage.setItem('sanketika_tr_autospeak', autoSpeak ? '1' : '0'); }, [autoSpeak]);
-  useEffect(() => { speaker.stop(); setNotice(null); }, [tab]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { player.reset(); setNotice(null); }, [tab]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const onSaved = useCallback((entry) => { if (entry?.id) setEntries(prev => [...prev, entry]); }, []);
   const onDelete = async (id) => {
@@ -495,9 +574,10 @@ const TranslatorPage = () => {
   };
 
   const voiceStatus = TR_LANGUAGES.map(l => ({
-    ...l, browser: Boolean(voiceFor(voices, l.code)), server: (caps?.server_tts_languages || []).includes(l.code),
+    ...l, browser: Boolean(voiceFor(voiceState.voices, l.code)), server: (caps?.server_tts_languages || []).includes(l.code),
   }));
-  const missingVoices = voiceStatus.filter(v => !v.browser && !v.server);
+  // Only once both the device's voice list and the server's capabilities are known.
+  const missingVoices = voiceState.ready && caps ? voiceStatus.filter(v => !v.browser && !v.server) : [];
   const noEngine = caps && !caps.translation_engines?.length;
 
   return (
@@ -513,8 +593,9 @@ const TranslatorPage = () => {
             <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/20" data-testid="engine-badge">
               Translation: {caps ? (caps.translation_engine_label || 'not configured') : capsError ? 'unknown' : '…'}
             </span>
-            <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/20">
-              Speech: {caps ? (caps.speech_recognition.available ? caps.speech_recognition.engine : 'unavailable') : '…'}
+            <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/20" data-testid="speech-badge"
+              title={caps?.speech_recognition?.sent_to_google?.length ? `${caps.speech_recognition.sent_to_google.map(langName).join(' and ')} recordings are sent to Google Gemini to be written down.` : undefined}>
+              Speech: {caps ? speechBadge(caps.speech_recognition) : '…'}
             </span>
           </div>
         </div>
@@ -526,7 +607,7 @@ const TranslatorPage = () => {
       {recorder.micProblem && <Notice kind="info">{recorder.micProblem}</Notice>}
       {missingVoices.length > 0 && (
         <Notice kind="info">
-          Reading aloud: this device has no {missingVoices.map(v => v.label).join(' or ')} voice, so those translations are shown as text only.
+          Reading aloud: no {missingVoices.map(v => v.label).join(' or ')} voice is available on this device or on the server, so those translations are shown as text only.
           {' '}Microsoft Edge on Windows and Chrome on Android usually include Telugu and Hindi voices.
         </Notice>
       )}
@@ -545,13 +626,14 @@ const TranslatorPage = () => {
           <input type="checkbox" checked={autoSpeak} onChange={(e) => setAutoSpeak(e.target.checked)} className="w-4 h-4 accent-[#7B2CBF]" data-testid="auto-speak" />
           Speak translations aloud (voice-to-voice)
         </label>
+        <span className="text-[11px] text-slate-500">{autoSpeak ? 'New translations are read aloud as soon as they appear.' : 'Off: press Listen on any translation to hear it.'}</span>
       </div>
 
       {tab === 'translate'
-        ? <TranslatePanel caps={caps} recorder={recorder} speaker={speaker} autoSpeak={autoSpeak} onSaved={onSaved} setNotice={setNotice} />
-        : <ConversationPanel caps={caps} recorder={recorder} speaker={speaker} autoSpeak={autoSpeak} onSaved={onSaved} setNotice={setNotice} />}
+        ? <TranslatePanel caps={caps} recorder={recorder} autoSpeak={autoSpeak} onSaved={onSaved} setNotice={setNotice} />
+        : <ConversationPanel caps={caps} recorder={recorder} autoSpeak={autoSpeak} onSaved={onSaved} setNotice={setNotice} />}
 
-      <HistoryPanel entries={entries} loading={histLoading} error={histError} onReload={loadHistory} onDelete={onDelete} onClear={onClear} speaker={speaker} setNotice={setNotice} />
+      <HistoryPanel entries={entries} loading={histLoading} error={histError} onReload={loadHistory} onDelete={onDelete} onClear={onClear} />
     </div>
   );
 };

@@ -1533,3 +1533,143 @@ Resolves the three "Not done" items of the profile entry above.
 - **The phone microphone** needs https; the LAN address is http, so on the phone only typing and listening work.
 - **Text detection is by script:** romanised Telugu or Hindi is treated as English (choose the language by hand).
 - Gemini uses the owner's quota and sends the text to Google. The `google.generativeai` library is deprecated (it still works).
+
+## 2026-12-19 ~17:40 — Translator: Telugu and Hindi read-aloud (server voices) + Whisper small
+
+**Problem:** English→Telugu showed "This device has no Telugu voice". The page only used the browser's own voices, and most desktop browsers have no Telugu voice (Chrome on Windows has Hindi but not Telugu; this computer has three English voices). The server's existing voice (pyttsx3) is English-only and ignores the language it is asked for.
+
+**Fix**
+- **Server voices:** Meta **MMS-TTS** (`facebook/mms-tts-tel`, `facebook/mms-tts-hin`, about 145 MB each).
+  - Runs offline through the existing transformers + torch install: no API key, and the text never leaves the computer.
+  - Stored in `backend/models/tts/`, downloaded once from Hugging Face. The app never downloads them itself.
+  - **Licence: CC-BY-NC-4.0 (non-commercial use only).**
+- `app/services/tts_service.py`:
+  - numbers become Telugu/Hindi words, because the voices silently skipped digits ("5 बजे" lost the 5). This uses Indian numbering (వెయ్యి / లక్ష / కోటి, हज़ार / लाख / करोड़), and ₹, %, times like 10:30 and digit-by-digit codes are handled. `num2words` was tried and rejected: its Telugu gave "ఒకటి వంద" for 100;
+  - sentence and clause pauses;
+  - a lone word is read together with the next piece, because "सुप्रभात।" spoken alone was heard as "चुप रह";
+  - speaking rate 0.9 (made "డాక్టర్" clear);
+  - characters a voice cannot say are reported, never hidden;
+  - an LRU cache, so replays are identical and instant.
+- `POST /api/v1/translator/tts` (sign-in required, 60 per minute): te/hi use MMS-TTS; en uses the existing server voice; any other case is refused with 503 voice_missing, never read by another language's voice. `/capabilities` lists the installed voices.
+- **Frontend:**
+  - new `src/services/voiceMatch.js`: a voice counts only by its own language tag (te-IN, te_IN, te, tel-IND …), never by name and never as a stand-in;
+  - `useVoices` waits properly for the voice list (voiceschanged, polling up to 5 s, a `ready` flag);
+  - `useSpeaker`: the device voice for that language → if there is none, or it fails or does not start within 5 s → the server voice → otherwise an accurate message;
+  - stale requests never play; stop and replay work; voice-to-voice (auto-speak) uses the same path;
+  - the "no voice" notice appears only when neither the device nor the server has the voice.
+- **Settings** (optional): `TTS_MODEL_DIR`, `TTS_SPEAKING_RATE`, `TRANSLATOR_WHISPER_MODEL_SIZE`, `WHISPER_MODEL_DIR`. They are listed in `.env.example`.
+- **Whisper small** (484 MB, SHA-256 checked by Whisper's own downloader) is in `backend/models/whisper/small.pt`. The translator's speech input loads it on first use; the Hub keeps `base`.
+
+**Verified**
+- Real audio, judged by a **blind listener**: Gemini transcribed the WAV without being told the text.
+  - **Telugu:** "నాకు నీళ్ళు కావాలి", "నమస్కారం. మీ పేరు ఏమిటి?", "…ఐదు గంటలకు… రెండు వందల యాభై రూపాయలు" (from "5" and "₹250") and "పది ముప్పై" (from 10:30) came back word for word. The long sentence was at 2–8% error (spelling variants; the English loanword "డాక్టర్" is sometimes misheard).
+  - **Hindi:** 0–4% on most sentences ("₹1,250" → "एक हज़ार दो सौ पचास रुपये" exact). English loanwords ("स्टैंड", "ट्रेन") are sometimes misheard.
+  - Whisper could not judge Telugu: it loops or outputs garbage even on clean Telugu audio.
+- **Browser** (isolated test copy on SQLite, throwaway account, real Gemini):
+  - en→te Speak played the server's Telugu audio start to finish (8.17 s); its bytes are identical to the server's audio that the blind listener heard at 2% error;
+  - en→hi played (7.21 s); stop mid-way, then replay from the cache with no new request;
+  - te→en used the device's English voice, sentence by sentence;
+  - auto-speak en→te played automatically; a two-person turn en→hi was auto-spoken;
+  - a forced server error gave "The Telugu audio could not be played: …";
+  - a server reporting no te/hi voice gave the accurate "No Telugu voice is available on this device or on the server…", with nothing read by an English voice.
+- **Tests:**
+  - `tests/test_translator_tts.py`: 11 tests with the real models — number words, preparation, validation, real audio in the right voice with speech energy and an identical cached replay, nothing-to-say → 422, missing voice refused (not substituted), capabilities, rate limit;
+  - **frontend `npm test`** (Node's built-in runner, no new packages): 5 tests on voice matching (Edge, Chrome, old Android, three-letter tags, no substitution, sentence splitting);
+  - production build OK.
+
+**Open problem found while testing (not fixed here):** the translator's **Telugu speech input is not usable**. Whisper (both base and small) turned clean Telugu speech into nonsense ("PHP 판킼 it prapr pilen") after about 50 s, and the app then "translated" that nonsense. Hindi recognition works (6–8 s, correct meaning). Possible fixes need the owner's decision: reject transcripts in the wrong script; Gemini audio transcription for Telugu (sends the audio to Google; it was accurate in the tests above); or a Telugu-tuned speech model (about a 1 GB download).
+
+## 2026-12-19 ~18:30 — Translator: Telugu speech input through Gemini
+
+**Owner's decision:** "Use Gemini for Telugu". Whisper (base and small) turned Telugu speech into nonsense after about 50 s, and the app then translated the nonsense.
+
+**How speech is handled now** (`POST /api/v1/translator/speech`):
+1. **Which language:** the one the user chose. With "Detect language", Whisper only *identifies* the language among en/te/hi; that identification is reliable for Telugu (0.68–0.99 on Telugu audio).
+2. **Telugu** (`TRANSLATOR_GEMINI_SPEECH_LANGUAGES=te`):
+   - the recording is converted to 16 kHz mono WAV and **sent to Google Gemini** (the existing key, with Mitra's fallback models and time budget);
+   - Gemini is told to transcribe word for word in Telugu script, never translate, and answer with JSON `{language, transcript}`;
+   - if it reports Hindi or English instead, that language is used;
+   - Whisper never transcribes Telugu.
+3. **English and Hindi:** Whisper (small), as before. The Hub is unchanged (Whisper base, no Gemini).
+4. **Nothing in the wrong script is ever translated:** a Gemini or Whisper transcript that is not mostly in its language's script → 422 `unclear_speech`; no intelligible speech → 422 `no_speech`. Other answers: quota → 429; Gemini missing → 503 `speech_engine_missing` ("type the message instead").
+5. **Shown to the user:** the badge reads "Speech: Whisper (small) · Telugu: Gemini", and its tooltip says Telugu recordings are sent to Google Gemini. Results say "Heard as Telugu by Gemini (model)". `/capabilities` reports `speech_recognition.engines` and `sent_to_google`.
+6. No database change: the speech engine is in the response only, not in the history.
+
+**Verified with real Gemini** (isolated SQLite test backend; Telugu recordings made with the offline Telugu voice and converted to WebM/Opus like a browser recording):
+
+| Recording | Heard | Translation | Time |
+|---|---|---|---|
+| "నమస్కారం. నాకు జ్వరం వచ్చింది, దయచేసి డాక్టర్‌ని పిలవండి." (auto) | exact | "Hello, I have a fever. Please call a doctor." | 12.8 s (first call) |
+| Same with background noise added | exact | correct | 4.7 s |
+| "రైల్వే స్టేషన్ ఎక్కడ ఉంది? నేను హైదరాబాద్ వెళ్ళాలి." → Hindi | exact | "रेलवे स्टेशन कहाँ है? मुझे हैदराबाद जाना है।" | 6.1 s |
+| "ఈ రోజు సాయంత్రం 6 గంటలకు…" (Telugu chosen) | **"ఆరు" (6) heard as "ఆ"** | "This evening at that hour…" | 3.9 s |
+| 3 s of silence | rejected: no speech | none | 0.1 s |
+| Hindi "मुझे पानी चाहिए" (auto) | Whisper: "मुजे पानी चाहीए" | "I want water" | 4.8 s |
+
+**Tests:** new `tests/test_translator_telugu_speech.py`, 9 tests:
+- chosen Telugu goes to Gemini, never Whisper, with a real 16 kHz WAV sent;
+- auto mode detects Telugu with the real Whisper model on real Telugu audio;
+- a wrong-script, empty or non-JSON answer is never translated;
+- another language heard is reported as that language;
+- quota, timeout and missing Gemini are handled;
+- Whisper nonsense is refused;
+- the capabilities report.
+
+The Gemini boundary is replaced in tests. **Full suite: 257 passed.** Frontend tests 5/5; build OK.
+
+**Not verified:** a real human Telugu voice through a real microphone. The test recordings are synthetic, and the browser pane here has no microphone; the phone's microphone needs https.
+
+## Universal Translator: speech latency and read-aloud player (2026-12-20)
+
+### Root causes found
+- **Speaker "no sound" / "plays only after toggling" / clicks interfering:** while the server made Telugu/Hindi audio
+  (5-10 s, more on first use) the button already showed a mute icon labelled "Stop speaking". People clicked it again,
+  which cancelled the pending audio, so nothing played; the next click hit the cached audio and played at once. The
+  whole text was synthesised before any sound, and one icon stood for speak, stop and mute.
+- **Slow speech-to-translation:** the page waited for one request that did conversion + language id + transcription +
+  translation before showing anything; FFmpeg ran 2-3 times per recording; language id loaded Whisper small (2.2 s vs
+  0.6 s for the already-loaded base, same 10/10 accuracy on the test clips); Telugu uploaded a 196 KB WAV to Gemini
+  (3.9 s median vs 1.3 s for 16 KB Ogg/Opus, same transcript); the first Gemini call of a process took 19.8 s
+  (connection set-up) and the first request loaded models lazily (27.7 s cold).
+- **Slow Hindi:** Whisper small itself (7-13 s for a 3-7 s clip on this laptop, CPU only). Whisper decoding has no
+  length limit: one Hindi clip looped for 70 s. Fewer temperature retries and a Devanagari prompt were measured and
+  rejected (they made other clips loop). Memory is very tight (two backends + other apps: WinError 1455 seen).
+
+### Changes
+- `backend/app/services/translator_speech.py` (new): one FFmpeg run per recording -> 16 kHz samples for Whisper + Ogg/Opus
+  for Gemini; silence / too short / unreadable refused before any engine; language id on the loaded base model; capped
+  Whisper decode; loop detection; background warm-up (language id, MMS voices, Gemini connection; `TRANSLATOR_WARMUP`).
+- `POST /api/v1/translator/speech/transcribe` (new): transcript + language + per-stage timings; the page shows it at once
+  and then calls `/translate` (`input_type: "speech"`). `/speech` kept, rebuilt on the same pipeline. Gemini speech
+  attempts limited to `TRANSLATOR_SPEECH_TIMEOUT_SECONDS` / `TRANSLATOR_SPEECH_BUDGET_SECONDS`. A failed Whisper small
+  load is retried after 60 s instead of falling back to base for good.
+- `frontend/src/services/ttsPlayer.js` (new): one read-aloud session at a time; states idle / loading / playing / paused /
+  ended / stopped / error; device voice for the language, else the server voice for that language (never another
+  language's voice); server audio sentence by sentence with the next sentence prefetched; real pause/resume of server
+  audio; speed 0.75x / 1x / 1.25x; stale work dropped by session token and AbortController.
+- `frontend/src/components/translator/AudioControl.jsx` (new): Listen / Preparing audio / Playing (sound wave, click
+  pauses) / Resume / Listen again / Retry + Stop + speed. Used for the translation, conversation turns and history.
+- `TranslatorPage.jsx`: transcript shown as soon as it is recognised, translation when ready, auto-play only when
+  "Speak translations aloud" is on (Listen always works); a new recording, a language change or an edit cancels the run
+  in progress and stops its audio; recording stops any reading aloud first.
+
+### Measured (same laptop; interleaved old/new runs in one process, real Whisper + Gemini, median of 3)
+| Recording | Before: first text visible | After: transcript | After: translation |
+|---|---|---|---|
+| Telugu, chosen | 7.25 s | 3.99 s | 6.57 s |
+| Telugu, detected | 11.08 s | 5.49 s | 8.41 s |
+| Hindi, chosen | 13.73 s | 10.78 s | 13.82 s (no gain: Whisper small) |
+| English, detected | 11.79 s | 7.22 s | 10.75 s |
+
+Read-aloud, time to first sound (one uncached run): Telugu 12.5 s -> 2.2 s, Hindi 8.2 s -> 1.7 s; replay from cache < 1 ms.
+In the browser (isolated copy): first Telugu sound 2.6 s after Listen, Hindi 2.4 s, English device voice 0.4 s.
+Note: during this work the laptop ran about 2x slower than when the baseline was taken (bare Whisper: 2.6 s -> 5.3 s
+on the same clip), so only the interleaved figures above compare like with like.
+
+Measured alternative (not enabled): Gemini on the same Hindi clips took 0.8-2.4 s warm and was far more accurate
+("मेरी ट्रेन पाँच बजे है..." vs Whisper's "मेरी के अईन पार्च बजे है..."). Enable with
+`TRANSLATOR_GEMINI_SPEECH_LANGUAGES=te,hi` (Hindi recordings are then sent to Google).
+
+### Tests
+Backend 273 passed (new: `tests/test_translator_speech_pipeline.py`, 15). Frontend 20 passed (new:
+`tests/ttsPlayer.test.mjs`, 15). Production build OK.

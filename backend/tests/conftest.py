@@ -14,6 +14,7 @@ if os.path.exists(_TEST_DB):
 os.environ["DATABASE_URL"] = "sqlite:///" + _TEST_DB.replace("\\", "/")
 # Never call the paid/external Gemini API from tests: an empty key makes the assistant use its grounded local curriculum engine.
 os.environ["GEMINI_API_KEY"] = ""
+os.environ["TRANSLATOR_WARMUP"] = "0"   # no background model loading during tests
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 import pytest  # noqa: E402

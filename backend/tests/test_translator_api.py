@@ -30,8 +30,10 @@ def _user(tag):
 @pytest.fixture(autouse=True)
 def _reset_limits():
     tr_api._calls.clear()
+    tr_api._tts_calls.clear()
     yield
     tr_api._calls.clear()
+    tr_api._tts_calls.clear()
 
 
 @pytest.fixture()
@@ -51,7 +53,8 @@ def fake_gemini(monkeypatch):
 def test_routes_need_sign_in():
     for m, p in (("GET", "/api/v1/translator/capabilities"), ("POST", "/api/v1/translator/translate"),
                  ("POST", "/api/v1/translator/speech"), ("GET", "/api/v1/translator/history"),
-                 ("DELETE", "/api/v1/translator/history"), ("DELETE", "/api/v1/translator/history/1")):
+                 ("DELETE", "/api/v1/translator/history"), ("DELETE", "/api/v1/translator/history/1"),
+                 ("POST", "/api/v1/translator/tts")):
         assert client.request(m, p).status_code in (401, 403), p
 
 

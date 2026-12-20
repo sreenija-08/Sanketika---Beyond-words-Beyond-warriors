@@ -4,7 +4,7 @@ import subprocess
 import tempfile
 import threading
 import time
-from typing import Optional, Tuple, List
+from typing import Dict, List, Optional, Tuple
 import wave
 from sqlalchemy.orm import Session
 
@@ -58,6 +58,7 @@ class SpeechService:
 
     def __init__(self):
         self._extra_models = {}
+        self._extra_failures = {}
         self.whisper_model = None
         self.mock_mode: bool = False
         self._load_whisper_model()
@@ -194,34 +195,83 @@ class SpeechService:
         with _EXTRA_MODEL_LOCK:
             if size in self._extra_models:
                 return self._extra_models[size]
+            failed_at = self._extra_failures.get(size)
+            if failed_at and time.time() - failed_at < 60:
+                return self.whisper_model, f"{settings.WHISPER_MODEL_SIZE} ({size} failed to load)"
             path = os.path.join(self.model_dir(), f"{size}.pt")
-            entry = (self.whisper_model, f"{settings.WHISPER_MODEL_SIZE} ({size} not installed)")
-            if os.path.exists(path) and WHISPER_AVAILABLE and not self.mock_mode:
-                try:
-                    started = time.time()
-                    model = whisper.load_model(path, device=getattr(settings, "WHISPER_DEVICE", "cpu"))
-                    entry = (model, size)
-                    logger.info(f"Whisper {size} model loaded from {path} in {time.time() - started:.1f}s.")
-                except Exception as e:
-                    logger.error(f"Could not load Whisper {size} model ({type(e).__name__}); using {settings.WHISPER_MODEL_SIZE}.")
-                    entry = (self.whisper_model, f"{settings.WHISPER_MODEL_SIZE} ({size} failed to load)")
-            self._extra_models[size] = entry
-            return entry
+            if not (os.path.exists(path) and WHISPER_AVAILABLE and not self.mock_mode):
+                entry = (self.whisper_model, f"{settings.WHISPER_MODEL_SIZE} ({size} not installed)")
+                self._extra_models[size] = entry
+                return entry
+            try:
+                started = time.time()
+                model = whisper.load_model(path, device=getattr(settings, "WHISPER_DEVICE", "cpu"))
+                logger.info(f"Whisper {size} model loaded from {path} in {time.time() - started:.1f}s.")
+            except Exception as e:
+                # Often a temporary memory shortage (WinError 1455): not remembered for good, retried after 60 s.
+                logger.error(f"Could not load Whisper {size} model ({type(e).__name__}: {e}); using {settings.WHISPER_MODEL_SIZE} for now.")
+                self._extra_failures[size] = time.time()
+                return self.whisper_model, f"{settings.WHISPER_MODEL_SIZE} ({size} failed to load)"
+            self._extra_failures.pop(size, None)
+            self._extra_models[size] = (model, size)
+            return self._extra_models[size]
 
     def model_installed(self, size: str) -> bool:
         return size == settings.WHISPER_MODEL_SIZE or os.path.exists(os.path.join(self.model_dir(), f"{size}.pt"))
 
-    def _detect_among(self, audio_path: str, allowed: List[str], model=None) -> str:
+    def _language_probs(self, audio_path: str, allowed: List[str], model=None) -> Dict[str, float]:
         """Whisper's own language identification, restricted to the allowed languages."""
         model = model or self.whisper_model
         audio = whisper.pad_or_trim(whisper.load_audio(audio_path))
         n_mels = getattr(getattr(model, "dims", None), "n_mels", 80)
         mel = whisper.log_mel_spectrogram(audio, n_mels=n_mels).to(model.device)
         _, probs = model.detect_language(mel)
-        best = max(allowed, key=lambda code: probs.get(code, 0.0))
-        logger.info("Whisper language detection among %s: %s", allowed,
-                    {c: round(float(probs.get(c, 0.0)), 3) for c in allowed})
-        return best
+        out = {c: round(float(probs.get(c, 0.0)), 3) for c in allowed}
+        logger.info("Whisper language detection among %s: %s", allowed, out)
+        return out
+
+    def _detect_among(self, audio_path: str, allowed: List[str], model=None) -> str:
+        probs = self._language_probs(audio_path, allowed, model)
+        return max(allowed, key=lambda code: probs.get(code, 0.0))
+
+    def detect_spoken_language(self, file_bytes: bytes, file_ext: str, allowed: List[str],
+                               model_size: Optional[str] = None) -> Tuple[Optional[str], float]:
+        """(most likely of the allowed languages, its probability) without transcribing. (None, 0.0) for silence.
+        Raises ServiceUnavailableException when Whisper or FFmpeg is not available."""
+        if self.mock_mode or self.whisper_model is None or not audio_processor.is_ffmpeg_available():
+            raise ServiceUnavailableException("Speech recognition is not available on the server.")
+        src = audio_processor.save_temp_audio(file_bytes, suffix=file_ext)
+        processed = None
+        try:
+            processed, converted = audio_processor.preprocess_and_filter_audio(src, apply_noise_filter=True)
+            if not converted:
+                raise ValidationException("The recording could not be read. Record again.")
+            if audio_processor.is_silent_audio(processed):
+                return None, 0.0
+            model = self.model_for(model_size)[0] if model_size else None
+            probs = self._language_probs(processed, allowed, model)
+            best = max(allowed, key=lambda code: probs.get(code, 0.0))
+            return best, probs.get(best, 0.0)
+        finally:
+            audio_processor.cleanup_temp_file(src)
+            if processed and processed != src:
+                audio_processor.cleanup_temp_file(processed)
+
+    @staticmethod
+    def to_wav_16k(file_bytes: bytes, file_ext: str) -> Optional[bytes]:
+        """The recording as 16 kHz mono WAV (full speech band, no filtering), or None if FFmpeg cannot read it."""
+        src = audio_processor.save_temp_audio(file_bytes, suffix=file_ext)
+        out = None
+        try:
+            out, converted = audio_processor.preprocess_and_filter_audio(src, apply_noise_filter=False)
+            if not converted:
+                return None
+            with open(out, "rb") as f:
+                return f.read()
+        finally:
+            audio_processor.cleanup_temp_file(src)
+            if out and out != src:
+                audio_processor.cleanup_temp_file(out)
 
     def transcribe_and_save(
         self,

@@ -152,24 +152,33 @@ class AIAssistantService:
         return [n.strip() for n in (settings.GEMINI_FALLBACK_MODELS or "").split(",") if n.strip()]
 
     @staticmethod
-    def _call_model(model, prompt: str, options: Dict[str, Any]):
-        """One generate_content call with a hard wall-clock limit of GEMINI_TIMEOUT_SECONDS (raises TimeoutError)."""
-        future = _GEMINI_POOL.submit(model.generate_content, prompt, request_options=options)
+    def _call_model(model, prompt, options: Dict[str, Any], generation_config: Optional[Dict[str, Any]] = None):
+        """One generate_content call with a hard wall-clock limit (options["timeout"], default GEMINI_TIMEOUT_SECONDS;
+        raises TimeoutError)."""
+        limit = float(options.get("timeout") or settings.GEMINI_TIMEOUT_SECONDS)
+        kwargs = {"request_options": options}
+        if generation_config:
+            kwargs["generation_config"] = generation_config
+        future = _GEMINI_POOL.submit(model.generate_content, prompt, **kwargs)
         try:
-            return future.result(timeout=settings.GEMINI_TIMEOUT_SECONDS + 2)
+            return future.result(timeout=limit + 2)
         except FutureTimeout:
             future.cancel()
-            raise TimeoutError(f"Gemini did not answer within {settings.GEMINI_TIMEOUT_SECONDS:.0f} s")
+            raise TimeoutError(f"Gemini did not answer within {limit:.0f} s")
 
-    def _generate_with_gemini(self, prompt: str) -> Tuple[str, str]:
+    def _generate_with_gemini(self, prompt, timeout: Optional[float] = None, budget: Optional[float] = None,
+                              generation_config: Optional[Dict[str, Any]] = None) -> Tuple[str, str]:
         """Generates content with the active Gemini model; on failure tries GEMINI_FALLBACK_MODELS in order,
         within an overall budget of GEMINI_TOTAL_BUDGET_SECONDS. Raises the first error if every model fails,
-        so the caller can fall back to the knowledge base."""
-        options = {"timeout": settings.GEMINI_TIMEOUT_SECONDS}
+        so the caller can fall back to the knowledge base. `prompt` may also be a list of parts (text + audio);
+        `timeout` / `budget` (seconds) override the settings for callers that need to answer faster (speech);
+        `generation_config` (e.g. JSON output) is passed to Gemini only when given."""
+        options = {"timeout": timeout or settings.GEMINI_TIMEOUT_SECONDS}
+        budget = budget or settings.GEMINI_TOTAL_BUDGET_SECONDS
         active_name = getattr(self, "active_gemini_model_name", None) or settings.GEMINI_MODEL
         started = time.monotonic()
         try:
-            res = self._call_model(self.gemini_model, prompt, options)
+            res = self._call_model(self.gemini_model, prompt, options, generation_config)
             text = (res.text or "").strip()
             if not text:
                 raise ValueError("Gemini returned an empty answer")
@@ -179,12 +188,12 @@ class AIAssistantService:
             for fallback_name in self._fallback_model_names():
                 if fallback_name == active_name:
                     continue
-                if time.monotonic() - started > settings.GEMINI_TOTAL_BUDGET_SECONDS:
+                if time.monotonic() - started > budget:
                     logger.warning("Gemini time budget used up; not trying more fallback models.")
                     break
                 try:
                     fb_model = genai.GenerativeModel(fallback_name)
-                    res = self._call_model(fb_model, prompt, options)
+                    res = self._call_model(fb_model, prompt, options, generation_config)
                     text = (res.text or "").strip()
                     if not text:
                         raise ValueError("Gemini returned an empty answer")

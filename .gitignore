@@ -61,3 +61,6 @@ presentation/temp_pptx/
 
 # Keras runtime cache
 backend/.keras_cache/
+
+# Offline Telugu/Hindi voices (Meta MMS-TTS, 138 MB each: over GitHub's 100 MB limit; downloaded locally)
+backend/models/tts/
